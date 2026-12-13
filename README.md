@@ -20,13 +20,13 @@ NEXTOffice объединяет три редактора для работы с
 
 | Система | Что скачать |
 | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик 2.0.6](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.6/NEXTOffice-Lite-2.0.6-Setup-x64.exe) · [Обновление с 2.0.2–2.0.5](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.6/NEXTOffice-Lite-2.0.6-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP 2.0.6](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.6/NEXTOffice-Lite-2.0.6-macOS-Universal.zip) |
+| Windows 10 и 11 · x64 | [Установщик 2.0.7](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.7/NEXTOffice-Lite-2.0.7-Setup-x64.exe) · [Обновление с 2.0.2–2.0.6](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.7/NEXTOffice-Lite-2.0.7-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP 2.0.7](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.7/NEXTOffice-Lite-2.0.7-macOS-Universal.zip) |
 | Linux Mint 22 · x64 | [Пакет DEB 2.0.6](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.6/next-office-lite_2.0.6_amd64.deb) · [Переносной архив 2.0.6](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.6/NEXTOffice-Lite-2.0.6-Linux-Mint-x64.tar.gz) |
 
-**NEXTOffice Lite 2.0.6** объединяет Word, Sheet и Show на всех трёх платформах. Масштаб в Word можно менять, оставаясь в текущем режиме. На панели появился портрет выбранного маскота.
+**NEXTOffice Lite** объединяет Word, Sheet и Show на всех трёх платформах. Масштаб в Word можно менять, оставаясь в текущем режиме. На панели появился портрет выбранного маскота.
 
-**Переход с NEXTWord Lite 1.4.14 для Windows.** Сохраните документы и откройте «Обновления» или скачайте [пакет перехода на 2.0.6](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.6/NEXTWord-Lite-Update-x64.exe). На macOS и Linux NEXTOffice устанавливается отдельно от NEXTWord. Для переноса сохраните нужные черновики в файлы.
+**Обновление с NEXTWord Lite 1.4.9–1.4.14.** Сохраните важные черновики в файлы и откройте «Обновления». При сбое проверки закройте редактор и скачайте [обновление для Windows](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.7/NEXTWord-Lite-Update-x64.exe) или [пакет для Mac с прежним профилем](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.7/NEXTWord-Lite-macOS.app.tar.gz). Универсальный ZIP создаёт отдельный профиль NEXTOffice.
 
 [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases) · [Как выбрать файл и установить обновление](INSTALL.md)
 
@@ -89,6 +89,6 @@ NEXTOffice объединяет три редактора для работы с
 - **NEXTSheet** supports XLSX, CSV and TSV, charts and 125 functions. In the combined edition, send a selected range to a slide.
 - **NEXTShow** includes [124 slide layouts and 10 orthodontic decks](MODULES.md), photo comparisons and animated presentations. Save the editable project as `.nextshow` or export a PowerPoint copy.
 
-NEXTOffice Lite 2.0.6 includes all three editors on Windows x64, macOS 13+ (Apple Silicon and Intel) and Linux Mint 22 x64. [Downloads](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Installation notes](INSTALL.md#english) · [Report an issue](https://github.com/Nextwordtext/NEXTWord-Releases/issues/new)
+Version 2.0.7 fixes updates from NEXTWord Lite 1.4.9–1.4.14 on Windows and macOS. On Mac, choose the TAR.GZ for the existing NEXTWord profile or the ZIP for a separate NEXTOffice profile. Linux Mint 22 x64 remains on 2.0.6. [Downloads](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Installation notes](INSTALL.md#english) · [Report an issue](https://github.com/Nextwordtext/NEXTWord-Releases/issues/new)
 
 The templates are for presenting information. NEXTShow projects are stored locally without encryption. Use fictional examples in public reports and never include patient information.
