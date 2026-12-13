@@ -20,15 +20,25 @@ NEXTOffice объединяет три редактора для работы с
 
 | Система | Что скачать |
 | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик 2.0.13](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.13/NEXTOffice-Lite-2.0.13-Setup-x64.exe) · [Обновление с 2.0.2–2.0.12](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.13/NEXTOffice-Lite-2.0.13-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP 2.0.13](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.13/NEXTOffice-Lite-2.0.13-macOS-Universal.zip) · [ZIP для NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.13/NEXTWord-Lite-2.0.13-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice 2.0.13, DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.13/next-office-lite_2.0.13_amd64.deb) · [Переход с NEXTWord, DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.13/next-word-lite_2.0.13_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик 2.0.17](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.17/NEXTOffice-Lite-2.0.17-Setup-x64.exe) · [Обновление с 2.0.2–2.0.16](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.17/NEXTOffice-Lite-2.0.17-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP 2.0.17](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.17/NEXTOffice-Lite-2.0.17-macOS-Universal.zip) · [ZIP для NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.17/NEXTWord-Lite-2.0.17-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice 2.0.17, DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.17/next-office-lite_2.0.17_amd64.deb) · [Переход с NEXTWord, DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.17/next-word-lite_2.0.17_amd64.deb) |
 
-**NEXTOffice Lite** объединяет Word, Sheet и Show на всех трёх платформах. В версии 2.0.13 анимации погоды и маскотов расходуют меньше ресурсов и приостанавливаются в неактивном окне. Проверенный пакет установится при следующем запуске. Включить погоду можно в меню маскотов. По умолчанию она выключена.
+**NEXTOffice Lite** объединяет Word, Sheet и Show на всех трёх платформах. Проверенное обновление устанавливается при следующем запуске.
+
+## Что нового в 2.0.17
+
+**Голосовой ввод в Word для Windows.** Поставьте курсор в документ и нажмите **«Диктовать»**. GigaAM v4 автоматически распознаёт русский и английский. Нажмите **«Остановить»**, чтобы закончить запись, или **Esc**, чтобы отменить. Одна запись длится до двух минут.
+
+- Распознавание идёт локально. Аудио остаётся на компьютере.
+- Полный установщик Windows включает модель. При обновлении приложения первая диктовка может потребовать загрузки 242 МБ с Hugging Face. Видны прогресс и объём загрузки. После проверки файла нажмите «Диктовать» ещё раз.
+- Диктовка доступна в Windows 10 и 11 x64. В этом выпуске на Mac и Linux её нет.
+
+**Погода и маскоты.** Снежинки больше не сплющиваются, снег появляется плавнее. Включите «Погоду» в меню маскота, чтобы видеть эффекты по местному прогнозу. Когда окно неактивно, анимации приостанавливаются.
 
 **Если кнопка установки не работает на Mac 2.0.7–2.0.9**, сохраните документы, закройте приложение через ⌘Q и замените его в «Программах» из ZIP с тем же именем приложения.
 
-**Обновление с NEXTWord Lite 1.4.9–1.4.14.** Сохраните важные черновики в файлы и откройте «Обновления». При сбое проверки закройте редактор и скачайте [обновление для Windows](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.13/NEXTWord-Lite-Update-x64.exe), [пакет для Linux](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.13/next-word-lite_2.0.13_amd64.deb) или [пакет для Mac с прежним профилем](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.13/NEXTWord-Lite-macOS.app.tar.gz). Универсальный ZIP создаёт отдельный профиль NEXTOffice.
+**Обновление с NEXTWord Lite 1.4.9–1.4.14.** Сохраните важные черновики в файлы и откройте «Обновления». При сбое проверки закройте редактор и скачайте [обновление для Windows](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.17/NEXTWord-Lite-Update-x64.exe), [пакет для Linux](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.17/next-word-lite_2.0.17_amd64.deb) или [пакет для Mac с прежним профилем](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.17/NEXTWord-Lite-macOS.app.tar.gz). Универсальный ZIP создаёт отдельный профиль NEXTOffice.
 
 [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases) · [Как выбрать файл и установить обновление](INSTALL.md)
 
@@ -49,7 +59,7 @@ NEXTOffice объединяет три редактора для работы с
 - Открывайте DOCX и ODT. Для Apple Pages доступен импорт и просмотр встроенного эскиза, если он есть. При преобразовании сложная вёрстка может меняться.
 - Просматривайте PDF в исходной вёрстке и удаляйте лишние страницы.
 - Проверяйте русское и английское правописание, добавляйте термины в личный или командный словарь. Для медицины и стоматологии подготовлены дополнительные словари RU/EN.
-- Возвращайтесь к черновикам и предыдущим версиям. В отдельном NEXTWord Lite для Windows доступна локальная диктовка с Whisper после первой загрузки модели.
+- Возвращайтесь к черновикам и предыдущим версиям.
 
 ### NEXTSheet · Расчёты
 
@@ -91,6 +101,6 @@ NEXTOffice объединяет три редактора для работы с
 - **NEXTSheet** supports XLSX, CSV and TSV, charts and 125 functions. In the combined edition, send a selected range to a slide.
 - **NEXTShow** includes [124 slide layouts and 10 orthodontic decks](MODULES.md), photo comparisons and animated presentations. Save the editable project as `.nextshow` or export a PowerPoint copy.
 
-Version 2.0.13 reduces CPU and GPU usage for weather and mascot animations and pauses them when the window loses focus. Verified updates install on the next launch. On Mac, if the install button is unresponsive, quit the app and replace it in Applications using the ZIP matching its existing name. Linux Mint 22 x64 has a separate upgrade package for existing NEXTWord profiles. Install the NEXTOffice DEB manually once to upgrade from NEXTOffice 2.0.6. [Downloads](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Installation notes](INSTALL.md#english) · [Report an issue](https://github.com/Nextwordtext/NEXTWord-Releases/issues/new)
+Version 2.0.17 adds local GigaAM v4 dictation to Word on Windows x64 and improves the snow effect across platforms. Select **Dictate** to speak in Russian or English. Setup includes the model. After an update, first use may download 242 MB from Hugging Face. Audio stays on your computer. Dictation is unavailable on macOS and Linux in this release. Verified updates install on the next launch. On Mac, if the install button is unresponsive, quit the app and replace it in Applications using the ZIP matching its existing name. Linux Mint 22 x64 has a separate upgrade package for existing NEXTWord profiles. Install the NEXTOffice DEB manually once to upgrade from NEXTOffice 2.0.6. [Downloads](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Installation notes](INSTALL.md#english) · [Report an issue](https://github.com/Nextwordtext/NEXTWord-Releases/issues/new)
 
 The templates are for presenting information. NEXTShow projects are stored locally without encryption. Use fictional examples in public reports and never include patient information.
