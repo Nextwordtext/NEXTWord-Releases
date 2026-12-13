@@ -20,13 +20,15 @@ NEXTOffice объединяет три редактора для работы с
 
 | Система | Что скачать |
 | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик 2.0.9](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.9/NEXTOffice-Lite-2.0.9-Setup-x64.exe) · [Обновление с 2.0.2–2.0.8](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.9/NEXTOffice-Lite-2.0.9-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP 2.0.9](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.9/NEXTOffice-Lite-2.0.9-macOS-Universal.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice 2.0.9, DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.9/next-office-lite_2.0.9_amd64.deb) · [Переход с NEXTWord, DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.9/next-word-lite_2.0.9_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик 2.0.12](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.12/NEXTOffice-Lite-2.0.12-Setup-x64.exe) · [Обновление с 2.0.2–2.0.11](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.12/NEXTOffice-Lite-2.0.12-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP 2.0.12](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.12/NEXTOffice-Lite-2.0.12-macOS-Universal.zip) · [ZIP для NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.12/NEXTWord-Lite-2.0.12-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice 2.0.12, DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.12/next-office-lite_2.0.12_amd64.deb) · [Переход с NEXTWord, DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.12/next-word-lite_2.0.12_amd64.deb) |
 
-**NEXTOffice Lite** объединяет Word, Sheet и Show на всех трёх платформах. В версии 2.0.9 исправлена лишняя рамка при восстановлении окна в Windows 10. Скругления и мягкая тень сохранены. В Linux внешний вид зависит от оконного менеджера.
+**NEXTOffice Lite** объединяет Word, Sheet и Show на всех трёх платформах. В 2.0.12 можно писать прямо на слайде и следить за загрузкой обновления в процентах и мегабайтах. Проверенный пакет установится при следующем запуске. В меню маскотов появился переключатель «Погода». По умолчанию он выключен.
 
-**Обновление с NEXTWord Lite 1.4.9–1.4.14.** Сохраните важные черновики в файлы и откройте «Обновления». При сбое проверки закройте редактор и скачайте [обновление для Windows](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.9/NEXTWord-Lite-Update-x64.exe), [пакет для Linux](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.9/next-word-lite_2.0.9_amd64.deb) или [пакет для Mac с прежним профилем](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.9/NEXTWord-Lite-macOS.app.tar.gz). Универсальный ZIP создаёт отдельный профиль NEXTOffice.
+**Если кнопка установки не работает на Mac 2.0.7–2.0.9**, сохраните документы, закройте приложение через ⌘Q и замените его в «Программах» из ZIP с тем же именем приложения.
+
+**Обновление с NEXTWord Lite 1.4.9–1.4.14.** Сохраните важные черновики в файлы и откройте «Обновления». При сбое проверки закройте редактор и скачайте [обновление для Windows](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.12/NEXTWord-Lite-Update-x64.exe), [пакет для Linux](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.12/next-word-lite_2.0.12_amd64.deb) или [пакет для Mac с прежним профилем](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.12/NEXTWord-Lite-macOS.app.tar.gz). Универсальный ZIP создаёт отдельный профиль NEXTOffice.
 
 [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases) · [Как выбрать файл и установить обновление](INSTALL.md)
 
@@ -89,6 +91,6 @@ NEXTOffice объединяет три редактора для работы с
 - **NEXTSheet** supports XLSX, CSV and TSV, charts and 125 functions. In the combined edition, send a selected range to a slide.
 - **NEXTShow** includes [124 slide layouts and 10 orthodontic decks](MODULES.md), photo comparisons and animated presentations. Save the editable project as `.nextshow` or export a PowerPoint copy.
 
-Version 2.0.9 fixes an extra border when restoring the window on Windows 10. On Mac, choose the TAR.GZ for the existing NEXTWord profile or the ZIP for a separate NEXTOffice profile. Linux Mint 22 x64 has a separate upgrade package for existing NEXTWord profiles. Install the NEXTOffice DEB manually once to upgrade from NEXTOffice 2.0.6. [Downloads](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Installation notes](INSTALL.md#english) · [Report an issue](https://github.com/Nextwordtext/NEXTWord-Releases/issues/new)
+Version 2.0.12 adds optional weather effects, direct text editing on slides and download progress. Verified updates install on the next launch. On Mac, if the install button is unresponsive, quit the app and replace it in Applications using the ZIP matching its existing name. Linux Mint 22 x64 has a separate upgrade package for existing NEXTWord profiles. Install the NEXTOffice DEB manually once to upgrade from NEXTOffice 2.0.6. [Downloads](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Installation notes](INSTALL.md#english) · [Report an issue](https://github.com/Nextwordtext/NEXTWord-Releases/issues/new)
 
 The templates are for presenting information. NEXTShow projects are stored locally without encryption. Use fictional examples in public reports and never include patient information.
