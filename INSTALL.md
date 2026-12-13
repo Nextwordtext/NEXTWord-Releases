@@ -6,19 +6,20 @@
 
 ## Windows 10 и 11 x64
 
-1. Откройте [последний выпуск](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) и проверьте версию и состав редакторов.
-2. Для новой установки скачайте **NEXTWord-Lite-Setup-x64.exe**. Для работы нужен Microsoft Edge WebView2 Runtime.
-3. Если редактор уже установлен, сохраните документы и откройте **«Обновления»** на левой панели. Когда появится новая версия, следуйте подсказкам программы. Для переносной версии может потребоваться ручная установка.
+Для новой установки скачайте [установщик NEXTOffice Lite 2.0.6](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.6/NEXTOffice-Lite-2.0.6-Setup-x64.exe). Требуется Microsoft Edge WebView2 Runtime.
 
-Для ручного обновления используйте файл **NEXTWord-Lite-Update-x64.exe** из нужного выпуска, если это предусмотрено его инструкцией. Закройте редактор и выберите папку установленного приложения. Не используйте пакет обновления для первой установки.
+Чтобы обновить установленную версию, сохраните документы и откройте «Обновления» на левой панели. Для ручного обновления закройте редактор, скачайте пакет для своей версии и укажите папку установленной программы.
+
+- [NEXTOffice Lite 2.0.2–2.0.5 → 2.0.6](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.6/NEXTOffice-Lite-2.0.6-Update-x64.exe)
+- [NEXTWord Lite 1.4.14 → NEXTOffice Lite 2.0.6](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.6/NEXTWord-Lite-Update-x64.exe)
 
 ## macOS 13 и новее
 
-Загрузите [NEXTWord Lite 1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v1.4.14). Архив с окончанием `macOS-Universal.zip` подходит для Intel и Apple Silicon. Распакуйте его и перенесите приложение в «Программы».
+Распакуйте [универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.6/NEXTOffice-Lite-2.0.6-macOS-Universal.zip) и перенесите NEXTOffice Lite в «Программы». Архив подходит для Intel и Apple Silicon. На macOS и Linux NEXTOffice устанавливается отдельно от NEXTWord Lite. Для переноса черновиков сохраните их в файлы и откройте в NEXTOffice.
 
 ## Linux Mint 22 x64
 
-На [странице NEXTWord Lite 1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v1.4.14) выберите пакет `amd64.deb` для установки через менеджер пакетов или распакуйте `linux-mint-x86_64.tar.gz` в отдельную папку для переносного запуска.
+Установите [пакет DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.6/next-office-lite_2.0.6_amd64.deb) через менеджер пакетов или распакуйте [переносной архив](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.6/NEXTOffice-Lite-2.0.6-Linux-Mint-x64.tar.gz) в отдельную папку и запустите `./next-office-lite`. Для обновления на Linux скачайте новую версию вручную.
 
 ## Почему система показывает предупреждение
 
@@ -46,7 +47,7 @@
 
 [Choose your download](README.md#скачать). Check the release notes for the modules included on your platform. NEXTWord Lite 1.4.14 is the standalone word processor.
 
-- **Windows x64** — use the Setup executable for a new installation. Existing installations can check for updates in the sidebar. The Windows file names retain the NEXTWord-Lite prefix for compatibility.
+- **Windows x64** — use the Setup executable for a new installation. Existing installations can check for updates in the sidebar. For manual updates, choose the NEXTOffice update for versions 2.0.2–2.0.5 or the NEXTWord update for version 1.4.14.
 - **macOS 13+** — extract the universal ZIP and move the app to Applications.
 - **Linux Mint 22 x64** — use the DEB package or extract the portable archive.
 
