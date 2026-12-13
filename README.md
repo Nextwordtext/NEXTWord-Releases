@@ -1,44 +1,92 @@
-# NEXTWord Lite
+![NEXTOffice · Документы, таблицы и презентации для стоматологов и ортодонтов](media/next-office.jpg)
 
-**Текстовый редактор для Windows, macOS и Linux** · [English](#english) · [Скачать последнюю версию](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest)
+# NEXTOffice Lite
 
-В NEXTWord можно написать письмо, отредактировать договор, собрать отчёт с таблицами и проверить перед печатью, где заканчивается каждая страница. Основные инструменты работают локально, без регистрации и подключения к интернету.
+**[Скачать](#скачать) · [Каталог 124 модулей](MODULES.md) · [Установка и обновления](INSTALL.md) · [English](#english)**
+
+NEXTOffice объединяет три редактора для работы с документами, расчётами и презентациями. Мы создаём их для повседневной работы и уделяем особое внимание задачам стоматологов и ортодонтов.
+
+Представьте, что завтра у вас консультация. В **NEXTWord** вы готовите пояснения к фотографиям. В **NEXTSheet** считаете стоимость материалов. В **NEXTShow** показываете два снимка в одном ракурсе и двигаете границу между ними, чтобы пациент видел, что изменилось.
 
 ## Наша цель
 
-Мы хотим сделать NEXTWord лучшим редактором для повседневной работы с текстом. Для нас это означает, что документ открывается с привычным оформлением, изменения легко отменить, а автор сам решает, где хранить свои файлы. В первую очередь мы улучшаем совместимость с офисными форматами, скорость работы и удобство редактирования на разных системах.
+Мы хотим сделать NEXTOffice лучшим редактором для подготовки и объяснения сложных материалов. Для нас важны три вещи.
 
-## Что умеет редактор
+- **Сохранять замысел автора.** При открытии, редактировании и печати страницы должны выглядеть предсказуемо.
+- **Избавить от повторного ввода.** Один раз подготовленные текст и расчёты должны легко попадать в презентацию.
+- **Оставить контроль над материалами у автора.** Основная работа с файлами должна быть доступна на компьютере без регистрации и постоянного подключения к интернету.
 
-- Создавать документы с чистого листа или по шаблону, работать со стилями, изображениями, таблицами и формулами.
-- Открывать DOCX, ODT и другие текстовые форматы. Для Apple Pages доступны импорт и просмотр встроенного эскиза, если он есть. Сложная вёрстка при преобразовании может отличаться от оригинала.
-- Показывать PDF с исходным расположением элементов, листать страницы по миниатюрам и удалять ненужные листы.
-- Проверять написание русских и английских слов по словарям и автоматически сохранять черновики в локальной библиотеке.
+## Скачать
 
-В версии Lite нет Qwen. В Windows при первом использовании диктовки загружается пакет Whisper. Дальнейшее распознавание речи выполняется на компьютере.
-
-## Скачать и установить
-
-Откройте [последний выпуск](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) и выберите файл в разделе **Assets**.
-
-| Система | Файл |
+| Система | Что скачать |
 | --- | --- |
-| Windows x64 | [NEXTWord-Lite-Setup-x64.exe](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest/download/NEXTWord-Lite-Setup-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | Архив с окончанием `macOS-Universal.zip` |
-| Linux Mint 22 x64 | Пакет `amd64.deb` или переносной архив `linux-mint-x86_64.tar.gz` |
+| Windows 10 и 11 · x64 | [Установщик последней версии](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest/download/NEXTWord-Lite-Setup-x64.exe) · [Состав выпуска](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) |
+| macOS 13+ · Intel и Apple Silicon | NEXTWord Lite 1.4.14 · [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v1.4.14/NEXTWord-Lite-1.4.14-macOS-Universal.zip) |
+| Linux Mint 22 · x64 | NEXTWord Lite 1.4.14 · [Пакет DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v1.4.14/next-word-lite_1.4.14_amd64.deb) или [переносной архив](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v1.4.14/Next-word-1.4.14-lite-linux-mint-x86_64.tar.gz) |
 
-В разделе «Обновления» можно проверить версию и установить доступное обновление. Подпись пакетов обновлений проверяет сам редактор. У текущих сборок нет сертификата издателя Windows и нотариального заверения Apple, поэтому система может предупредить при первом запуске.
+**Состав зависит от выпуска.** NEXTWord Lite 1.4.14 содержит текстовый редактор. Для переноса текста и таблиц в Show нужна объединённая сборка с тремя редакторами. В названии установщика Windows сохранено `NEXTWord-Lite` для совместимости с обновлениями.
 
-Здесь публикуются установщики, пакеты обновлений и описания выпусков. Исходный код приложения хранится отдельно.
+[Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases) · [Как выбрать файл и установить обновление](INSTALL.md)
+
+## Три редактора в работе
+
+В объединённой версии переключайтесь между редакторами в верхней части окна. Нажмите на снимок, чтобы открыть его в полном размере.
+
+| NEXTWord | NEXTSheet | NEXTShow |
+| --- | --- | --- |
+| [![Окно текстового редактора](media/desktop-word.png)](media/desktop-word.png) | [![Таблица и диаграмма](media/desktop-sheet.png)](media/desktop-sheet.png) | [![Редактор слайдов](media/desktop-show.png)](media/desktop-show.png) |
+
+### NEXTWord · Документы
+
+Начните с пустой страницы или шаблона. Используйте стили, оглавление, изображения с обтеканием, таблицы и формулы. Миниатюры помогают перейти к нужному листу, а границы страниц показывают, где прервётся текст при печати.
+
+![Демонстрация NEXTWord с фотопротоколом и пояснением к встрече](media/word.png)
+
+- Открывайте DOCX и ODT. Для Apple Pages доступен импорт и просмотр встроенного эскиза, если он есть. При преобразовании сложная вёрстка может меняться.
+- Просматривайте PDF в исходной вёрстке и удаляйте лишние страницы.
+- Проверяйте русское и английское правописание, добавляйте термины в личный или командный словарь. Для медицины и стоматологии подготовлены дополнительные словари RU/EN.
+- Возвращайтесь к черновикам и предыдущим версиям. В отдельном NEXTWord Lite для Windows доступна локальная диктовка с Whisper после первой загрузки модели.
+
+### NEXTSheet · Расчёты
+
+Составьте смету, выделите нужные строки и проверьте итог. В примере на экране формула `=СУММ(D2:D5)` складывает расходы по четырём позициям. Все числа в демонстрации условные.
+
+![Демонстрация NEXTSheet с расчётом стоимости материалов](media/sheet.png)
+
+- Открывайте XLSX, CSV и TSV. Для книги с несколькими листами используйте XLSX.
+- Найдите одну из 125 функций по названию на русском или английском через **Shift + F3**.
+- Постройте диаграмму по диапазону ячеек. В объединённой версии нажмите **«В презентацию»**, чтобы перенести выделенные данные на слайд.
+
+### NEXTShow · Презентации
+
+Соберите презентацию из текста, готового сценария или отдельных слайдов. Для фотопротокола есть рамки с подписями ракурсов. Для сравнения двух визитов используйте макет «Было / Стало» и снимки с одинакового ракурса. Программа не выравнивает фотографии автоматически.
+
+![Демонстрация NEXTShow с последовательностью слайдов для консультации](media/show.png)
+
+**124 модуля** — это отдельные макеты слайдов. **10 сценариев для ортодонтии** — готовые последовательности слайдов для разных задач. В коллекции также есть **9 анимированных серий**.
+
+[![Обложки десяти ортодонтических сценариев NEXTShow](media/orthodontics.jpg)](MODULES.md)
+
+[Посмотреть все макеты и сценарии](MODULES.md)
+
+Сохраните проект в `.nextshow`, чтобы продолжить работу. Для PowerPoint экспортируйте `.pptx`. Текст и простые фигуры можно менять в PowerPoint, а диаграммы и иллюстрации передаются как изображения. Для демонстрации с анимацией доступен автономный показ.
+
+## Материалы и обратная связь
+
+В галерее приведены демонстрационные примеры с сайта NEXT. Шаблоны помогают оформить материал. Клиническое содержание проверяет специалист. Проекты NEXTShow хранятся в локальном профиле без шифрования. Перед передачей проверьте фотографии, подписи, заметки докладчика и метаданные.
+
+[Сообщить об ошибке или предложить улучшение](https://github.com/Nextwordtext/NEXTWord-Releases/issues/new). Укажите версию приложения, систему, формат файла и шаги, после которых возникла проблема. Обсуждения публичные. Для примера используйте только вымышленные данные.
+
+Здесь публикуются официальные сборки, описания выпусков и материалы проекта. Исходный код приложений хранится отдельно.
 
 ## English
 
-**NEXTWord Lite is a local-first word processor for Windows, macOS and Linux.** Our goal is to build the best editor for everyday writing, from a short letter to a long report. We focus on preserving layout, keeping changes reversible and giving people control over their files.
+**NEXTOffice Lite** brings together writing, spreadsheets and presentations. Our goal is to make it the best everyday editor for explaining complex work, with a particular focus on dentistry and orthodontics.
 
-Start with a blank page or a template. Format text, insert images, tables and formulas, check Russian and English spelling and preview the printed pages. Drafts are saved locally. You can open DOCX and ODT files, import Apple Pages documents and view or remove PDF pages. Complex layouts can change during conversion.
+- **NEXTWord** supports rich text, page previews, tables, images, local drafts and Russian and English spelling. Open DOCX and ODT, import Pages documents and review PDF pages. Complex formatting may change during conversion.
+- **NEXTSheet** supports XLSX, CSV and TSV, charts and 125 functions. In the combined edition, send a selected range to a slide.
+- **NEXTShow** includes [124 slide layouts and 10 orthodontic decks](MODULES.md), photo comparisons and animated presentations. Save the editable project as `.nextshow` or export a PowerPoint copy.
 
-Lite does not include Qwen. On Windows, dictation downloads Whisper on first use and then transcribes speech locally.
+Available modules vary by release. NEXTWord Lite 1.4.14 includes the word processor only. [Downloads](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Installation notes](INSTALL.md#english) · [Report an issue](https://github.com/Nextwordtext/NEXTWord-Releases/issues/new)
 
-[Download the latest release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) and choose the Windows x64 setup, universal macOS 13+ ZIP or Linux Mint 22 x64 DEB or portable archive under **Assets**. Use **Updates** in the app for future releases. The app verifies update signatures. Current builds lack Windows publisher certification and Apple notarization, so you may see a warning on first launch.
-
-This repository hosts official installers, signed updates and release notes. The application source is maintained separately.
+The templates are for presenting information. NEXTShow projects are stored locally without encryption. Use fictional examples in public reports and never include patient information.
