@@ -15,13 +15,19 @@
 
 ## macOS 13 и новее
 
-**Если установлен NEXTWord Lite 1.4.9–1.4.14**, сохраните важные черновики в файлы и откройте «Обновления» → «Проверить». Дождитесь загрузки и подтвердите установку. Для ручного перехода закройте программу, распакуйте [архив TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.7/NEXTWord-Lite-macOS.app.tar.gz) и перенесите приложение в «Программы». Имя файла `NEXTWord Lite.app` и идентификатор прежнего профиля сохранены для совместимости.
+**Если установлен NEXTWord Lite 1.4.9–1.4.14**, сохраните важные черновики в файлы. Полностью закройте приложение через ⌘Q. Перенесите его в «Программы» и откройте оттуда. При запуске с образа диска или из временной папки App Translocation старая версия блокирует установку. Откройте «Обновления» → «Проверить обновления». В 1.4.11 кнопка «Обновление 2.0.7» открывает окно. Если фоновая загрузка выключена, нажмите в нём «Скачать обновление», а после проверки подписи — «Установить и перезапустить».
+
+**Если видны только «Проверить обновления» и сообщение «Для установки скачайте новую версию»**, редактор не распознал установленную копию. Повторная проверка не запустит загрузку. Через Finder откройте «Программы» (⇧⌘A) и запустите редактор именно оттуда. Если осталась только кнопка проверки или загрузка прерывается, закройте программу, распакуйте [обновление для NEXTWord, TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.7/NEXTWord-Lite-macOS.app.tar.gz) и замените прежнее приложение в «Программах». Запустите его оттуда и проверьте версию в разделе «Обновления». Имя файла `NEXTWord Lite.app` и идентификатор прежнего профиля сохранены для совместимости.
 
 **Для новой установки или обновления NEXTOffice Lite** распакуйте [универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.7/NEXTOffice-Lite-2.0.7-macOS-Universal.zip) и перенесите NEXTOffice Lite в «Программы». Этот вариант использует отдельный профиль. Оба архива подходят для Intel и Apple Silicon.
 
 ## Linux Mint 22 x64
 
-Установите [пакет DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.6/next-office-lite_2.0.6_amd64.deb) через менеджер пакетов или распакуйте [переносной архив](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.6/NEXTOffice-Lite-2.0.6-Linux-Mint-x64.tar.gz) в отдельную папку и запустите `./next-office-lite`. Для обновления на Linux скачайте новую версию вручную.
+**Если установлен NEXTWord Lite 1.4.9–1.4.14**, сохраните важные черновики в файлы. В обычном режиме откройте «Обновления» → «Проверить». Если кнопка недоступна или вы работаете в резервном режиме WebKit, закройте программу и установите [DEB для перехода с NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.7/next-word-lite_2.0.7_amd64.deb) через менеджер пакетов. Этот пакет сохраняет имя приложения и адрес локальной библиотеки прежнего редактора.
+
+**Для новой установки и перехода с NEXTOffice Lite 2.0.6** установите [DEB NEXTOffice Lite 2.0.7](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.7/next-office-lite_2.0.7_amd64.deb) вручную. Если вы запускали переносную версию 2.0.6, после установки откройте редактор из меню «Офис». Профили NEXTWord и NEXTOffice, а также библиотеки Electron и WebKit хранятся отдельно.
+
+В 2.0.7 проверка обновлений доступна из приложения. Перед установкой редактор проверяет подпись выпуска и контрольную сумму пакета. Установка требует подтверждения и действует для текущего пользователя.
 
 ## Почему система показывает предупреждение
 
@@ -51,6 +57,6 @@
 
 - **Windows x64** — use the Setup executable for a new installation. Existing installations can check for updates in the sidebar. For manual updates, choose the NEXTOffice update for versions 2.0.2–2.0.6 or the NEXTWord update for versions 1.4.9–1.4.14.
 - **macOS 13+** — choose the TAR.GZ to keep your NEXTWord profile or the universal ZIP for a separate NEXTOffice profile. Extract the archive and move the app to Applications.
-- **Linux Mint 22 x64** — use the DEB package or extract the portable archive.
+- **Linux Mint 22 x64** — choose the [NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.7/next-word-lite_2.0.7_amd64.deb) to keep your existing profile. For new installs or NEXTOffice 2.0.6, install the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.7/next-office-lite_2.0.7_amd64.deb) manually once. Version 2.0.7 supports signed in-app updates.
 
 The editor checks update signatures. Windows may warn about an unrecognized publisher and macOS builds are not notarized by Apple. Please use the official [GitHub releases](https://github.com/Nextwordtext/NEXTWord-Releases/releases).
