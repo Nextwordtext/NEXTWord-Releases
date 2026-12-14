@@ -6,32 +6,32 @@
 
 ## Windows 10 и 11 x64
 
-Для новой установки скачайте [установщик NEXTOffice Lite 2.0.19](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.19/NEXTOffice-Lite-2.0.19-Setup-x64.exe). Требуется Microsoft Edge WebView2 Runtime.
+Для новой установки скачайте [установщик NEXTOffice Lite 2.0.20](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/NEXTOffice-Lite-2.0.20-Setup-x64.exe). Требуется Microsoft Edge WebView2 Runtime.
 
 Чтобы обновить установленную версию, сохраните документы и откройте «Обновления» на левой панели. Для ручного обновления закройте редактор, скачайте пакет для своей версии и укажите папку установленной программы.
 
-- [NEXTOffice Lite 2.0.2–2.0.18 → 2.0.19](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.19/NEXTOffice-Lite-2.0.19-Update-x64.exe)
-- [NEXTWord Lite 1.4.9–1.4.14 → NEXTOffice Lite 2.0.19](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.19/NEXTWord-Lite-Update-x64.exe)
+- [NEXTOffice Lite 2.0.2–2.0.19 → 2.0.20](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/NEXTOffice-Lite-2.0.20-Update-x64.exe)
+- [NEXTWord Lite 1.4.9–1.4.14 → NEXTOffice Lite 2.0.20](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/NEXTWord-Lite-Update-x64.exe)
 
 ## macOS 13 и новее
 
-**Если установлен NEXTWord Lite 1.4.9–1.4.14**, сохраните важные черновики в файлы. Полностью закройте приложение через ⌘Q. Перенесите его в «Программы» и откройте оттуда. При запуске с образа диска или из временной папки App Translocation старая версия блокирует установку. Откройте «Обновления» → «Проверить обновления». В 1.4.11 кнопка «Обновление 2.0.19» открывает окно. Если фоновая загрузка выключена, нажмите в нём «Скачать обновление», а после проверки подписи — «Установить и перезапустить».
+**Если установлен NEXTWord Lite 1.4.9–1.4.14**, сохраните важные черновики в файлы. Полностью закройте приложение через ⌘Q. Перенесите его в «Программы» и откройте оттуда. При запуске с образа диска или из временной папки App Translocation старая версия блокирует установку. Откройте «Обновления» → «Проверить обновления». В 1.4.11 кнопка «Обновление 2.0.20» открывает окно. Если фоновая загрузка выключена, нажмите в нём «Скачать обновление», а после проверки подписи — «Установить и перезапустить».
 
-**Если видны только «Проверить обновления» и сообщение «Для установки скачайте новую версию»**, редактор не распознал установленную копию. Повторная проверка не запустит загрузку. Через Finder откройте «Программы» (⇧⌘A) и запустите редактор именно оттуда. Если осталась только кнопка проверки или загрузка прерывается, закройте программу, распакуйте [обновление для NEXTWord, TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.19/NEXTWord-Lite-macOS.app.tar.gz) и замените прежнее приложение в «Программах». Запустите его оттуда и проверьте версию в разделе «Обновления». Имя файла `NEXTWord Lite.app` и идентификатор прежнего профиля сохранены для совместимости.
+**Если видны только «Проверить обновления» и сообщение «Для установки скачайте новую версию»**, редактор не распознал установленную копию. Повторная проверка не запустит загрузку. Через Finder откройте «Программы» (⇧⌘A) и запустите редактор именно оттуда. Если осталась только кнопка проверки или загрузка прерывается, закройте программу, распакуйте [обновление для NEXTWord, TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/NEXTWord-Lite-macOS.app.tar.gz) и замените прежнее приложение в «Программах». Запустите его оттуда и проверьте версию в разделе «Обновления». Имя файла `NEXTWord Lite.app` и идентификатор прежнего профиля сохранены для совместимости.
 
-**Если в 2.0.7–2.0.9 кнопка «Установить и перезапустить» не срабатывает**, сохраните работу и нажмите ⌘Q. Проверьте имя приложения в «Программах». Для NEXTWord Lite.app скачайте [ZIP с прежним профилем](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.19/NEXTWord-Lite-2.0.19-macOS-Migration.zip). Для NEXTOffice Lite.app выберите универсальный ZIP ниже. Распакуйте и замените приложение с тем же именем, затем откройте его из «Программ».
+**Если в 2.0.7–2.0.9 кнопка «Установить и перезапустить» не срабатывает**, сохраните работу и нажмите ⌘Q. Проверьте имя приложения в «Программах». Для NEXTWord Lite.app скачайте [ZIP с прежним профилем](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/NEXTWord-Lite-2.0.20-macOS-Migration.zip). Для NEXTOffice Lite.app выберите универсальный ZIP ниже. Распакуйте и замените приложение с тем же именем, затем откройте его из «Программ».
 
-**Для новой установки или обновления NEXTOffice Lite.app** распакуйте [универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.19/NEXTOffice-Lite-2.0.19-macOS-Universal.zip) и перенесите NEXTOffice Lite в «Программы». Этот вариант использует отдельный профиль. Оба архива подходят для Intel и Apple Silicon.
+**Для новой установки или обновления NEXTOffice Lite.app** распакуйте [универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/NEXTOffice-Lite-2.0.20-macOS-Universal.zip) и перенесите NEXTOffice Lite в «Программы». Этот вариант использует отдельный профиль. Оба архива подходят для Intel и Apple Silicon.
 
 ## Linux Mint 22 x64
 
-**Если установлен NEXTWord Lite 1.4.9–1.4.14**, сохраните важные черновики в файлы. В обычном режиме откройте «Обновления» → «Проверить». Если кнопка недоступна или вы работаете в резервном режиме WebKit, закройте программу и установите [DEB для перехода с NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.19/next-word-lite_2.0.19_amd64.deb) через менеджер пакетов. Этот пакет сохраняет имя приложения и адрес локальной библиотеки прежнего редактора.
+**Если установлен NEXTWord Lite 1.4.9–1.4.14**, сохраните важные черновики в файлы. В обычном режиме откройте «Обновления» → «Проверить». Если кнопка недоступна или вы работаете в резервном режиме WebKit, закройте программу и установите [DEB для перехода с NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/next-word-lite_2.0.20_amd64.deb) через менеджер пакетов. Этот пакет сохраняет имя приложения и адрес локальной библиотеки прежнего редактора.
 
 В версиях 2.0.7–2.0.9 откройте «Обновления» и подтвердите установку. Для ручного обновления выбирайте тот же DEB, который использовали при установке.
 
-**Для новой установки и перехода с NEXTOffice Lite 2.0.6** установите [DEB NEXTOffice Lite 2.0.19](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.19/next-office-lite_2.0.19_amd64.deb) вручную. Если вы запускали переносную версию 2.0.6, после установки откройте редактор из меню «Офис». Профили NEXTWord и NEXTOffice, а также библиотеки Electron и WebKit хранятся отдельно.
+**Для новой установки и перехода с NEXTOffice Lite 2.0.6** установите [DEB NEXTOffice Lite 2.0.20](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/next-office-lite_2.0.20_amd64.deb) вручную. Если вы запускали переносную версию 2.0.6, после установки откройте редактор из меню «Офис». Профили NEXTWord и NEXTOffice, а также библиотеки Electron и WebKit хранятся отдельно.
 
-Начиная с 2.0.7 проверка обновлений доступна из приложения. Перед установкой редактор проверяет подпись выпуска и контрольную сумму пакета. В 2.0.19 проверенный пакет устанавливается при следующем запуске. Можно установить его сразу по кнопке «Установить и перезапустить».
+Начиная с 2.0.7 проверка обновлений доступна из приложения. Перед установкой редактор проверяет подпись выпуска и контрольную сумму пакета. В 2.0.20 проверенный пакет устанавливается при следующем запуске. Можно установить его сразу по кнопке «Установить и перезапустить».
 
 ## Почему система показывает предупреждение
 
@@ -47,7 +47,7 @@
 
 **Как устанавливаются обновления?**
 
-В 2.0.19 окно обновлений показывает проценты и объём скачанного пакета. После полной загрузки и проверки подписи обновление применяется при следующем запуске. Чтобы управлять загрузкой, откройте «Обновления» → «Настройки» → «Загрузка в фоне».
+В 2.0.20 окно обновлений показывает проценты и объём скачанного пакета. После полной загрузки и проверки подписи обновление применяется при следующем запуске. Чтобы управлять загрузкой, откройте «Обновления» → «Настройки» → «Загрузка в фоне».
 
 **Как добавить медицинские термины?**
 
@@ -55,7 +55,7 @@
 
 **Как надиктовать текст?**
 
-В NEXTOffice Lite 2.0.19 откройте Word на Windows 10 или 11 x64.
+В NEXTOffice Lite 2.0.20 откройте Word на Windows 10 или 11 x64.
 
 1. Поставьте курсор в нужное место и нажмите «Диктовать».
 2. В полной установке модель уже есть. После обновления может начаться загрузка [GigaAM v4](https://huggingface.co/ai-babai/gigaam-v4-onnx/tree/b383b237364db47ff2e0682cde51be5396c97b7b/ctc-e2e) с Hugging Face (242 МБ). Если загрузка прервётся, нажмите «Диктовать» для продолжения. После проверки файла нажмите кнопку ещё раз.
@@ -77,8 +77,8 @@
 
 [Choose your download](README.md#скачать). Check the release notes for the modules included on your platform. NEXTWord Lite 1.4.14 is the standalone word processor.
 
-- **Windows x64** — use the Setup executable for a new installation. Existing installations can check for updates in the sidebar. For manual updates, choose the NEXTOffice update for versions 2.0.2–2.0.18 or the NEXTWord update for versions 1.4.9–1.4.14.
-- **macOS 13+** — if installation stalls, quit with ⌘Q and choose the [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.19/NEXTWord-Lite-2.0.19-macOS-Migration.zip) to keep your NEXTWord profile or the universal ZIP for a separate NEXTOffice profile. Extract the archive and move the app to Applications.
-- **Linux Mint 22 x64** — choose the [NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.19/next-word-lite_2.0.19_amd64.deb) to keep your existing profile. For new installs or NEXTOffice 2.0.6, install the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.19/next-office-lite_2.0.19_amd64.deb) manually once. In-app updates are supported starting with 2.0.7.
+- **Windows x64** — use the Setup executable for a new installation. Existing installations can check for updates in the sidebar. For manual updates, choose the NEXTOffice update for versions 2.0.2–2.0.19 or the NEXTWord update for versions 1.4.9–1.4.14.
+- **macOS 13+** — if installation stalls, quit with ⌘Q and choose the [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/NEXTWord-Lite-2.0.20-macOS-Migration.zip) to keep your NEXTWord profile or the universal ZIP for a separate NEXTOffice profile. Extract the archive and move the app to Applications.
+- **Linux Mint 22 x64** — choose the [NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/next-word-lite_2.0.20_amd64.deb) to keep your existing profile. For new installs or NEXTOffice 2.0.6, install the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/next-office-lite_2.0.20_amd64.deb) manually once. In-app updates are supported starting with 2.0.7.
 
 The editor checks update signatures. Windows may warn about an unrecognized publisher and macOS builds are not notarized by Apple. Please use the official [GitHub releases](https://github.com/Nextwordtext/NEXTWord-Releases/releases).
