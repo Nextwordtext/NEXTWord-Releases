@@ -2,9 +2,15 @@
 
 # Установка и обновления NEXTOffice Lite
 
-Инструкция для [версии 2.1.26](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.26). Word, Sheet и Show устанавливаются вместе. Для локальной работы регистрация не нужна. [Вход в Team и общие папки](#совместная-работа)
+Инструкция для [версии 2.1.27](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.27). Word, Sheet и Show устанавливаются вместе. Для локальной работы регистрация не нужна. [Вход в Team и общие папки](#совместная-работа)
 
 **Перед обновлением** сохраните открытые файлы и экспортируйте важные черновики. Если вы уже работали с Team, убедитесь, что сохранили личный резервный код. При ручном обновлении закройте приложение полностью.
+
+## Как проверить таблицу после обновления
+
+Откройте исходный XLSX в Sheet и проверьте столбцы с телефонами и кодами. Например, код `000032` может храниться как текст или как число `32` с маской `000000`. Если в исходнике осталось только число без маски, узнать количество пропущенных нулей невозможно.
+
+При правке отдельных ячеек сохраните книгу в XLSX, чтобы оставить исходные примечания, ссылки и колонтитулы. Список таких элементов доступен по кнопке **«Особенности XLSX»** в строке состояния. Если Sheet предлагает упрощённую копию, сохраните её под другим именем и сравните с оригиналом.
 
 ## Обновление из приложения
 
@@ -22,9 +28,9 @@
 
 | Что установлено | Какой файл открыть |
 | --- | --- |
-| Первая установка | [NEXTOffice Lite 2.1.26 · Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.26/NEXTOffice-Lite-2.1.26-Setup-x64.exe) |
-| NEXTOffice Lite 2.0.2–2.1.25 | [Обновление до 2.1.26 · Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.26/NEXTOffice-Lite-2.1.26-Update-x64.exe) |
-| NEXTWord Lite 1.4.9–1.4.14 | [Переход с NEXTWord Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.26/NEXTWord-Lite-Update-x64.exe) |
+| Первая установка | [NEXTOffice Lite 2.1.27 · Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/NEXTOffice-Lite-2.1.27-Setup-x64.exe) |
+| NEXTOffice Lite 2.0.2–2.1.26 | [Обновление до 2.1.27 · Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/NEXTOffice-Lite-2.1.27-Update-x64.exe) |
+| NEXTWord Lite 1.4.9–1.4.14 | [Переход с NEXTWord Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/NEXTWord-Lite-Update-x64.exe) |
 
 Для работы требуется Microsoft Edge WebView2 Runtime. Если пакет Update просит выбрать папку, укажите каталог с прежним приложением и WebView2Loader.dll. При первой установке используйте Setup. В установщике можно выбрать ассоциации файлов. По умолчанию отмечены все 35 поддерживаемых форматов. Выбор можно изменить.
 
@@ -34,19 +40,19 @@
 
 | Приложение в «Программах» | Что скачать |
 | --- | --- |
-| Первая установка или `NEXTOffice Lite.app` | [Универсальный ZIP NEXTOffice Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.26/NEXTOffice-Lite-2.1.26-macOS-Universal.zip) |
-| `NEXTWord Lite.app`, в том числе после перехода с 1.4.11 | [ZIP с прежним профилем NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.26/NEXTWord-Lite-2.1.26-macOS-Migration.zip) |
+| Первая установка или `NEXTOffice Lite.app` | [Универсальный ZIP NEXTOffice Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/NEXTOffice-Lite-2.1.27-macOS-Universal.zip) |
+| `NEXTWord Lite.app`, в том числе после перехода с 1.4.11 | [ZIP с прежним профилем NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/NEXTWord-Lite-2.1.27-macOS-Migration.zip) |
 
 1. Выйдите из редактора через **⌘Q**. Закрытие окна может оставить процесс запущенным.
 2. Распакуйте ZIP. Перетащите приложение в «Программы» через Finder. При обновлении замените приложение с тем же именем.
 3. Запустите его из «Программ» и проверьте версию. При запуске с образа диска или из временной папки macOS установщик может не суметь заменить приложение.
 
-**Если на 2.0.7–2.0.9 кнопка установки не реагирует**, выполните ручную замену через Finder по инструкции выше. Если у вас NEXTWord Lite 1.4.9–1.4.14, для его старого механизма обновления также доступен [архив TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.26/NEXTWord-Lite-macOS.app.tar.gz). Профили NEXTWord и NEXTOffice хранятся отдельно.
+**Если на 2.0.7–2.0.9 кнопка установки не реагирует**, выполните ручную замену через Finder по инструкции выше. Если у вас NEXTWord Lite 1.4.9–1.4.14, для его старого механизма обновления также доступен [архив TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/NEXTWord-Lite-macOS.app.tar.gz). Профили NEXTWord и NEXTOffice хранятся отдельно.
 
 ## Linux Mint 22 x64
 
-- **Первая установка или профиль NEXTOffice.** Установите [next-office-lite 2.1.26](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.26/next-office-lite_2.1.26_amd64.deb) через менеджер пакетов. При переходе с 2.0.6 один раз установите DEB вручную. Запускайте приложение из меню «Офис».
-- **Прежний профиль NEXTWord.** Используйте [next-word-lite 2.1.26](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.26/next-word-lite_2.1.26_amd64.deb), чтобы сохранить расположение локальной библиотеки.
+- **Первая установка или профиль NEXTOffice.** Установите [next-office-lite 2.1.27](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/next-office-lite_2.1.27_amd64.deb) через менеджер пакетов. При переходе с 2.0.6 один раз установите DEB вручную. Запускайте приложение из меню «Офис».
+- **Прежний профиль NEXTWord.** Используйте [next-word-lite 2.1.27](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/next-word-lite_2.1.27_amd64.deb), чтобы сохранить расположение локальной библиотеки.
 
 Начиная с 2.0.7 доступна проверка из приложения. Если кнопка недоступна или используется резервный режим WebKit, закройте редактор и вручную установите соответствующий пакет. Библиотеки Electron и WebKit хранятся отдельно.
 
@@ -158,19 +164,21 @@
 
 ## English
 
-**[Download NEXTOffice Lite 2.1.26](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.26)** · [Latest release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Template gallery](MODULES.md#english)
+**[Download NEXTOffice Lite 2.1.27](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.27)** · [Latest release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Template gallery](MODULES.md#english)
 
 Save open files and export important drafts before updating. In the Word or Sheet sidebar, open **Updates** and check for updates. Let the download and verification finish, then install and restart. For a manual upgrade, quit the app first and keep the same profile.
 
-- **Windows 10 and 11 x64.** Use [Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.26/NEXTOffice-Lite-2.1.26-Setup-x64.exe) for a new installation, [Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.26/NEXTOffice-Lite-2.1.26-Update-x64.exe) for NEXTOffice 2.0.2–2.1.25 or [the NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.26/NEXTWord-Lite-Update-x64.exe) for NEXTWord 1.4.9–1.4.14. WebView2 Runtime is required.
-- **macOS 13+ on Intel and Apple Silicon.** Press ⌘Q. Match the app name in Applications with the [NEXTOffice ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.26/NEXTOffice-Lite-2.1.26-macOS-Universal.zip) or [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.26/NEXTWord-Lite-2.1.26-macOS-Migration.zip). Extract the archive, replace the app in Applications and open it there. Use this manual procedure if the install button in 2.0.7–2.0.9 does not respond.
-- **Linux Mint 22 x64.** Choose the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.26/next-office-lite_2.1.26_amd64.deb) or [NEXTWord DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.26/next-word-lite_2.1.26_amd64.deb) for your existing profile. Install the NEXTOffice DEB manually once when upgrading from NEXTOffice 2.0.6.
+- **Windows 10 and 11 x64.** Use [Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/NEXTOffice-Lite-2.1.27-Setup-x64.exe) for a new installation, [Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/NEXTOffice-Lite-2.1.27-Update-x64.exe) for NEXTOffice 2.0.2–2.1.26 or [the NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/NEXTWord-Lite-Update-x64.exe) for NEXTWord 1.4.9–1.4.14. WebView2 Runtime is required.
+- **macOS 13+ on Intel and Apple Silicon.** Press ⌘Q. Match the app name in Applications with the [NEXTOffice ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/NEXTOffice-Lite-2.1.27-macOS-Universal.zip) or [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/NEXTWord-Lite-2.1.27-macOS-Migration.zip). Extract the archive, replace the app in Applications and open it there. Use this manual procedure if the install button in 2.0.7–2.0.9 does not respond.
+- **Linux Mint 22 x64.** Choose the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/next-office-lite_2.1.27_amd64.deb) or [NEXTWord DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/next-word-lite_2.1.27_amd64.deb) for your existing profile. Install the NEXTOffice DEB manually once when upgrading from NEXTOffice 2.0.6.
 
 **Dictation on Windows x64.** In Word, place the cursor and select **Dictate**. Setup includes GigaAM v4. After an update, the first use may download the 242 MB model from Hugging Face. Select **Dictate** again when verification finishes. Allow microphone access and speak in Russian or English for up to two minutes. Press Esc to cancel. Audio stays on your computer. This feature is unavailable on macOS and Linux in this release.
 
 **Next Drive on Windows.** Connect a drive letter or select a folder in File Explorer. Sync transfers entire files, including hidden sheets and metadata. To work offline, choose More → Always keep on this PC. Deleting a local file leaves its server copy intact. Before updating, wait for sync to finish and select Exit NEXTOffice in the tray menu.
 
-**Sharing in 2.1.26.** In Word or Sheet, select Account on the left to sign in, then Next Drive to browse shared files and folders. Selecting a presentation opens it in Show. Share on the ribbon opens options for the active tab. Confirm before uploading a local copy. A green globe marks a connected Team file. A gray globe means the connection has stopped. Folder membership applies to all documents in the folder.
+**XLSX in 2.1.27.** Open the original workbook to check phone numbers and identifiers. Sheet displays leading zeros stored as text or specified by a number mask. It cannot recover zeros already removed from a number without a mask. Open **XLSX details** in the status bar to review preserved features. If prompted to save a simplified copy, use a different name and compare the result with the original.
+
+**Sharing.** In Word or Sheet, select Account on the left to sign in, then Next Drive to browse shared files and folders. Selecting a presentation opens it in Show. Share on the ribbon opens options for the active tab. Confirm before uploading a local copy. A green globe marks a connected Team file. A gray globe means the connection has stopped. Folder membership applies to all documents in the folder.
 
 **Presentations with media.** Update all participants to 2.1.18 or later. In Show, embed any externally linked files, then create a shared copy in Team. Select a shared folder to grant the entire group access. The app encrypts embedded video and audio on your device and shows upload progress. Attachment storage is 512 MiB per presentation including previous versions. The document and each edit batch have a separate 16 MiB limit. Playback depends on system codecs. Close a Show tab with **×** to keep a copy in the local library.
 
