@@ -1,129 +1,108 @@
-![NEXTOffice · Документы, таблицы и презентации для стоматологов и ортодонтов](media/next-office.jpg)
-
 # NEXTOffice Lite
 
-**[Скачать](#скачать) · [Каталог 124 модулей](MODULES.md) · [Установка и обновления](INSTALL.md) · [English](#english)**
+**[Скачать последнюю версию](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest)** · [Установка и обновления](INSTALL.md) · [Шаблоны и макеты](MODULES.md) · [English](#english)
 
-NEXTOffice объединяет три редактора для работы с документами, расчётами и презентациями. Мы создаём их для повседневной работы и уделяем особое внимание задачам стоматологов и ортодонтов.
+Документы, таблицы и презентации в одном настольном приложении для **Windows, macOS и Linux**. Работайте с файлами на компьютере без регистрации и интернета. Для совместной работы откройте **«Команда»** и выберите, чем поделиться с коллегами.
 
-Представьте, что завтра у вас консультация. В **NEXTWord** вы готовите пояснения к фотографиям. В **NEXTSheet** считаете стоимость материалов. В **NEXTShow** показываете два снимка в одном ракурсе и двигаете границу между ними, чтобы пациент видел, что изменилось.
-
-## Наша цель
-
-Мы хотим сделать NEXTOffice лучшим редактором для подготовки и объяснения сложных материалов. Для нас важны три вещи.
-
-- **Сохранять замысел автора.** При открытии, редактировании и печати страницы должны выглядеть предсказуемо.
-- **Избавить от повторного ввода.** Один раз подготовленные текст и расчёты должны легко попадать в презентацию.
-- **Оставить контроль над материалами у автора.** Основная работа с файлами должна быть доступна на компьютере без регистрации и постоянного подключения к интернету.
+![NEXTOffice · Документы, таблицы и презентации для стоматологов и ортодонтов](media/next-office.jpg)
 
 ## Скачать
 
-| Система | Что скачать |
-| --- | --- |
-| Windows 10 и 11 · x64 | [Установщик 2.0.20](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/NEXTOffice-Lite-2.0.20-Setup-x64.exe) · [Обновление с 2.0.2–2.0.19](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/NEXTOffice-Lite-2.0.20-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP 2.0.20](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/NEXTOffice-Lite-2.0.20-macOS-Universal.zip) · [ZIP для NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/NEXTWord-Lite-2.0.20-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice 2.0.20, DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/next-office-lite_2.0.20_amd64.deb) · [Переход с NEXTWord, DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/next-word-lite_2.0.20_amd64.deb) |
+**[NEXTOffice Lite 2.1.17](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.17)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
-**NEXTOffice Lite** объединяет Word, Sheet и Show на всех трёх платформах. Проверенное обновление устанавливается при следующем запуске.
+| Система | Новая установка | Обновление и прежний профиль |
+| --- | --- | --- |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.17/NEXTOffice-Lite-2.1.17-Setup-x64.exe) | [С NEXTOffice 2.0.2–2.1.6](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.17/NEXTOffice-Lite-2.1.17-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.17/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.17/NEXTOffice-Lite-2.1.17-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.17/NEXTOffice-Lite-2.1.17-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.17/NEXTWord-Lite-2.1.17-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.17/next-office-lite_2.1.17_amd64.deb) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.17/next-office-lite_2.1.17_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.17/next-word-lite_2.1.17_amd64.deb) |
 
-## Что нового в 2.0.20
+Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». На Linux сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
-Для удаления слайда нажмите корзину при наведении на миниатюру или выберите «Удалить слайд» в меню по правому клику. Для отмены нажмите Ctrl+Z или ⌘Z. Show также распознаёт WebM, MKV, AVI, TIFF, BMP, GIF, SVG и AVIF. Доступность кодеков зависит от системы. Для GIF используется первый кадр, для TIFF первая страница.
+## Что нового
 
-- При запуске из файлового менеджера презентации открываются сразу в **Show**, книги XLSX в **Sheet**, текстовые документы в **Word**. Предыдущая вкладка больше не появляется перед выбранным файлом.
-- Большие презентации открываются тем же способом, что и из редактора. Мы убрали отдельное ограничение в 96 МБ для презентаций при запуске через систему.
-- Show распознаёт встроенные MOV и MP4, читает базовые переходы и эффекты PowerPoint. Воспроизведение зависит от кодеков системы. Если кодек недоступен, можно сохранить исходный ролик отдельно.
-- Пустые настройки перехода и слайды с одним видео больше не вызывают ложных предупреждений. Оставшиеся замечания открываются по кнопке **«Импорт»** внизу редактора.
+В версии **2.1.17** можно собрать документы проекта в общей папке и выдать доступ всей группе. В Sheet появилась галерея с 24 заполненными примерами и поиском по названию и столбцам.
 
-## Видео и сохранение презентаций
+### NEXTOffice Team · Общие папки
 
-**Видеопросмотр в Show.** Откройте PPTX и нажмите на встроенный ролик. Пауза, звук и перемотка доступны в редакторе и при показе. Кнопка «Скрыть видео» позволяет работать с объектами под роликом. Чтобы вернуть плеер, нажмите «Показать видео».
+Представьте, что команда открывает новый кабинет. В Word вы записываете решения со встречи, в Sheet ведёте смету, а в Show готовите презентацию. Положите эти три файла в одну папку. Коллеги, которым вы открыли доступ, увидят и следующие добавленные документы.
 
-- Для воспроизведения рекомендуем MP4 с H.264. Нужен поддерживаемый системой кодек. На слайде доступно до восьми вложений. Внешние ссылки на видео автоматически не загружаются.
-- Сняты лимиты в 180 МБ на презентацию и 32 МБ на видео. Для больших презентаций требуется достаточно оперативной памяти.
-- Для сохранения исходного оформления и встроенных роликов после правки текста экспортируйте открытый файл сразу в PPTX. Если изменения требуют пересборки слайдов, Show предупредит о возможных потерях.
+![Общая папка «Новый кабинет» с тремя участниками, презентацией, сметой и протоколом встречи](media/team-folder.png)
 
-**Sheet и Word.** Улучшено открытие и сохранение книг XLSX. В Word для Windows кнопки диктовки переехали на ленту.
+1. Обновите приложения всех участников до 2.1.17 или новее. Нажмите значок с двумя силуэтами и войдите в **«Команду»**. Для нового аккаунта подтвердите почту.
+2. Нажмите **«Создать папку»**. В разделе **«Участники папки»** укажите почту коллеги и его публичный код. Сверьте код с коллегой по независимому каналу.
+3. Выберите **просмотр**, **комментирование** или **редактирование**. Владелец управляет доступом, редакторы могут добавлять документы.
+4. Откройте локальный файл, вернитесь в папку и нажмите **«Добавить документ»**. Владельцем общей копии станет владелец папки. Для отдельного файла по-прежнему доступна команда **«Создать общую копию»**.
 
-## Диктовка и оформление
+Права группы распространяются на все документы папки, историю и комментарии. В истории видно, кто и когда вносил правки. Прошлый вариант можно восстановить. При отзыве доступа приложение меняет ключи папки и документов. Уже сохранённые у получателя копии остаются у него.
 
-**Голосовой ввод в Word для Windows.** Поставьте курсор в документ и нажмите **«Диктовать»**. GigaAM v4 автоматически распознаёт русский и английский. Нажмите **«Остановить»**, чтобы закончить запись, или **Esc**, чтобы отменить. Одна запись длится до двух минут.
+**Team работает в пилотном режиме.** Используйте тестовые данные без сведений о пациентах. Сохраните личный резервный код отдельно и никому не передавайте. [Вход, восстановление доступа и ограничения Team](INSTALL.md#совместная-работа)
 
-- Распознавание идёт локально. Аудио остаётся на компьютере.
-- Полный установщик Windows включает модель. При обновлении приложения первая диктовка может потребовать загрузки 242 МБ с Hugging Face. Видны прогресс и объём загрузки. После проверки файла нажмите «Диктовать» ещё раз.
-- Диктовка доступна в Windows 10 и 11 x64. В этом выпуске на Mac и Linux её нет.
+### NEXTSheet · 24 шаблона таблиц
 
-**Погода и маскоты.** Снежинки больше не сплющиваются, снег появляется плавнее. Включите «Погоду» в меню маскота, чтобы видеть эффекты по местному прогнозу. Когда окно неактивно, анимации приостанавливаются.
+В Sheet откройте меню документов и нажмите **«Шаблоны»** или используйте **Ctrl+Shift+N**. Выберите раздел или введите, например, «выручка». Щелчок по миниатюре создаст отдельную книгу. Замените числа в «Заказе», и формулы пересчитают суммы.
 
-**Если кнопка установки не работает на Mac 2.0.7–2.0.9**, сохраните документы, закройте приложение через ⌘Q и замените его в «Программах» из ZIP с тем же именем приложения.
+[![Галерея Sheet с примерами заполнения бюджета, заказа, сметы и графика смен](media/sheet-templates.png)](MODULES.md#шаблоны-sheet)
 
-**Обновление с NEXTWord Lite 1.4.9–1.4.14.** Сохраните важные черновики в файлы и откройте «Обновления». При сбое проверки закройте редактор и скачайте [обновление для Windows](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/NEXTWord-Lite-Update-x64.exe), [пакет для Linux](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/next-word-lite_2.0.20_amd64.deb) или [пакет для Mac с прежним профилем](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.0.20/NEXTWord-Lite-macOS.app.tar.gz). Универсальный ZIP создаёт отдельный профиль NEXTOffice.
-
-[Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases) · [Как выбрать файл и установить обновление](INSTALL.md)
+[Все 24 шаблона по разделам](MODULES.md#шаблоны-sheet) · [Шаблоны Word](MODULES.md#шаблоны-word) · [48 медицинских тем Show](MODULES.md#медицинские-презентации)
 
 ## Три редактора в работе
 
-В объединённой версии переключайтесь между редакторами в верхней части окна. Нажмите на снимок, чтобы открыть его в полном размере.
+Откройте DOCX, XLSX или PPTX из файлового менеджера. Приложение сразу выберет подходящий редактор. Вкладки сохраняют порядок и сужаются при нехватке места. Команда «Создать» открывает новый файл в текущем редакторе. В меню библиотеки можно скрыть запись из списка или перейти к исходному файлу.
 
 | NEXTWord | NEXTSheet | NEXTShow |
 | --- | --- | --- |
 | [![Окно текстового редактора](media/desktop-word.png)](media/desktop-word.png) | [![Таблица и диаграмма](media/desktop-sheet.png)](media/desktop-sheet.png) | [![Редактор слайдов](media/desktop-show.png)](media/desktop-show.png) |
 
-### NEXTWord · Документы
+### NEXTWord · Документы и PDF
 
-Начните с пустой страницы или шаблона. Используйте стили, оглавление, изображения с обтеканием, таблицы и формулы. Миниатюры помогают перейти к нужному листу, а границы страниц показывают, где прервётся текст при печати.
+Начните с [шаблона](MODULES.md#шаблоны-word) или пустой страницы. Используйте стили, оглавление, изображения с обтеканием, таблицы и формулы. Возвращайтесь к черновикам и прошлым версиям.
 
-![Демонстрация NEXTWord с фотопротоколом и пояснением к встрече](media/word.png)
+![Пример фотопротокола и пояснений в NEXTWord](media/word.png)
 
-- Открывайте DOCX и ODT. Для Apple Pages доступен импорт и просмотр встроенного эскиза, если он есть. При преобразовании сложная вёрстка может меняться.
-- Просматривайте PDF в исходной вёрстке и удаляйте лишние страницы.
-- Проверяйте русское и английское правописание, добавляйте термины в личный или командный словарь. Для медицины и стоматологии подготовлены дополнительные словари RU/EN.
-- Возвращайтесь к черновикам и предыдущим версиям.
+- **Форматы.** Открывайте DOCX и ODT, импортируйте Apple Pages. При преобразовании сложная вёрстка может измениться.
+- **PDF.** В режиме «Текстовая копия» можно исправить отдельные строки и экспортировать копию. Для сканов потребуется распознавание. Шрифты могут отличаться. [Что сохраняется при экспорте](INSTALL.md#частые-вопросы)
+- **Правописание.** Доступны русские и английские словари, включая медицинские и стоматологические термины.
+- **Диктовка в Windows x64.** Нажмите «Диктовать» на ленте. GigaAM v4 распознаёт русский и английский на компьютере. Полный установщик включает модель. После обновления может понадобиться однократная загрузка 242 МБ. На macOS и Linux диктовка в этой версии недоступна.
 
-### NEXTSheet · Расчёты
+### NEXTSheet · Расчёты и макросы
 
-Составьте смету, выделите нужные строки и проверьте итог. В примере на экране формула `=СУММ(D2:D5)` складывает расходы по четырём позициям. Все числа в демонстрации условные.
+Открывайте XLSX, CSV и TSV. Для нескольких листов используйте XLSX. Нажмите **Shift+F3**, чтобы найти одну из 125 функций на русском или английском.
 
-![Демонстрация NEXTSheet с расчётом стоимости материалов](media/sheet.png)
+![Расчёт стоимости материалов в NEXTSheet](media/sheet.png)
 
-- Открывайте XLSX, CSV и TSV. Для книги с несколькими листами используйте XLSX.
-- Найдите одну из 125 функций по названию на русском или английском через **Shift + F3**.
-- Постройте диаграмму по диапазону ячеек. В объединённой версии нажмите **«В презентацию»**, чтобы перенести выделенные данные на слайд.
+- В разделе «Сервис» запишите макрос с относительными или абсолютными адресами и повторите действия на новом диапазоне. Запись хранится в локальной библиотеке. В экспорт XLSX и общую копию она не входит.
+- Постройте диаграмму по выделенным ячейкам. Удалить её можно кнопкой на самой диаграмме, вернуть — через Ctrl+Z.
+- Выделите диапазон и нажмите «В презентацию», чтобы перенести данные на слайд.
 
 ### NEXTShow · Презентации
 
-Соберите презентацию из текста, готового сценария или отдельных слайдов. Для фотопротокола есть рамки с подписями ракурсов. Для сравнения двух визитов используйте макет «Было / Стало» и снимки с одинакового ракурса. Программа не выравнивает фотографии автоматически.
+Соберите слайды из [124 макетов](MODULES.md#124-макета-слайдов) или откройте готовую презентацию. В разделе «Медицина» есть **восемь направлений по шесть тем**. Каждую можно открыть в обычном или анимированном варианте. Для ортодонтии также предусмотрены [10 готовых сценариев](MODULES.md#готовые-презентации).
 
-![Демонстрация NEXTShow с последовательностью слайдов для консультации](media/show.png)
+![Слайды для консультации в NEXTShow](media/show.png)
 
-**124 модуля** — это отдельные макеты слайдов. **10 сценариев для ортодонтии** — готовые последовательности слайдов для разных задач. В коллекции также есть **9 анимированных серий**.
+- **Сравнение «Было / Стало».** Добавьте два снимка с одного ракурса и перемещайте границу между ними. Совместите снимки заранее.
+- **Оформление.** Редактируйте текст прямо на слайде. Цвет фона можно применить к одному слайду или ко всей презентации. Для удаления слайда наведите курсор на миниатюру или откройте её контекстное меню.
+- **Видео в PPTX.** Нажмите на ролик в редакторе или во время показа. Доступны пауза, звук и перемотка. Воспроизведение зависит от кодеков системы. Замечания к файлу доступны по кнопке «Импорт».
+- **Сохранение.** Для дальнейшей работы сохраните проект в `.nextshow`. Для PowerPoint экспортируйте `.pptx`. Если вы исправили только текст в исходном PPTX, экспортируйте его сразу после правки, чтобы сохранить исходные объекты и видео. При пересборке слайдов часть эффектов и объектов может измениться.
 
-[![Обложки десяти ортодонтических сценариев NEXTShow](media/orthodontics.jpg)](MODULES.md)
+## Оформление и помощь
 
-[Посмотреть все макеты и сценарии](MODULES.md)
+Через значок маскота выберите персонажа и включите «Погоду». Эффекты подбираются по местному прогнозу. [Геопозиция, диктовка и работа с файлами](INSTALL.md#частые-вопросы)
 
-Сохраните проект в `.nextshow`, чтобы продолжить работу. Для PowerPoint экспортируйте `.pptx`. Текст и простые фигуры можно менять в PowerPoint, а диаграммы и иллюстрации передаются как изображения. Для демонстрации с анимацией доступен автономный показ.
+Шаблоны помогают оформить материал. Клиническое содержание проверяет специалист. Локальные проекты NEXTShow хранятся в профиле без шифрования. Перед передачей проверьте фотографии, подписи, заметки и метаданные.
 
-## Материалы и обратная связь
+[Сообщить об ошибке или предложить улучшение](https://github.com/Nextwordtext/NEXTWord-Releases/issues/new). Укажите версию приложения, систему, формат файла и шаги для воспроизведения. Обсуждения публичные. Используйте только вымышленные данные.
 
-В галерее приведены демонстрационные примеры с сайта NEXT. Шаблоны помогают оформить материал. Клиническое содержание проверяет специалист. Проекты NEXTShow хранятся в локальном профиле без шифрования. Перед передачей проверьте фотографии, подписи, заметки докладчика и метаданные.
-
-[Сообщить об ошибке или предложить улучшение](https://github.com/Nextwordtext/NEXTWord-Releases/issues/new). Укажите версию приложения, систему, формат файла и шаги, после которых возникла проблема. Обсуждения публичные. Для примера используйте только вымышленные данные.
-
-Здесь публикуются официальные сборки, описания выпусков и материалы проекта. Исходный код приложений хранится отдельно.
+Здесь публикуются официальные сборки, описания выпусков и демонстрационные материалы NEXTOffice. Исходный код приложений хранится отдельно.
 
 ## English
 
-**NEXTOffice Lite** brings together writing, spreadsheets and presentations. Our goal is to make it the best everyday editor for explaining complex work, with a particular focus on dentistry and orthodontics.
+**[Download the latest NEXTOffice Lite release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest)** · [Installation and updates](INSTALL.md#english) · [Template gallery](MODULES.md#english) · [Report an issue](https://github.com/Nextwordtext/NEXTWord-Releases/issues/new)
 
-- **NEXTWord** supports rich text, page previews, tables, images, local drafts and Russian and English spelling. Open DOCX and ODT, import Pages documents and review PDF pages. Complex formatting may change during conversion.
-- **NEXTSheet** supports XLSX, CSV and TSV, charts and 125 functions. In the combined edition, send a selected range to a slide.
-- **NEXTShow** includes [124 slide layouts and 10 orthodontic decks](MODULES.md), photo comparisons and animated presentations. Save the editable project as `.nextshow` or export a PowerPoint copy.
+NEXTOffice Lite is a desktop suite for Windows, macOS and Linux. Open and edit local files offline without an account. Sign in to NEXTOffice Team when you want to share a copy.
 
-Version 2.0.20 opens files directly in the matching editor, removes the separate 96 MB system launch limit for presentations and recognizes embedded MOV files and basic PowerPoint effects. Use the Import button for compatibility notes.
+**[Version 2.1.17](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.17)** adds shared folders and a gallery of 24 spreadsheet templates. Folder owners can grant view, comment or edit access to existing and future documents, including their history and comments. Editors can add documents. Everyone using a folder needs 2.1.17 or later. Team is a pilot. Use fictional examples without patient data. Keep your personal recovery code private.
 
-NEXTShow plays embedded PPTX videos in the editor and during a slide show. Click a video to play it. We recommend MP4 with H.264. The 180 MB presentation limit and 32 MB media limit have been removed. Large files still require sufficient memory. Export directly to PPTX after editing text to preserve original PowerPoint objects. Sheet improves XLSX support. Word for Windows now has dictation controls in the ribbon.
-
-Word on Windows x64 supports local GigaAM v4 dictation. Select **Dictate** to speak in Russian or English. Setup includes the model. After an update, first use may download 242 MB from Hugging Face. Audio stays on your computer. Dictation is unavailable on macOS and Linux in this release. Verified updates install on the next launch. On Mac, if the install button is unresponsive, quit the app and replace it in Applications using the ZIP matching its existing name. Linux Mint 22 x64 has a separate upgrade package for existing NEXTWord profiles. Install the NEXTOffice DEB manually once to upgrade from NEXTOffice 2.0.6. [Downloads](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Installation notes](INSTALL.md#english) · [Report an issue](https://github.com/Nextwordtext/NEXTWord-Releases/issues/new)
-
-The templates are for presenting information. NEXTShow projects are stored locally without encryption. Use fictional examples in public reports and never include patient information.
+- **NEXTWord** supports DOCX, ODT, local drafts, editable PDF text copies, and Russian and English spelling. Local GigaAM v4 dictation is available on Windows x64.
+- **NEXTSheet** supports XLSX, CSV, TSV, 125 functions, charts and local macro recording. Choose a template by its preview or search for a column heading.
+- **NEXTShow** includes 124 slide layouts and 48 medical topics across eight specialties. Each topic has a static and an animated version. Compare photos, play embedded PPTX video, save an editable `.nextshow` project or export a PowerPoint copy. Playback depends on system codecs.
