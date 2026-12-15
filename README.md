@@ -8,32 +8,42 @@
 
 ## Скачать
 
-**[NEXTOffice Lite 2.1.19](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.19)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
+**[NEXTOffice Lite 2.1.25](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.25)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
 | Система | Новая установка | Обновление и прежний профиль |
 | --- | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTOffice-Lite-2.1.19-Setup-x64.exe) | [С NEXTOffice 2.0.2–2.1.18](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTOffice-Lite-2.1.19-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTWord-Lite-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTOffice-Lite-2.1.19-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTOffice-Lite-2.1.19-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTWord-Lite-2.1.19-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/next-office-lite_2.1.19_amd64.deb) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/next-office-lite_2.1.19_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/next-word-lite_2.1.19_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/NEXTOffice-Lite-2.1.25-Setup-x64.exe) | [С NEXTOffice 2.0.2–2.1.24](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/NEXTOffice-Lite-2.1.25-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/NEXTOffice-Lite-2.1.25-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/NEXTOffice-Lite-2.1.25-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/NEXTWord-Lite-2.1.25-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/next-office-lite_2.1.25_amd64.deb) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/next-office-lite_2.1.25_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/next-word-lite_2.1.25_amd64.deb) |
 
 Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». На Linux сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
 ## Что нового
 
-### NEXTOffice Lite 2.1.19 · Совместная работа
+### NEXTOffice Lite 2.1.25 · Next Drive
 
-![Верхняя панель Show с общим документом «План лечения», зелёным глобусом, папкой и кнопкой «Предоставить доступ»](media/shared-controls.png)
+Перетащите документ с компьютера в **Next Drive** или прямо на общую папку. В Word, Sheet и Show можно открыть рабочую копию на другом компьютере под тем же аккаунтом. Для повторного открытия приложение использует локальный кэш и сверяет изменения с сервером. Неизменённые фото и видео загружаются из кэша, пока они в нём доступны.
+
+![Контурная кнопка Next Drive на синей панели Word и команда «Предоставить доступ» на ленте](media/shared-controls.png)
 
 | Что хотите сделать | Куда нажать |
 | --- | --- |
-| Найти файл коллеги или открыть папку группы | **«Общие документы»** на верхней панели |
-| Войти в Team, посмотреть свой публичный код или выйти из аккаунта | **Значок с двумя силуэтами** справа от папки |
-| Поделиться открытым файлом | **«Предоставить доступ»** справа на ленте. В узком окне кнопка называется **«Доступ»** |
-| Проверить, кто видит общую копию | Та же кнопка открывает права на документ или список участников всей папки |
+| Найти общие документы | **Next Drive** на синей панели слева в Word или сверху в Sheet и Show |
+| Создать документ или папку | **Next Drive → Создать**. При создании общей папки добавьте коллег через «Участники папки» |
+| Загрузить документы с компьютера | **Загрузить с диска** или перетащить файлы. Перед отправкой проверьте папку назначения и список участников |
+| Войти, выйти или узнать свой публичный код | **Аккаунт** со значком двух силуэтов |
+| Поделиться открытым файлом | **Предоставить доступ** на ленте. В узком окне кнопка называется **Доступ** |
+| Проверить права на общую копию | Та же кнопка покажет права на документ или участников папки |
+
+**Windows.** В Next Drive можно выбрать букву диска или [настроить синхронизацию локальной папки](INSTALL.md#next-drive-в-проводнике). Состояние видно в трее. При синхронизации передаётся исходный файл целиком, включая скрытые листы, комментарии и метаданные. Для выборочной загрузки используйте окно Next Drive и проверьте флажок «Сохранить оригинал для скачивания».
+
+**Перед установкой** сохраните документы. Если в трее работает Next Drive, дождитесь завершения синхронизации и выберите «Выйти из NEXTOffice». Новый установщик проверяет доступ к файлам до замены программы.
+
+**Интерфейс.** На узкой панели подписи команд сменяются значками. В тёмной теме Word подстраивает цвет чёрного текста на экране, сохраняя его при экспорте. Расширен английский перевод ленты, окон доступа и библиотеки Next Drive.
 
 **Зелёный глобус** на вкладке и рядом с названием отмечает документ, подключённый к Team. Если связь прервалась, глобус становится серым. Открыть файл могут только участники с правами доступа.
 
-Локальный файл останется на компьютере. Чтобы отправить общую копию, выберите папку или личный раздел и подтвердите отправку. [Как настроить доступ](INSTALL.md#совместная-работа)
+При отправке через «Предоставить доступ» локальный файл останется на компьютере. Выберите папку или личный раздел и подтвердите отправку общей копии. [Как настроить доступ](INSTALL.md#совместная-работа)
 
 В Word для Windows x64 диктовка работает локально на **GigaAM v4**. [Как начать диктовать](INSTALL.md#диктовка-в-windows)
 
@@ -61,7 +71,7 @@
 ![Общая папка «Новый кабинет» с тремя участниками, презентацией, сметой и протоколом встречи](media/team-folder.png)
 
 1. Для папок нужна версия 2.1.17 или новее. Для презентаций с вложениями нужна 2.1.18 или новее. Войдите в Team через значок с двумя силуэтами. Для нового аккаунта подтвердите почту.
-2. Нажмите **«Общие документы» → «Создать папку»**. В разделе **«Участники папки»** укажите почту коллеги и его публичный код. Сверьте код с коллегой по независимому каналу.
+2. Нажмите **Next Drive → «Создать папку»**. В разделе **«Участники папки»** укажите почту коллеги и его публичный код. Сверьте код с коллегой по независимому каналу.
 3. Выберите **просмотр**, **комментирование** или **редактирование**. Владелец управляет доступом, редакторы могут добавлять документы.
 4. Откройте локальный файл, вернитесь в папку и нажмите **«Добавить документ»**. Владельцем общей копии станет владелец папки. Для отдельного файла по-прежнему доступна команда **«Создать общую копию»**.
 
@@ -133,7 +143,9 @@
 
 NEXTOffice Lite is a desktop suite for Windows, macOS and Linux. Open and edit local files offline without an account. Sign in to NEXTOffice Team when you want to share a copy.
 
-**[Version 2.1.19](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.19)** adds **Shared documents** next to the account icon and **Share** on the ribbon in Word, Sheet and Show. Select the folder to browse the library. Use Share to send a copy of the active document or check existing access. A green globe marks a connected Team document. Only authorized users can open it.
+**[Version 2.1.25](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.25)** brings **Next Drive** to Word, Sheet and Show. Drag files into a shared folder or upload from your computer. Open Next Drive on the left in Word or at the top in Sheet and Show. Use Share to send a copy of the active document or check existing access. A green globe marks a connected Team document. Only authorized users can open it.
+
+**Windows sync.** Connect a drive letter or choose a local folder in Next Drive. Synced files include the full original, including hidden sheets and metadata. Wait for sync to finish and exit NEXTOffice from the tray before updating. Version 2.1.25 also improves English labels, responsive toolbars and dark mode text contrast.
 
 **Team presentations** can include video and audio. Each participant needs version 2.1.18 or later to open these copies. Embed linked files first. The app encrypts attachments on your device and displays transfer progress. You can close Show tabs with **×** and reopen presentations from your library.
 

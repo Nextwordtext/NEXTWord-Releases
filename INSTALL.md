@@ -2,7 +2,7 @@
 
 # Установка и обновления NEXTOffice Lite
 
-Инструкция для [версии 2.1.19](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.19). Word, Sheet и Show устанавливаются вместе. Для локальной работы регистрация не нужна. [Вход в Team и общие папки](#совместная-работа)
+Инструкция для [версии 2.1.25](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.25). Word, Sheet и Show устанавливаются вместе. Для локальной работы регистрация не нужна. [Вход в Team и общие папки](#совместная-работа)
 
 **Перед обновлением** сохраните открытые файлы и экспортируйте важные черновики. Если вы уже работали с Team, убедитесь, что сохранили личный резервный код. При ручном обновлении закройте приложение полностью.
 
@@ -16,11 +16,15 @@
 
 ## Windows 10 и 11 x64
 
+**Если запущен Next Drive**, дождитесь окончания синхронизации. В области уведомлений возле часов нажмите значок Next Drive правой кнопкой и выберите **«Выйти из NEXTOffice»**. В версиях до 2.1.25 крестик мог оставить программу работающей в фоне. Когда установщик попросит освободить файлы, после выхода нажмите «Повторить». Не пропускайте заблокированные файлы.
+
+В установленной версии 2.1.25 совместимый мастер сможет запросить штатный выход перед следующим обновлением. Если сохранение прервалось, вернитесь в приложение и проверьте открытые документы.
+
 | Что установлено | Какой файл открыть |
 | --- | --- |
-| Первая установка | [NEXTOffice Lite 2.1.19 · Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTOffice-Lite-2.1.19-Setup-x64.exe) |
-| NEXTOffice Lite 2.0.2–2.1.18 | [Обновление до 2.1.19 · Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTOffice-Lite-2.1.19-Update-x64.exe) |
-| NEXTWord Lite 1.4.9–1.4.14 | [Переход с NEXTWord Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTWord-Lite-Update-x64.exe) |
+| Первая установка | [NEXTOffice Lite 2.1.25 · Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/NEXTOffice-Lite-2.1.25-Setup-x64.exe) |
+| NEXTOffice Lite 2.0.2–2.1.24 | [Обновление до 2.1.25 · Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/NEXTOffice-Lite-2.1.25-Update-x64.exe) |
+| NEXTWord Lite 1.4.9–1.4.14 | [Переход с NEXTWord Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/NEXTWord-Lite-Update-x64.exe) |
 
 Для работы требуется Microsoft Edge WebView2 Runtime. Если пакет Update просит выбрать папку, укажите каталог с прежним приложением и WebView2Loader.dll. При первой установке используйте Setup. В установщике можно выбрать ассоциации файлов. По умолчанию отмечены все 35 поддерживаемых форматов. Выбор можно изменить.
 
@@ -30,19 +34,19 @@
 
 | Приложение в «Программах» | Что скачать |
 | --- | --- |
-| Первая установка или `NEXTOffice Lite.app` | [Универсальный ZIP NEXTOffice Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTOffice-Lite-2.1.19-macOS-Universal.zip) |
-| `NEXTWord Lite.app`, в том числе после перехода с 1.4.11 | [ZIP с прежним профилем NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTWord-Lite-2.1.19-macOS-Migration.zip) |
+| Первая установка или `NEXTOffice Lite.app` | [Универсальный ZIP NEXTOffice Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/NEXTOffice-Lite-2.1.25-macOS-Universal.zip) |
+| `NEXTWord Lite.app`, в том числе после перехода с 1.4.11 | [ZIP с прежним профилем NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/NEXTWord-Lite-2.1.25-macOS-Migration.zip) |
 
 1. Выйдите из редактора через **⌘Q**. Закрытие окна может оставить процесс запущенным.
 2. Распакуйте ZIP. Перетащите приложение в «Программы» через Finder. При обновлении замените приложение с тем же именем.
 3. Запустите его из «Программ» и проверьте версию. При запуске с образа диска или из временной папки macOS установщик может не суметь заменить приложение.
 
-**Если на 2.0.7–2.0.9 кнопка установки не реагирует**, выполните ручную замену через Finder по инструкции выше. Если у вас NEXTWord Lite 1.4.9–1.4.14, для его старого механизма обновления также доступен [архив TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTWord-Lite-macOS.app.tar.gz). Профили NEXTWord и NEXTOffice хранятся отдельно.
+**Если на 2.0.7–2.0.9 кнопка установки не реагирует**, выполните ручную замену через Finder по инструкции выше. Если у вас NEXTWord Lite 1.4.9–1.4.14, для его старого механизма обновления также доступен [архив TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/NEXTWord-Lite-macOS.app.tar.gz). Профили NEXTWord и NEXTOffice хранятся отдельно.
 
 ## Linux Mint 22 x64
 
-- **Первая установка или профиль NEXTOffice.** Установите [next-office-lite 2.1.19](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/next-office-lite_2.1.19_amd64.deb) через менеджер пакетов. При переходе с 2.0.6 один раз установите DEB вручную. Запускайте приложение из меню «Офис».
-- **Прежний профиль NEXTWord.** Используйте [next-word-lite 2.1.19](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/next-word-lite_2.1.19_amd64.deb), чтобы сохранить расположение локальной библиотеки.
+- **Первая установка или профиль NEXTOffice.** Установите [next-office-lite 2.1.25](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/next-office-lite_2.1.25_amd64.deb) через менеджер пакетов. При переходе с 2.0.6 один раз установите DEB вручную. Запускайте приложение из меню «Офис».
+- **Прежний профиль NEXTWord.** Используйте [next-word-lite 2.1.25](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/next-word-lite_2.1.25_amd64.deb), чтобы сохранить расположение локальной библиотеки.
 
 Начиная с 2.0.7 доступна проверка из приложения. Если кнопка недоступна или используется резервный режим WebKit, закройте редактор и вручную установите соответствующий пакет. Библиотеки Electron и WebKit хранятся отдельно.
 
@@ -50,7 +54,21 @@
 
 Встроенный установщик проверяет подпись обновления и контрольную сумму. В Windows используется самоподписанный сертификат. Сборки macOS подписаны локально без нотариального заверения Apple. Система может показать предупреждение. Скачивайте приложение из [официального раздела Releases](https://github.com/Nextwordtext/NEXTWord-Releases/releases).
 
+## Next Drive в Проводнике
+
+В Windows войдите в аккаунт и откройте **Next Drive**. В Word кнопка находится слева, в Sheet и Show — в верхней части окна.
+
+- **Диск.** Нажмите «Подключить диск», выберите свободную букву и подтвердите. В Проводнике появятся «Мой диск», «Общие папки» и «Доступные мне». Подключение при входе в Windows можно отключить.
+- **Своя папка.** Выберите «Проводник», проверьте путь, выберите папку или введите его вручную и нажмите «Включить синхронизацию». Для каждой общей папки подключение настраивается отдельно.
+- **Без сети.** Для файла с оригиналом в меню «Ещё» выберите «Хранить на этом ПК» и дождитесь подтверждения. «Освободить место» оставляет файл в облаке. Для совместной работы нужно подключение к серверу.
+- **Состав файла.** В синхронизируемых папках передаются полные исходники, в том числе скрытые листы и метаданные. В общей папке их могут скачать участники с доступом. Проверьте содержимое до подключения.
+- **Ограничения.** Синхронизируются DOCX, XLSX, PPTX, NEXTSHOW, ODT, RTF, CSV, TSV, MD, TXT и PDF. Помещайте файлы непосредственно в «Мой диск» или выбранную папку. Произвольные вложенные каталоги и файлы в корне виртуального диска не синхронизируются. Удаление локального файла оставляет серверную копию.
+
+Синхронизация работает, пока запущен NEXTOffice и выполнен вход. На macOS и Linux откройте Next Drive в самом редакторе.
+
 ## Совместная работа
+
+Для загрузки с компьютера откройте **Next Drive → Загрузить с диска** или перетащите файлы в окно Next Drive. Выберите папку и проверьте, кому доступен её состав. Если нужен исходный файл, включите «Сохранить оригинал для скачивания». Редактирование рабочей копии и хранение исходника выполняются отдельно.
 
 **Первый вход.** Нажмите на значок с двумя силуэтами и выберите «Создать аккаунт». Введите имя, адрес электронной почты, пароль от 12 символов и код из письма. Если у вас уже есть аккаунт с логином, войдите в него и выберите «Привязать почту». При обычном обновлении в том же профиле сохраняется действующий сеанс.
 
@@ -61,13 +79,13 @@
 1. Выберите нужную вкладку в Word, Sheet или Show. Справа на ленте нажмите **«Предоставить доступ»** или **«Доступ»** в узком окне.
 2. Для локального файла укажите название. Выберите личный раздел для отдельного доступа или папку для всей группы. Проверьте, кому станет доступна копия, и нажмите **«Отправить копию на сервер»**.
 3. Если вы владеете отдельным документом, укажите почту и публичный код участника, выберите права и нажмите **«Выдать доступ»**. Для документа в общей папке доступом управляет владелец папки. Изменение состава группы касается всех файлов в ней.
-4. Нажмите **«Общие документы»** слева от значка аккаунта, чтобы снова открыть общую копию. В её вкладке и у названия появится зелёный глобус. Серый означает, что связь с Team прервана. Перед закрытием проверьте статус синхронизации.
+4. Нажмите **Next Drive**, чтобы снова открыть общую копию. В её вкладке и у названия появится зелёный глобус. Серый означает, что связь с Team прервана. Перед закрытием проверьте статус синхронизации.
 
 Повторное нажатие кнопки доступа в подключённом документе откроет сведения о доступе. Участник без прав владельца увидит «Общий доступ».
 
 **Как создать папку для группы**
 
-1. Для общих папок нужна версия 2.1.17 или новее. Откройте «Общие документы» → «Создать папку».
+1. Для общих папок нужна версия 2.1.17 или новее. Откройте Next Drive → «Создать папку».
 2. Для каждого участника укажите почту и публичный код. Сверьте код с коллегой по независимому каналу. Назначьте просмотр, комментирование или редактирование.
 3. Владелец и редакторы могут добавлять документы. Владелец папки управляет общими копиями и составом группы. Когда нужен доступ к одному файлу, используйте «Создать общую копию» вне папки.
 4. Для переноса документа из «Мои» сначала отзовите отдельные разрешения на него. Вместе с файлом в папку попадут история версий и комментарии. Все участники группы получат к ним доступ.
@@ -140,17 +158,19 @@
 
 ## English
 
-**[Download NEXTOffice Lite 2.1.19](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.19)** · [Latest release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Template gallery](MODULES.md#english)
+**[Download NEXTOffice Lite 2.1.25](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.25)** · [Latest release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Template gallery](MODULES.md#english)
 
 Save open files and export important drafts before updating. In the sidebar, open **Updates** and check for updates. Let the download and verification finish, then install and restart. For a manual upgrade, quit the app first and keep the same profile.
 
-- **Windows 10 and 11 x64.** Use [Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTOffice-Lite-2.1.19-Setup-x64.exe) for a new installation, [Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTOffice-Lite-2.1.19-Update-x64.exe) for NEXTOffice 2.0.2–2.1.18 or [the NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTWord-Lite-Update-x64.exe) for NEXTWord 1.4.9–1.4.14. WebView2 Runtime is required.
-- **macOS 13+ on Intel and Apple Silicon.** Press ⌘Q. Match the app name in Applications with the [NEXTOffice ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTOffice-Lite-2.1.19-macOS-Universal.zip) or [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTWord-Lite-2.1.19-macOS-Migration.zip). Extract the archive, replace the app in Applications and open it there. Use this manual procedure if the install button in 2.0.7–2.0.9 does not respond.
-- **Linux Mint 22 x64.** Choose the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/next-office-lite_2.1.19_amd64.deb) or [NEXTWord DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/next-word-lite_2.1.19_amd64.deb) for your existing profile. Install the NEXTOffice DEB manually once when upgrading from NEXTOffice 2.0.6.
+- **Windows 10 and 11 x64.** Use [Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/NEXTOffice-Lite-2.1.25-Setup-x64.exe) for a new installation, [Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/NEXTOffice-Lite-2.1.25-Update-x64.exe) for NEXTOffice 2.0.2–2.1.24 or [the NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/NEXTWord-Lite-Update-x64.exe) for NEXTWord 1.4.9–1.4.14. WebView2 Runtime is required.
+- **macOS 13+ on Intel and Apple Silicon.** Press ⌘Q. Match the app name in Applications with the [NEXTOffice ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/NEXTOffice-Lite-2.1.25-macOS-Universal.zip) or [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/NEXTWord-Lite-2.1.25-macOS-Migration.zip). Extract the archive, replace the app in Applications and open it there. Use this manual procedure if the install button in 2.0.7–2.0.9 does not respond.
+- **Linux Mint 22 x64.** Choose the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/next-office-lite_2.1.25_amd64.deb) or [NEXTWord DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.25/next-word-lite_2.1.25_amd64.deb) for your existing profile. Install the NEXTOffice DEB manually once when upgrading from NEXTOffice 2.0.6.
 
 **Dictation on Windows x64.** In Word, place the cursor and select **Dictate**. Setup includes GigaAM v4. After an update, the first use may download the 242 MB model from Hugging Face. Select **Dictate** again when verification finishes. Allow microphone access and speak in Russian or English for up to two minutes. Press Esc to cancel. Audio stays on your computer. This feature is unavailable on macOS and Linux in this release.
 
-**Sharing in 2.1.19.** Select Shared documents to browse files and folders, or the people icon to sign in. Share on the ribbon opens options for the active tab. Confirm before uploading a local copy. A green globe marks a connected Team file. A gray globe means the connection has stopped. Folder membership applies to all documents in the folder.
+**Next Drive on Windows.** Connect a drive letter or select a folder in File Explorer. Sync transfers entire files, including hidden sheets and metadata. To work offline, choose More → Always keep on this PC. Deleting a local file leaves its server copy intact. Before updating, wait for sync to finish and select Exit NEXTOffice in the tray menu.
+
+**Sharing in 2.1.25.** Select Next Drive to browse files and folders, or the people icon to sign in. Share on the ribbon opens options for the active tab. Confirm before uploading a local copy. A green globe marks a connected Team file. A gray globe means the connection has stopped. Folder membership applies to all documents in the folder.
 
 **Presentations with media.** Update all participants to 2.1.18 or later. In Show, embed any externally linked files, then create a shared copy in Team. Select a shared folder to grant the entire group access. The app encrypts embedded video and audio on your device and shows upload progress. Attachment storage is 512 MiB per presentation including previous versions. The document and each edit batch have a separate 16 MiB limit. Playback depends on system codecs. Close a Show tab with **×** to keep a copy in the local library.
 
