@@ -2,27 +2,46 @@
 
 **[Скачать последнюю версию](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest)** · [Установка и обновления](INSTALL.md) · [Шаблоны и макеты](MODULES.md) · [English](#english)
 
-Документы, таблицы и презентации в одном настольном приложении для **Windows, macOS и Linux**. Работайте с файлами на компьютере без регистрации и интернета. Для совместной работы откройте **«Команда»** и выберите, чем поделиться с коллегами.
+Документы, таблицы и презентации в одном настольном приложении для **Windows, macOS и Linux**. Работайте с файлами на компьютере без регистрации и интернета. Для совместной работы нажмите **«Предоставить доступ»** на ленте Word, Sheet или Show.
 
 ![NEXTOffice · Документы, таблицы и презентации для стоматологов и ортодонтов](media/next-office.jpg)
 
 ## Скачать
 
-**[NEXTOffice Lite 2.1.18](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.18)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
+**[NEXTOffice Lite 2.1.19](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.19)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
 | Система | Новая установка | Обновление и прежний профиль |
 | --- | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.18/NEXTOffice-Lite-2.1.18-Setup-x64.exe) | [С NEXTOffice 2.0.2–2.1.17](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.18/NEXTOffice-Lite-2.1.18-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.18/NEXTWord-Lite-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.18/NEXTOffice-Lite-2.1.18-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.18/NEXTOffice-Lite-2.1.18-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.18/NEXTWord-Lite-2.1.18-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.18/next-office-lite_2.1.18_amd64.deb) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.18/next-office-lite_2.1.18_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.18/next-word-lite_2.1.18_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTOffice-Lite-2.1.19-Setup-x64.exe) | [С NEXTOffice 2.0.2–2.1.18](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTOffice-Lite-2.1.19-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTOffice-Lite-2.1.19-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTOffice-Lite-2.1.19-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/NEXTWord-Lite-2.1.19-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/next-office-lite_2.1.19_amd64.deb) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/next-office-lite_2.1.19_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.19/next-word-lite_2.1.19_amd64.deb) |
 
 Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». На Linux сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
 ## Что нового
 
+### NEXTOffice Lite 2.1.19 · Совместная работа
+
+![Верхняя панель Show с общим документом «План лечения», зелёным глобусом, папкой и кнопкой «Предоставить доступ»](media/shared-controls.png)
+
+| Что хотите сделать | Куда нажать |
+| --- | --- |
+| Найти файл коллеги или открыть папку группы | **«Общие документы»** на верхней панели |
+| Войти в Team, посмотреть свой публичный код или выйти из аккаунта | **Значок с двумя силуэтами** справа от папки |
+| Поделиться открытым файлом | **«Предоставить доступ»** справа на ленте. В узком окне кнопка называется **«Доступ»** |
+| Проверить, кто видит общую копию | Та же кнопка открывает права на документ или список участников всей папки |
+
+**Зелёный глобус** на вкладке и рядом с названием отмечает документ, подключённый к Team. Если связь прервалась, глобус становится серым. Открыть файл могут только участники с правами доступа.
+
+Локальный файл останется на компьютере. Чтобы отправить общую копию, выберите папку или личный раздел и подтвердите отправку. [Как настроить доступ](INSTALL.md#совместная-работа)
+
+В Word для Windows x64 диктовка работает локально на **GigaAM v4**. [Как начать диктовать](INSTALL.md#диктовка-в-windows)
+
+## Презентации и папки
+
 ### NEXTShow · Видео в общей презентации
 
-В **2.1.18** коллеги могут смотреть встроенные ролики прямо на слайдах. Откройте презентацию, проверьте воспроизведение и выберите **«Команда» → «Создать общую копию»**. Для работы всей группой укажите общую папку. При отправке вы увидите, сколько мегабайт передано, общий объём и процент выполнения.
+Начиная с **2.1.18** коллеги могут смотреть встроенные ролики прямо на слайдах. Откройте презентацию, проверьте воспроизведение и выберите **«Предоставить доступ»**. Для работы всей группой укажите общую папку. При отправке вы увидите, сколько мегабайт передано, общий объём и процент выполнения.
 
 ![Отправка презентации с видео в общую папку NEXTOffice Team](media/team-video.png)
 
@@ -41,8 +60,8 @@
 
 ![Общая папка «Новый кабинет» с тремя участниками, презентацией, сметой и протоколом встречи](media/team-folder.png)
 
-1. Для папок нужна версия 2.1.17 или новее. Для презентаций с вложениями нужна 2.1.18. Нажмите значок с двумя силуэтами и войдите в **«Команду»**. Для нового аккаунта подтвердите почту.
-2. Нажмите **«Создать папку»**. В разделе **«Участники папки»** укажите почту коллеги и его публичный код. Сверьте код с коллегой по независимому каналу.
+1. Для папок нужна версия 2.1.17 или новее. Для презентаций с вложениями нужна 2.1.18 или новее. Войдите в Team через значок с двумя силуэтами. Для нового аккаунта подтвердите почту.
+2. Нажмите **«Общие документы» → «Создать папку»**. В разделе **«Участники папки»** укажите почту коллеги и его публичный код. Сверьте код с коллегой по независимому каналу.
 3. Выберите **просмотр**, **комментирование** или **редактирование**. Владелец управляет доступом, редакторы могут добавлять документы.
 4. Откройте локальный файл, вернитесь в папку и нажмите **«Добавить документ»**. Владельцем общей копии станет владелец папки. Для отдельного файла по-прежнему доступна команда **«Создать общую копию»**.
 
@@ -114,7 +133,9 @@
 
 NEXTOffice Lite is a desktop suite for Windows, macOS and Linux. Open and edit local files offline without an account. Sign in to NEXTOffice Team when you want to share a copy.
 
-**[Version 2.1.18](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.18)** lets you share presentations with embedded video and audio in Team. Each participant needs version 2.1.18 or later to open these copies. Embed linked files first. The app encrypts attachments on your device and displays transfer progress. You can close Show tabs with **×** and reopen presentations from your library.
+**[Version 2.1.19](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.19)** adds **Shared documents** next to the account icon and **Share** on the ribbon in Word, Sheet and Show. Select the folder to browse the library. Use Share to send a copy of the active document or check existing access. A green globe marks a connected Team document. Only authorized users can open it.
+
+**Team presentations** can include video and audio. Each participant needs version 2.1.18 or later to open these copies. Embed linked files first. The app encrypts attachments on your device and displays transfer progress. You can close Show tabs with **×** and reopen presentations from your library.
 
 **Shared folders.** Folder owners can grant view, comment or edit access to existing and future documents, including their history and comments. Editors can add documents. Folders without attachments work from version 2.1.17. Team is a pilot. Use fictional examples without patient data. Keep your personal recovery code private.
 
