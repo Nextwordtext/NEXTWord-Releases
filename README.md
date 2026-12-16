@@ -8,17 +8,25 @@
 
 ## Скачать
 
-**[NEXTOffice Lite 2.1.27](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.27)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
+**[NEXTOffice Lite 2.1.28](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.28)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
 | Система | Новая установка | Обновление и прежний профиль |
 | --- | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/NEXTOffice-Lite-2.1.27-Setup-x64.exe) | [С NEXTOffice 2.0.2–2.1.26](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/NEXTOffice-Lite-2.1.27-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/NEXTWord-Lite-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/NEXTOffice-Lite-2.1.27-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/NEXTOffice-Lite-2.1.27-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/NEXTWord-Lite-2.1.27-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/next-office-lite_2.1.27_amd64.deb) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/next-office-lite_2.1.27_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.27/next-word-lite_2.1.27_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.28/NEXTOffice-Lite-2.1.28-Setup-x64.exe) | [С NEXTOffice 2.0.2–2.1.27](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.28/NEXTOffice-Lite-2.1.28-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.28/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.28/NEXTOffice-Lite-2.1.28-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.28/NEXTOffice-Lite-2.1.28-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.28/NEXTWord-Lite-2.1.28-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.28/next-office-lite_2.1.28_amd64.deb) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.28/next-office-lite_2.1.28_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.28/next-word-lite_2.1.28_amd64.deb) |
 
 Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели Word или Sheet. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». На Linux сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
 ## Что нового
+
+### NEXTOffice Lite 2.1.28 · Открытие PDF
+
+Откройте PDF через меню NEXTOffice или перетащите его в окно Show. Документ откроется в **просмотрщике Word**. Чтобы продолжить работу над презентацией, вернитесь в Show.
+
+- В PDF с текстовым слоем можно выделять и копировать текст. Для редактирования выберите **«Текстовая копия»**.
+- В **Next Drive** появился фильтр **PDF**. Если для текущей версии сохранён исходный файл, Word откроет его локальную копию. При загрузке без оригинала сохраняются только изображения страниц.
+- Старые документы, которые сохранились только в виде слайдов, могут открываться в Show. Чтобы получить доступ к исходному тексту, откройте оригинальный PDF.
 
 ### NEXTOffice Lite 2.1.27 · Таблицы XLSX
 
@@ -166,7 +174,11 @@
 
 NEXTOffice Lite is a desktop suite for Windows, macOS and Linux. Open and edit local files offline without an account. Sign in to NEXTOffice Team when you want to share a copy.
 
-**[Version 2.1.27](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.27)** improves **XLSX** support in Sheet. Phone numbers fit narrow columns, and rows expand for wrapped text on screen and in print. Text and number masks retain leading zeros. Sheet also handles more date, time and currency formats. Select **XLSX details** in the status bar to see which workbook features are preserved when you edit individual cells.
+**[Version 2.1.28](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.28)** opens PDF files in the **Word PDF viewer**, including when you open a file from Show or drop it onto the presentation window. Switch back to Show to resume your presentation.
+
+**Next Drive** adds a PDF icon and filter. Word opens a local copy of the original if it is available for the current revision. Uploads without the original preserve page images only. Older files stored as slides may still open in Show.
+
+**Sheet** includes the XLSX improvements introduced in 2.1.27. Phone numbers fit narrow columns, and rows expand for wrapped text on screen and in print. Text and number masks retain leading zeros. Sheet also handles more date, time and currency formats. Select **XLSX details** in the status bar to see which workbook features are preserved when you edit individual cells.
 
 **Navigation.** Word and Sheet put **Next Drive**, **Account**, **Theme** and **Export** in the same order on the Word and Sheet sidebars. To open a shared presentation, select it in Next Drive in Word or Sheet. It opens in Show, where the orange sidebar has Theme and Export. Use **Share** on the ribbon in any editor to share a copy or check access. A green globe marks a connected Team document. Only authorized users can open it.
 
