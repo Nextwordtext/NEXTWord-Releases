@@ -2,13 +2,13 @@
 
 # Установка и обновления NEXTOffice Lite
 
-Инструкция для [версии 2.1.29](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.29). Word, Sheet и Show устанавливаются вместе. Для локальной работы регистрация не нужна. [Вход в Team и общие папки](#совместная-работа)
+Инструкция для [версии 2.1.34](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.34). Word, Sheet и Show устанавливаются вместе. Для локальной работы регистрация не нужна. [Вход в Team и общие папки](#совместная-работа) · [Организации](#организации-в-next-drive) · [Подключение папок](#синхронизация-папок-организации)
 
 **Перед обновлением** сохраните открытые файлы и экспортируйте важные черновики. Если вы уже работали с Team, убедитесь, что сохранили личный резервный код. При ручном обновлении закройте приложение полностью.
 
 ## Макросы в NEXTSheet
 
-В версии **2.1.29** можно настроить расчёт суммы заказа при вводе количества. Попробуйте на новой пустой книге.
+В Sheet можно настроить расчёт суммы заказа при вводе количества. Попробуйте на новой пустой книге.
 
 1. Введите в A2 количество, например 2, а в B2 цену, например 350. Выберите A2.
 2. Откройте **Сервис → Записать макрос → Относительные ссылки**. Выберите C2, введите `=A2*B2` и нажмите Enter.
@@ -22,11 +22,13 @@
 
 Записанные значения могут содержать личные данные. Макросы хранятся в локальном профиле. Другие участники общей книги увидят результаты изменений. При экспорте в XLSX сами макросы не включаются в файл. NEXTSheet не выполняет код VBA, Office Scripts или Apps Script и не запускает макросы по расписанию.
 
-## Открытие PDF в версии 2.1.28
+## Открытие PDF
 
 Выберите «Открыть» в NEXTOffice и укажите файл PDF. Даже если вы работаете в Sheet или Show, документ откроется в просмотрщике Word. Текст из исходного PDF можно выделить и скопировать, если в файле есть текстовый слой.
 
 В Next Drive выберите фильтр **PDF**. Для новых загрузок с пометкой «Изображения страниц» доступно только изображение каждой страницы. Чтобы сохранить текстовый слой при загрузке, включите сохранение оригинала. В общей папке участники с доступом к документу смогут скачать исходник со всеми его метаданными.
+
+При восстановлении прежней версии Next Drive сохраняет исходный PDF, если он был загружен вместе с этой версией. Текстовый слой остаётся доступен для поиска и копирования. Для сканов и копий, состоящих только из изображений, потребуется распознавание.
 
 Если старый файл в Next Drive открывается как презентация, проверьте, сохранился ли оригинал PDF. Более ранние версии могли преобразовать страницы в слайды. Откройте исходный PDF с диска, если он у вас есть.
 
@@ -36,11 +38,15 @@
 
 При правке отдельных ячеек сохраните книгу в XLSX, чтобы оставить исходные примечания, ссылки и колонтитулы. Список таких элементов доступен по кнопке **«Особенности XLSX»** в строке состояния. Если Sheet предлагает упрощённую копию, сохраните её под другим именем и сравните с оригиналом.
 
+В 2.1.34 исправлены округление и расчёт `SUBTOTAL`. Например, при суммировании код `9` учитывает вручную скрытые строки, а `109` пропускает их. Оба пропускают отфильтрованные строки и вложенные промежуточные итоги. При экспорте XLSX введённое значение `15%` сохраняется числом `0,15` с процентным форматом.
+
 ## Обновление из приложения
 
 1. В Word или Sheet нажмите «Обновления» на левой панели и выберите «Проверить обновления».
 2. Если загрузка в фоне выключена, нажмите «Загрузить обновление». В окне видны проценты и объём скачанного пакета.
 3. Дождитесь проверки пакета. Нажмите «Установить и перезапустить» или закройте приложение и запустите его снова. После запуска проверьте номер версии в окне обновлений.
+
+В Windows при запуске 2.1.34 двойным щелчком по документу или через Next Drive отложенная установка ждёт обычного запуска NEXTOffice. Чтобы применить подготовленное обновление, сохраните работу, полностью выйдите из приложения и запустите его через ярлык редактора.
 
 Если программа не находит установленную копию или обновление прерывается, выберите ручную установку ниже. Оставьте прежний профиль, чтобы сохранить доступ к локальной библиотеке.
 
@@ -52,9 +58,9 @@
 
 | Что установлено | Какой файл открыть |
 | --- | --- |
-| Первая установка | [NEXTOffice Lite 2.1.29 · Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.29/NEXTOffice-Lite-2.1.29-Setup-x64.exe) |
-| NEXTOffice Lite 2.0.2–2.1.28 | [Обновление до 2.1.29 · Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.29/NEXTOffice-Lite-2.1.29-Update-x64.exe) |
-| NEXTWord Lite 1.4.9–1.4.14 | [Переход с NEXTWord Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.29/NEXTWord-Lite-Update-x64.exe) |
+| Первая установка | [NEXTOffice Lite 2.1.34 · Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTOffice-Lite-2.1.34-Setup-x64.exe) |
+| NEXTOffice Lite 2.0.2–2.1.33 | [Обновление до 2.1.34 · Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTOffice-Lite-2.1.34-Update-x64.exe) |
+| NEXTWord Lite 1.4.9–1.4.14 | [Переход с NEXTWord Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTWord-Lite-Update-x64.exe) |
 
 Для работы требуется Microsoft Edge WebView2 Runtime. Если пакет Update просит выбрать папку, укажите каталог с прежним приложением и WebView2Loader.dll. При первой установке используйте Setup. В установщике можно выбрать ассоциации файлов. По умолчанию отмечены все 35 поддерживаемых форматов. Выбор можно изменить.
 
@@ -64,21 +70,24 @@
 
 | Приложение в «Программах» | Что скачать |
 | --- | --- |
-| Первая установка или `NEXTOffice Lite.app` | [Универсальный ZIP NEXTOffice Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.29/NEXTOffice-Lite-2.1.29-macOS-Universal.zip) |
-| `NEXTWord Lite.app`, в том числе после перехода с 1.4.11 | [ZIP с прежним профилем NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.29/NEXTWord-Lite-2.1.29-macOS-Migration.zip) |
+| Первая установка или `NEXTOffice Lite.app` | [Универсальный ZIP NEXTOffice Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTOffice-Lite-2.1.34-macOS-Universal.zip) |
+| `NEXTWord Lite.app`, в том числе после перехода с 1.4.11 | [ZIP с прежним профилем NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTWord-Lite-2.1.34-macOS-Migration.zip) |
 
 1. Выйдите из редактора через **⌘Q**. Закрытие окна может оставить процесс запущенным.
 2. Распакуйте ZIP. Перетащите приложение в «Программы» через Finder. При обновлении замените приложение с тем же именем.
 3. Запустите его из «Программ» и проверьте версию. При запуске с образа диска или из временной папки macOS установщик может не суметь заменить приложение.
 
-**Если на 2.0.7–2.0.9 кнопка установки не реагирует**, выполните ручную замену через Finder по инструкции выше. Если у вас NEXTWord Lite 1.4.9–1.4.14, для его старого механизма обновления также доступен [архив TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.29/NEXTWord-Lite-macOS.app.tar.gz). Профили NEXTWord и NEXTOffice хранятся отдельно.
+**Если на 2.0.7–2.0.9 кнопка установки не реагирует**, выполните ручную замену через Finder по инструкции выше. Если у вас NEXTWord Lite 1.4.9–1.4.14, для его старого механизма обновления также доступен [архив TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTWord-Lite-macOS.app.tar.gz). Профили NEXTWord и NEXTOffice хранятся отдельно.
 
 ## Linux Mint 22 x64
 
-- **Первая установка или профиль NEXTOffice.** Установите [next-office-lite 2.1.29](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.29/next-office-lite_2.1.29_amd64.deb) через менеджер пакетов. При переходе с 2.0.6 один раз установите DEB вручную. Запускайте приложение из меню «Офис».
-- **Прежний профиль NEXTWord.** Используйте [next-word-lite 2.1.29](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.29/next-word-lite_2.1.29_amd64.deb), чтобы сохранить расположение локальной библиотеки.
+- **Первая установка или профиль NEXTOffice.** Установите [next-office-lite 2.1.34](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/next-office-lite_2.1.34_amd64.deb) через менеджер пакетов. При переходе с 2.0.6 один раз установите DEB вручную. Запускайте приложение из меню «Офис».
+- **Прежний профиль NEXTWord.** Используйте [next-word-lite 2.1.34](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/next-word-lite_2.1.34_amd64.deb), чтобы сохранить расположение локальной библиотеки.
+- **Переносная версия.** Распакуйте [архив Linux x64](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTOffice-Lite-2.1.34-Linux-Mint-x64.tar.gz) в отдельную папку и запустите `./next-office-lite`.
 
-Начиная с 2.0.7 доступна проверка из приложения. Если кнопка недоступна или используется резервный режим WebKit, закройте редактор и вручную установите соответствующий пакет. Библиотеки Electron и WebKit хранятся отдельно.
+**Обновления Linux.** В сборках DEB приложение может само загрузить и проверить новый пакет. Для автоматической загрузки включите её в настройках обновлений. Установите проверенный пакет кнопкой «Установить и перезапустить» или при следующем запуске. Новая версия сохраняется в профиле пользователя, поэтому номер версии в системном менеджере пакетов может отличаться. Проверьте его в окне «Обновления» самого NEXTOffice.
+
+Если обновление недоступно, установите DEB с прежним именем пакета вручную. Для переносной версии распакуйте новый архив в отдельную папку. Библиотеки Electron и резервного режима WebKitGTK хранятся отдельно.
 
 ## Проверка пакета
 
@@ -89,12 +98,42 @@
 В Windows откройте Word или Sheet. На левой панели нажмите **«Аккаунт»**, войдите и выберите **Next Drive**.
 
 - **Диск.** Нажмите «Подключить диск», выберите свободную букву и подтвердите. В Проводнике появятся «Мой диск», «Общие папки» и «Доступные мне». Подключение при входе в Windows можно отключить.
+- **Папка из Проводника.** Создайте её в корне подключённого Next Drive, в «Моём диске» или в «Общих папках». После синхронизации папка появится на главной в приложении. Она доступна только вам, пока вы не добавите участников.
 - **Своя папка.** Выберите «Проводник», проверьте путь, выберите папку или введите его вручную и нажмите «Включить синхронизацию». Для каждой общей папки подключение настраивается отдельно.
 - **Без сети.** Для файла с оригиналом в меню «Ещё» выберите «Хранить на этом ПК» и дождитесь подтверждения. «Освободить место» оставляет файл в облаке. Для совместной работы нужно подключение к серверу.
 - **Состав файла.** В синхронизируемых папках передаются полные исходники, в том числе скрытые листы и метаданные. В общей папке их могут скачать участники с доступом. Проверьте содержимое до подключения.
-- **Ограничения.** Синхронизируются DOCX, XLSX, PPTX, NEXTSHOW, ODT, RTF, CSV, TSV, MD, TXT и PDF. Помещайте файлы непосредственно в «Мой диск» или выбранную папку. Произвольные вложенные каталоги и файлы в корне виртуального диска не синхронизируются. Удаление локального файла оставляет серверную копию.
+- **Ограничения.** Синхронизируются DOCX, XLSX, PPTX, NEXTSHOW, ODT, RTF, CSV, TSV, MD, TXT и PDF. Помещайте файлы непосредственно в «Мой диск» или подключённую папку. Отдельные файлы в корне диска и вложенные личные подпапки не синхронизируются. Удаление локального файла оставляет серверную копию.
 
-Синхронизация работает, пока запущен NEXTOffice и выполнен вход. На macOS и Linux откройте Next Drive в Word или Sheet.
+Синхронизация работает, пока запущен NEXTOffice и выполнен вход. Для рабочих папок организации доступна [синхронизация всего дерева](#синхронизация-папок-организации).
+
+## Организации в Next Drive
+
+1. В Word или Sheet войдите через **«Аккаунт»** и откройте **Next Drive → Организации**. Выберите **«Создать организацию»** и введите название. Личные документы остаются отдельно.
+2. В **«Управление» → «Сотрудники» → «Пригласить»** укажите до 100 адресов или загрузите список из CSV или XLSX. Приглашения появятся в Next Drive. Для отправки письма отметьте «Также отправить по почте». В разделе «Домены» владелец может подтвердить корпоративный домен, после чего в «Сотрудники» доступна команда «Создать аккаунт». Сотрудник сам задаёт пароль.
+3. Приглашённый сотрудник входит с указанной почтой, открывает **«Организации»** и выбирает **«Подать заявку»**. Владелец сверяет публичный код участника по независимому каналу и подтверждает доступ.
+4. Создайте рабочее пространство и выберите, кто увидит материалы. Доступ можно назначить сотруднику, группе из раздела **«Группы»** или всем сотрудникам. Гости не входят в группу «Все сотрудники». Должность администратора сама по себе не открывает закрытые папки.
+5. Назначьте просмотр, комментирование, редактирование или управление файлами. Последнее разрешает перемещать файлы в корзину и восстанавливать их. Если доступ нужен временно, задайте дату и время окончания. Учитывается самое широкое из оставшихся разрешений.
+
+**Отдельный документ.** Владелец может открыть **«Ещё» → «Права на документ» → «Настроить права документа»**. По умолчанию файл наследует права папки. Чтобы ограничить список участников, отключите наследование и проверьте все отдельные разрешения. Команда «Вернуть права папки» восстанавливает общие настройки.
+
+**Вход и устройства.** В разделе **«Аккаунт» → «Почта и доступ» → «Вход и устройства»** можно завершать сеансы на других компьютерах и подключить второй фактор через приложение-аутентификатор. Единый вход доступен при настроенном провайдере.
+
+**Передача организации.** В разделе **«Управление» → «Владение»** заранее выберите преемника из администраторов и сохраните код организации в защищённом месте. Для принятия владения нужны этот код и подходящая учётная запись администратора с подтверждённой почтой. После передачи прежний владелец теряет доступ к организации. Личный резервный код держите в секрете.
+
+## Синхронизация папок организации
+
+Подключите рабочее пространство или нужную подпапку на каждом компьютере отдельно.
+
+| Система | Как подключить |
+| --- | --- |
+| Windows | В Next Drive подключите диск со свободной буквой. Откройте папку организации в приложении и выберите **«Проводник» → «Синхронизировать всё дерево»**. |
+| macOS и Linux | В Next Drive откройте папку организации, нажмите **«Синхронизация папок»**, проверьте путь и выберите **«Синхронизировать всё дерево»**. Файлы скачиваются целиком. Проверьте свободное место. |
+
+- **Перед работой без сети** дождитесь статуса «Синхронизировано». В Windows для файла с оригиналом заранее выберите «Хранить на этом ПК» и дождитесь подтверждения. Для совместного редактирования нужен доступ к серверу.
+- **Структура папок.** Синхронизируются доступные подпапки, в том числе новые. Владелец может создавать их на компьютере. Новые подпапки наследуют права родительской папки.
+- **Загрузка.** В разрешённых для записи папках отправляются файлы вместе с оригиналами, скрытыми листами и метаданными. При праве просмотра правки остаются на этом устройстве. Для конкретного файла учитываются собственные разрешения.
+- **Конфликт.** Если на компьютерах появились независимые изменения, сравните сохранённые версии и перенесите нужные правки. При предупреждении «Связь с файлом потеряна» сохраните копию под новым именем и проверьте доступ. Оригинальный файл с потерянной связью не передаёт новые изменения автоматически.
+- **Отключение.** Удаление файла на компьютере не удаляет его с сервера. Команда «Вернуть отсутствующие файлы на ПК» позволяет скачать его заново. Чтобы остановить обмен, откройте исходную папку подключения и нажмите «Отключить дерево». После отключения или отзыва доступа ранее загруженные файлы остаются на компьютере.
 
 ## Совместная работа
 
@@ -175,6 +214,8 @@
 2. В полной установке модель уже есть. После обновления может начаться загрузка [GigaAM v4](https://huggingface.co/ai-babai/gigaam-v4-onnx/tree/b383b237364db47ff2e0682cde51be5396c97b7b/ctc-e2e) с Hugging Face (242 МБ). Если загрузка прервётся, нажмите «Диктовать» для продолжения. После проверки файла нажмите кнопку ещё раз.
 3. Разрешите доступ к микрофону и говорите по-русски или по-английски. Язык определяется автоматически. Для окончания записи нажмите «Остановить». Чтобы отменить диктовку, нажмите Esc. Максимальное время записи за один раз составляет две минуты.
 
+При переходе из Word в Sheet или Show, а также при сворачивании приложения запись прекращается. Чтобы сохранить надиктованный текст, перед переключением нажмите «Остановить» и дождитесь вставки текста.
+
 Распознавание работает на компьютере без интернета. Звук не передаётся на сервер. Проверьте названия, медицинские термины и числа перед сохранением текста. На macOS и Linux в этом выпуске диктовка недоступна.
 
 **Как перенести материал в слайды?**
@@ -188,27 +229,37 @@
 
 ## English
 
-**[Download NEXTOffice Lite 2.1.29](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.29)** · [Latest release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Template gallery](MODULES.md#english)
+**[Download NEXTOffice Lite 2.1.34](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.34)** · [Latest release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Template gallery](MODULES.md#english)
 
 Save open files and export important drafts before updating. In the Word or Sheet sidebar, open **Updates** and check for updates. Let the download and verification finish, then install and restart. For a manual upgrade, quit the app first and keep the same profile.
 
-- **Windows 10 and 11 x64.** Use [Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.29/NEXTOffice-Lite-2.1.29-Setup-x64.exe) for a new installation, [Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.29/NEXTOffice-Lite-2.1.29-Update-x64.exe) for NEXTOffice 2.0.2–2.1.28 or [the NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.29/NEXTWord-Lite-Update-x64.exe) for NEXTWord 1.4.9–1.4.14. WebView2 Runtime is required.
-- **macOS 13+ on Intel and Apple Silicon.** Press ⌘Q. Match the app name in Applications with the [NEXTOffice ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.29/NEXTOffice-Lite-2.1.29-macOS-Universal.zip) or [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.29/NEXTWord-Lite-2.1.29-macOS-Migration.zip). Extract the archive, replace the app in Applications and open it there. Use this manual procedure if the install button in 2.0.7–2.0.9 does not respond.
-- **Linux Mint 22 x64.** Choose the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.29/next-office-lite_2.1.29_amd64.deb) or [NEXTWord DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.29/next-word-lite_2.1.29_amd64.deb) for your existing profile. Install the NEXTOffice DEB manually once when upgrading from NEXTOffice 2.0.6.
+- **Windows 10 and 11 x64.** Use [Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTOffice-Lite-2.1.34-Setup-x64.exe) for a new installation, [Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTOffice-Lite-2.1.34-Update-x64.exe) for NEXTOffice 2.0.2–2.1.33 or [the NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTWord-Lite-Update-x64.exe) for NEXTWord 1.4.9–1.4.14. WebView2 Runtime is required.
+- **macOS 13+ on Intel and Apple Silicon.** Press ⌘Q. Match the app name in Applications with the [NEXTOffice ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTOffice-Lite-2.1.34-macOS-Universal.zip) or [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTWord-Lite-2.1.34-macOS-Migration.zip). Extract the archive, replace the app in Applications and open it there. Use this manual procedure if the install button in 2.0.7–2.0.9 does not respond.
+- **Linux Mint 22 x64.** Choose the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/next-office-lite_2.1.34_amd64.deb) or [NEXTWord DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/next-word-lite_2.1.34_amd64.deb) for your existing profile. Install the NEXTOffice DEB manually once when upgrading from NEXTOffice 2.0.6. For a portable copy, extract the [Linux x64 archive](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTOffice-Lite-2.1.34-Linux-Mint-x64.tar.gz) to its own folder and run `./next-office-lite`.
 
-**Dictation on Windows x64.** In Word, place the cursor and select **Dictate**. Setup includes GigaAM v4. After an update, the first use may download the 242 MB model from Hugging Face. Select **Dictate** again when verification finishes. Allow microphone access and speak in Russian or English for up to two minutes. Press Esc to cancel. Audio stays on your computer. This feature is unavailable on macOS and Linux in this release.
+The Linux DEB builds support automatic downloads. A verified update can be applied on restart and is stored in your user profile. Check the active version in **Updates**. For a portable copy, extract the new archive into its own folder.
+
+Windows uses a self-signed certificate. macOS builds are signed locally without Apple notarization. Your system may display a warning. Use the official release links above.
+
+**Dictation on Windows x64.** In Word, place the cursor and select **Dictate**. Setup includes GigaAM v4. After an update, the first use may download the 242 MB model from Hugging Face. Select **Dictate** again when verification finishes. Allow microphone access and speak in Russian or English for up to two minutes. Press Esc to cancel. Recording stops if you switch to Sheet or Show or minimize the app. Audio stays on your computer. This feature is unavailable on macOS and Linux in this release.
+
+**Organizations.** In Word or Sheet, sign in and open **Next Drive → Organizations** to create or join a workspace. Invite colleagues by email or import up to 100 addresses from a CSV or XLSX file. The owner verifies each applicant’s public participant code. Assign permissions to a person, a group or all employees. Guests are excluded from **All employees**. For a single file, select **More → File permissions**. Check inherited rights and other grants before limiting access. The broadest active grant applies.
+
+**Folder sync.** On Windows, select **Connect drive** in Next Drive, open a workspace folder and choose **File Explorer**. On macOS or Linux, open the workspace folder and choose **Folder sync**. Check the path and free space. Choose **Sync entire folder tree** on each computer. This includes the subfolders you can access. macOS and Linux download complete files. Previously downloaded files remain on your device if access ends. If sync reports a lost link to a file, save a separate copy and check your access.
+
+**Account settings.** Manage active sessions and enable two-factor authentication under **Sign-in and devices**. Single sign-on requires a configured provider. Organization owners can designate an administrator as their successor in **Ownership**. Keep the organization recovery code safe and separate from your personal recovery code.
 
 **Next Drive on Windows.** Connect a drive letter or select a folder in File Explorer. Sync transfers entire files, including hidden sheets and metadata. To work offline, choose More → Always keep on this PC. Deleting a local file leaves its server copy intact. Before updating, wait for sync to finish and select Exit NEXTOffice in the tray menu.
 
-**Try macros in NEXTSheet 2.1.29.** In a blank workbook, put 2 in A2 and 350 in B2. Select A2, start recording a macro with relative references in **Tools**, enter `=A2*B2` in C2, and stop recording. Name it, select **Run on edit**, and set the input range to `A3:A100`. Check that the output range `C3:C100` is empty before saving. Enter 350 in B3 and 2 in A3. C3 should now show 700.
+**Try macros in NEXTSheet.** In a blank workbook, put 2 in A2 and 350 in B2. Select A2, start recording a macro with relative references in **Tools**, enter `=A2*B2` in C2, and stop recording. Name it, select **Run on edit**, and set the input range to `A3:A100`. Check that the output range `C3:C100` is empty before saving. Enter 350 in B3 and 2 in A3. C3 should now show 700.
 
 **Each row** repeats a single-row relative macro across selected rows. Star a macro to reuse it via **Personal macros → Add to workbook**. Set shortcuts and edit rules separately. Macros stay on the device. Only their results are included in XLSX and shared documents. VBA, Office Scripts, Apps Script and scheduled execution are not supported.
 
-**PDF in 2.1.28.** Choose Open in Word, Sheet or Show to view a PDF in Word. In Next Drive, use the PDF filter. To preserve the text layer when uploading, keep the original. People with access to the document can then download the original, including its metadata. Older files saved only as slides may still open in Show.
+**PDF.** Choose Open in Word, Sheet or Show to view a PDF in Word. In Next Drive, use the PDF filter. To preserve the text layer when uploading, keep the original. People with access to the document can then download the original, including its metadata. Older files saved only as slides may still open in Show.
 
-**XLSX in 2.1.27.** Open the original workbook to check phone numbers and identifiers. Sheet displays leading zeros stored as text or specified by a number mask. It cannot recover zeros already removed from a number without a mask. Open **XLSX details** in the status bar to review preserved features. If prompted to save a simplified copy, use a different name and compare the result with the original.
+**XLSX.** Open the original workbook to check phone numbers and identifiers. Sheet displays leading zeros stored as text or specified by a number mask. It cannot recover zeros already removed from a number without a mask. Open **XLSX details** in the status bar to review preserved features. If prompted to save a simplified copy, use a different name and compare the result with the original.
 
-**Sharing.** In Word or Sheet, select Account on the left to sign in, then Next Drive to browse shared files and folders. Selecting a presentation opens it in Show. Share on the ribbon opens options for the active tab. Confirm before uploading a local copy. A green globe marks a connected Team file. A gray globe means the connection has stopped. Folder membership applies to all documents in the folder.
+**Sharing.** In Word or Sheet, select Account on the left to sign in, then Next Drive to browse shared files and folders. Selecting a presentation opens it in Show. Share on the ribbon opens options for the active tab. Confirm before uploading a local copy. A green globe marks a connected Team file. A gray globe means the connection has stopped. Standard shared folders grant access to all their documents. Organizations can also set separate permissions on individual files.
 
 **Presentations with media.** Update all participants to 2.1.18 or later. In Show, embed any externally linked files, then create a shared copy in Team. Select a shared folder to grant the entire group access. The app encrypts embedded video and audio on your device and shows upload progress. Attachment storage is 512 MiB per presentation including previous versions. The document and each edit batch have a separate 16 MiB limit. Playback depends on system codecs. Close a Show tab with **×** to keep a copy in the local library.
 
