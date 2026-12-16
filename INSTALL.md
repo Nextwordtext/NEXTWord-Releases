@@ -2,7 +2,7 @@
 
 # Установка и обновления NEXTOffice Lite
 
-Инструкция для [версии 2.1.35](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.35). Word, Sheet и Show устанавливаются вместе. Для локальной работы регистрация не нужна. [Вход в Team и общие папки](#совместная-работа) · [Организации](#организации-в-next-drive) · [Подключение папок](#синхронизация-папок-организации)
+Инструкция для [версии 2.1.36](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.36). Word, Sheet и Show устанавливаются вместе. Для локальной работы регистрация не нужна. [Вход в Team и общие папки](#совместная-работа) · [Организации](#организации-в-next-drive) · [Подключение папок](#синхронизация-папок-организации)
 
 **Перед обновлением** сохраните открытые файлы и экспортируйте важные черновики. Если вы уже работали с Team, убедитесь, что сохранили личный резервный код. При ручном обновлении закройте приложение полностью.
 
@@ -32,7 +32,14 @@
 
 Если старый файл в Next Drive открывается как презентация, проверьте, сохранился ли оригинал PDF. Более ранние версии могли преобразовать страницы в слайды. Откройте исходный PDF с диска, если он у вас есть.
 
-**Скан или документ с текстом?** Если можно выделить строку, выберите «Текстовая копия» для правок. Если вся страница представляет собой изображение, нажмите «Распознать». В версии 2.1.35 модуль распознавания загружается с компьютера при первом использовании. Отдельно скачивать его не нужно.
+### Как изменить текст и оформление в PDF
+
+1. Нажмите **«Текстовая копия»**. Если вместо текста на странице скан, сначала выберите **«Распознать»**. Модуль распознавания уже входит в приложение.
+2. Щёлкните по строке, выделите нужное слово и откройте **«Шрифт»** на ленте Word. Задайте размер в пунктах, выберите шрифт, цвет или маркер. Нажмите **B** для полужирного начертания.
+3. Если после увеличения шрифта текст выходит за границу строки, нажмите **«Расширить»** и проверьте, не перекрывает ли он соседний столбец. Строки PDF сохраняют своё положение на странице.
+4. Нажмите **«Готово»** для просмотра. Чтобы продолжить правку копии, выберите **«Изменить текст»**.
+
+Сохраните рабочую копию для следующих правок. При экспорте в PDF изменённые страницы сохраняются как изображения с текстовым слоем для поиска. Электронная подпись исходного документа на копию не переносится.
 
 ## Как проверить таблицу после обновления
 
@@ -42,7 +49,9 @@
 
 При проверке промежуточных итогов обратите внимание на код функции `SUBTOTAL`. Например, при суммировании код `9` учитывает вручную скрытые строки, а `109` пропускает их. Оба пропускают отфильтрованные строки и вложенные промежуточные итоги. При экспорте XLSX введённое значение `15%` сохраняется числом `0,15` с процентным форматом.
 
-В 2.1.35 ускорен пересчёт формул `SUMIF` и `COUNTIF`, которые используют один и тот же столбец. Откройте копию отчёта, измените один критерий и проверьте сумму и число подходящих строк. Затем отмените правку и сравните данные с исходным отчётом.
+Если в XLSX есть фильтр с двумя условиями, например «от 100 до 500», проверьте граничные значения и итог. Чтобы сохранить исходные условия при просмотре фильтра, оставьте флажки без изменений. Если выбрать отдельные значения, фильтр будет учитывать именно их.
+
+При точном поиске в `ВПР`, `ГПР` и `ПОИСКПОЗ` знак `*` заменяет любую последовательность символов, а `?` заменяет один символ. Для поиска самой звёздочки введите `~*`, для знака вопроса — `~?`.
 
 ## Обновление из приложения
 
@@ -62,9 +71,9 @@
 
 | Что установлено | Какой файл открыть |
 | --- | --- |
-| Первая установка | [NEXTOffice Lite 2.1.35 · Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTOffice-Lite-2.1.35-Setup-x64.exe) |
-| NEXTOffice Lite 2.0.2–2.1.34 | [Обновление до 2.1.35 · Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTOffice-Lite-2.1.35-Update-x64.exe) |
-| NEXTWord Lite 1.4.9–1.4.14 | [Переход с NEXTWord Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTWord-Lite-Update-x64.exe) |
+| Первая установка | [NEXTOffice Lite 2.1.36 · Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTOffice-Lite-2.1.36-Setup-x64.exe) |
+| NEXTOffice Lite 2.0.2–2.1.35 | [Обновление до 2.1.36 · Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTOffice-Lite-2.1.36-Update-x64.exe) |
+| NEXTWord Lite 1.4.9–1.4.14 | [Переход с NEXTWord Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTWord-Lite-Update-x64.exe) |
 
 Для работы требуется Microsoft Edge WebView2 Runtime. Если пакет Update просит выбрать папку, укажите каталог с прежним приложением и WebView2Loader.dll. При первой установке используйте Setup. В установщике можно выбрать ассоциации файлов. По умолчанию отмечены все 35 поддерживаемых форматов. Выбор можно изменить.
 
@@ -74,20 +83,20 @@
 
 | Приложение в «Программах» | Что скачать |
 | --- | --- |
-| Первая установка или `NEXTOffice Lite.app` | [Универсальный ZIP NEXTOffice Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTOffice-Lite-2.1.35-macOS-Universal.zip) |
-| `NEXTWord Lite.app`, в том числе после перехода с 1.4.11 | [ZIP с прежним профилем NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTWord-Lite-2.1.35-macOS-Migration.zip) |
+| Первая установка или `NEXTOffice Lite.app` | [Универсальный ZIP NEXTOffice Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTOffice-Lite-2.1.36-macOS-Universal.zip) |
+| `NEXTWord Lite.app`, в том числе после перехода с 1.4.11 | [ZIP с прежним профилем NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTWord-Lite-2.1.36-macOS-Migration.zip) |
 
 1. Выйдите из редактора через **⌘Q**. Закрытие окна может оставить процесс запущенным.
 2. Распакуйте ZIP. Перетащите приложение в «Программы» через Finder. При обновлении замените приложение с тем же именем.
 3. Запустите его из «Программ» и проверьте версию. При запуске с образа диска или из временной папки macOS установщик может не суметь заменить приложение.
 
-**Если на 2.0.7–2.0.9 кнопка установки не реагирует**, выполните ручную замену через Finder по инструкции выше. Если у вас NEXTWord Lite 1.4.9–1.4.14, для его старого механизма обновления также доступен [архив TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTWord-Lite-macOS.app.tar.gz). Профили NEXTWord и NEXTOffice хранятся отдельно.
+**Если на 2.0.7–2.0.9 кнопка установки не реагирует**, выполните ручную замену через Finder по инструкции выше. Если у вас NEXTWord Lite 1.4.9–1.4.14, для его старого механизма обновления также доступен [архив TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTWord-Lite-macOS.app.tar.gz). Профили NEXTWord и NEXTOffice хранятся отдельно.
 
 ## Linux Mint 22 x64
 
-- **Первая установка или профиль NEXTOffice.** Установите [next-office-lite 2.1.35](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/next-office-lite_2.1.35_amd64.deb) через менеджер пакетов. При переходе с 2.0.6 один раз установите DEB вручную. Запускайте приложение из меню «Офис».
-- **Прежний профиль NEXTWord.** Используйте [next-word-lite 2.1.35](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/next-word-lite_2.1.35_amd64.deb), чтобы сохранить расположение локальной библиотеки.
-- **Переносная версия.** Распакуйте [архив Linux x64](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTOffice-Lite-2.1.35-Linux-Mint-x64.tar.gz) в отдельную папку и запустите `./next-office-lite`.
+- **Первая установка или профиль NEXTOffice.** Установите [next-office-lite 2.1.36](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/next-office-lite_2.1.36_amd64.deb) через менеджер пакетов. При переходе с 2.0.6 один раз установите DEB вручную. Запускайте приложение из меню «Офис».
+- **Прежний профиль NEXTWord.** Используйте [next-word-lite 2.1.36](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/next-word-lite_2.1.36_amd64.deb), чтобы сохранить расположение локальной библиотеки.
+- **Переносная версия.** Распакуйте [архив Linux x64](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTOffice-Lite-2.1.36-Linux-Mint-x64.tar.gz) в отдельную папку и запустите `./next-office-lite`.
 
 **Обновления Linux.** В сборках DEB приложение может само загрузить и проверить новый пакет. Для автоматической загрузки включите её в настройках обновлений. Установите проверенный пакет кнопкой «Установить и перезапустить» или при следующем запуске. Новая версия сохраняется в профиле пользователя, поэтому номер версии в системном менеджере пакетов может отличаться. Проверьте его в окне «Обновления» самого NEXTOffice.
 
@@ -108,7 +117,7 @@
 - **Состав файла.** В синхронизируемых папках передаются полные исходники, в том числе скрытые листы и метаданные. В общей папке их могут скачать участники с доступом. Проверьте содержимое до подключения.
 - **Ограничения.** Синхронизируются DOCX, XLSX, PPTX, NEXTSHOW, ODT, RTF, CSV, TSV, MD, TXT и PDF. Помещайте файлы непосредственно в «Мой диск» или подключённую папку. Отдельные файлы в корне диска и вложенные личные подпапки не синхронизируются. Удаление локального файла оставляет серверную копию.
 
-Синхронизация работает, пока запущен NEXTOffice и выполнен вход. Для рабочих папок организации доступна [синхронизация всего дерева](#синхронизация-папок-организации).
+Синхронизация работает, пока запущен NEXTOffice и выполнен вход. При передаче вложения видно имя файла и процент выполнения, если известен размер. В случае конфликта найдите указанную в сообщении локальную копию. Она больше не синхронизируется. Сравните обе версии и перенесите нужные изменения в синхронизируемый файл. Для рабочих папок организации доступна [синхронизация всего дерева](#синхронизация-папок-организации).
 
 ## Организации в Next Drive
 
@@ -184,7 +193,7 @@
 
 **Как отредактировать PDF?**
 
-В Word выберите «Текстовая копия». Исправьте отдельные строки и экспортируйте копию. Для сканов потребуется распознавание. Шрифт может отличаться. Изменённые страницы экспортируются как изображения с текстовым слоем, электронная подпись оригинала на копию не переносится.
+В Word выберите **«Текстовая копия»** и выделите нужный фрагмент. Шрифт на вашем компьютере может отличаться от исходного. [Как изменить текст и оформление в PDF](#как-изменить-текст-и-оформление-в-pdf)
 
 **Где найти шаблоны таблиц?**
 
@@ -199,6 +208,10 @@
 Откройте файл в Show и нажмите на ролик. Есть пауза, звук и перемотка. «Скрыть видео» позволяет редактировать объекты под ним. Для возврата нажмите «Показать видео». На слайде доступно до восьми вложений. Внешние ссылки автоматически не загружаются.
 
 Для обмена удобен MP4 с H.264. Воспроизведение MOV, WebM, MKV и AVI зависит от кодеков системы. Если кодек недоступен, сохраните исходный ролик отдельно. Для GIF используется первый кадр, для TIFF первая страница. Большим файлам требуется достаточно оперативной памяти.
+
+**Как изменить громкость отдельного ролика или записи в Show?**
+
+Выберите слайд и откройте **«Вставка» → «Аудио и видео»**. Нажмите **«Добавить»** или выберите вложение из списка. Задайте громкость, выберите автозапуск или повтор и нажмите **«Применить»**. На слайд можно добавить до восьми файлов. При экспорте видео со звуком дорожки смешиваются, а воспроизведение обрывается при переходе к следующему слайду. Чтобы получить видео без звука, снимите флажок **«Включить звук»**.
 
 **Как включить погоду?**
 
@@ -233,13 +246,13 @@
 
 ## English
 
-**[Download NEXTOffice Lite 2.1.35](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.35)** · [Latest release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Template gallery](MODULES.md#english)
+**[Download NEXTOffice Lite 2.1.36](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.36)** · [Latest release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Template gallery](MODULES.md#english)
 
 Save open files and export important drafts before updating. In the Word or Sheet sidebar, open **Updates** and check for updates. Let the download and verification finish, then install and restart. For a manual upgrade, quit the app first and keep the same profile.
 
-- **Windows 10 and 11 x64.** Use [Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTOffice-Lite-2.1.35-Setup-x64.exe) for a new installation, [Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTOffice-Lite-2.1.35-Update-x64.exe) for NEXTOffice 2.0.2–2.1.34 or [the NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTWord-Lite-Update-x64.exe) for NEXTWord 1.4.9–1.4.14. WebView2 Runtime is required.
-- **macOS 13+ on Intel and Apple Silicon.** Press ⌘Q. Match the app name in Applications with the [NEXTOffice ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTOffice-Lite-2.1.35-macOS-Universal.zip) or [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTWord-Lite-2.1.35-macOS-Migration.zip). Extract the archive, replace the app in Applications and open it there. Use this manual procedure if the install button in 2.0.7–2.0.9 does not respond.
-- **Linux Mint 22 x64.** Choose the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/next-office-lite_2.1.35_amd64.deb) or [NEXTWord DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/next-word-lite_2.1.35_amd64.deb) for your existing profile. Install the NEXTOffice DEB manually once when upgrading from NEXTOffice 2.0.6. For a portable copy, extract the [Linux x64 archive](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTOffice-Lite-2.1.35-Linux-Mint-x64.tar.gz) to its own folder and run `./next-office-lite`.
+- **Windows 10 and 11 x64.** Use [Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTOffice-Lite-2.1.36-Setup-x64.exe) for a new installation, [Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTOffice-Lite-2.1.36-Update-x64.exe) for NEXTOffice 2.0.2–2.1.35 or [the NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTWord-Lite-Update-x64.exe) for NEXTWord 1.4.9–1.4.14. WebView2 Runtime is required.
+- **macOS 13+ on Intel and Apple Silicon.** Press ⌘Q. Match the app name in Applications with the [NEXTOffice ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTOffice-Lite-2.1.36-macOS-Universal.zip) or [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTWord-Lite-2.1.36-macOS-Migration.zip). Extract the archive, replace the app in Applications and open it there. Use this manual procedure if the install button in 2.0.7–2.0.9 does not respond.
+- **Linux Mint 22 x64.** Choose the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/next-office-lite_2.1.36_amd64.deb) or [NEXTWord DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/next-word-lite_2.1.36_amd64.deb) for your existing profile. Install the NEXTOffice DEB manually once when upgrading from NEXTOffice 2.0.6. For a portable copy, extract the [Linux x64 archive](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTOffice-Lite-2.1.36-Linux-Mint-x64.tar.gz) to its own folder and run `./next-office-lite`.
 
 The Linux DEB builds support automatic downloads. A verified update can be applied on restart and is stored in your user profile. Check the active version in **Updates**. For a portable copy, extract the new archive into its own folder.
 
@@ -259,11 +272,25 @@ Windows uses a self-signed certificate. macOS builds are signed locally without 
 
 **Each row** repeats a single-row relative macro across selected rows. Star a macro to reuse it via **Personal macros → Add to workbook**. Set shortcuts and edit rules separately. Macros stay on the device. Only their results are included in XLSX and shared documents. VBA, Office Scripts, Apps Script and scheduled execution are not supported.
 
-**PDF.** Choose Open in Word, Sheet or Show to view a PDF in Word. If you can select a line of text, create an editable copy to make changes. For scanned pages, use text recognition. In 2.1.35, the bundled module loads locally on first use without a separate download. In Next Drive, use the PDF filter. To preserve the text layer when uploading, keep the original. People with access to the document can then download the original, including its metadata. Older files saved only as slides may still open in Show.
+**PDF.** Choose Open in Word, Sheet or Show to view a PDF in Word. For scans, use **Recognize text** first. The bundled recognition module loads locally.
 
-**XLSX.** Version 2.1.35 speeds up recalculation when several `SUMIF` and `COUNTIF` formulas use the same column. On a copy of a report, change a criterion, check the new sum and row count, then undo the edit. Open the original workbook to check phone numbers and identifiers. Sheet displays leading zeros stored as text or specified by a number mask. It cannot recover zeros already removed from a number without a mask. Open **XLSX details** in the status bar to review preserved features. If prompted to save a simplified copy, use a different name and compare the result with the original.
+1. Choose **Editable copy**. Click a line, select a word and use the Word ribbon to set the font, point size, color or highlight. Click **B** to make the selection bold.
+2. PDF lines stay in place. If the text runs past the edge of the line, choose **Widen** and check adjacent columns.
+3. Choose **Done** to preview the page. Keep the working copy for further edits. Edited pages in the exported PDF are images with a searchable text layer. The original digital signature does not carry over to the copy.
+
+In Next Drive, use the PDF filter. To preserve the text layer when uploading, keep the original. People with access to the document can then download the original, including its metadata. Older files saved only as slides may still open in Show.
+
+**XLSX.** If the workbook has a filter with two conditions, check the boundary values and the total. Leave the checkboxes unchanged to keep the original conditions. Selecting individual values replaces those conditions with a list of values.
+
+Exact matches in `VLOOKUP`, `HLOOKUP` and `MATCH` support `*` for any sequence of characters and `?` for one character. Use `~*` and `~?` to match those symbols literally.
+
+Open the original workbook to check phone numbers and identifiers. Sheet displays leading zeros stored as text or specified by a number mask. It cannot recover zeros already removed from a number without a mask. Open **XLSX details** in the status bar to review preserved features. If prompted to save a simplified copy, use a different name and compare the result with the original.
 
 **Sharing.** In Word or Sheet, select Account on the left to sign in, then Next Drive to browse shared files and folders. Selecting a presentation opens it in Show. Share on the ribbon opens options for the active tab. Confirm before uploading a local copy. A green globe marks a connected Team file. A gray globe means the connection has stopped. Standard shared folders grant access to all their documents. Organizations can also set separate permissions on individual files.
+
+**Show.** Open **Insert → Audio and video**. Choose **Add** or select an existing file. Adjust volume, autoplay and looping, then choose **Apply**. A slide holds up to eight media files. Video export mixes their audio and ends playback at the next slide. Clear **Include sound** for a silent video.
+
+**Next Drive.** Look for the attachment name and, when the total size is known, the transfer percentage. If a sync conflict occurs, the app identifies the local copy that stopped syncing. Compare the two versions and transfer any changes you want to keep to the synced file.
 
 **Presentations with media.** Update all participants to 2.1.18 or later. In Show, embed any externally linked files, then create a shared copy in Team. Select a shared folder to grant the entire group access. The app encrypts embedded video and audio on your device and shows upload progress. Attachment storage is 512 MiB per presentation including previous versions. The document and each edit batch have a separate 16 MiB limit. Playback depends on system codecs. Close a Show tab with **×** to keep a copy in the local library.
 

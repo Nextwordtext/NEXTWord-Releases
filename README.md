@@ -8,40 +8,43 @@
 
 ## Скачать
 
-**[NEXTOffice Lite 2.1.35](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.35)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
+**[NEXTOffice Lite 2.1.36](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.36)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
 | Система | Новая установка | Обновление и прежний профиль |
 | --- | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTOffice-Lite-2.1.35-Setup-x64.exe) | [С NEXTOffice 2.0.2–2.1.34](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTOffice-Lite-2.1.35-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTWord-Lite-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTOffice-Lite-2.1.35-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTOffice-Lite-2.1.35-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTWord-Lite-2.1.35-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/next-office-lite_2.1.35_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTOffice-Lite-2.1.35-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/next-office-lite_2.1.35_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/next-word-lite_2.1.35_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTOffice-Lite-2.1.36-Setup-x64.exe) | [С NEXTOffice 2.0.2–2.1.35](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTOffice-Lite-2.1.36-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTOffice-Lite-2.1.36-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTOffice-Lite-2.1.36-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTWord-Lite-2.1.36-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/next-office-lite_2.1.36_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/NEXTOffice-Lite-2.1.36-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/next-office-lite_2.1.36_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.36/next-word-lite_2.1.36_amd64.deb) |
 
 Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели Word или Sheet. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». Пакеты DEB для Linux поддерживают автоматические обновления. При ручной установке сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
 ## Что нового
 
-### NEXTOffice Lite 2.1.35 · Большие таблицы, презентации и общие папки
+### NEXTOffice Lite 2.1.36 · Лента Word в PDF, фильтры Excel и звук в презентациях
 
-- **Sheet.** Книги XLSX с большими таблицами открываются быстрее. Если несколько формул `SUMIF` или `COUNTIF` обращаются к одному столбцу, Sheet выполняет меньше повторных вычислений. Исправлена утечка памяти при повторном открытии и закрытии книг с правками.
-- **Show.** При переходе к следующему слайду сохраняется лента миниатюр. В длинных презентациях Show подготавливает изображения для видимых слайдов и ближайших соседей.
-- **Word и PDF.** При смене вкладок Word повторно использует неизменившиеся строки библиотеки. Быстрее создаётся «Текстовая копия» PDF. Встроенный модуль распознавания текста загружается с компьютера при первом обращении к нему.
-- **Next Drive и Team.** При обновлении списка приложение повторно использует уже расшифрованные названия. Исправлена ошибка, из-за которой запоздалый ответ после смены аккаунта мог повлиять на подключение диска или данные нового сеанса.
-- **Анимация.** Когда вы переключаетесь в другое окно, анимация боковой панели приостанавливается. При возврате она возобновляется.
+**Редактирование PDF.** Откройте PDF в Word и нажмите **«Текстовая копия»**. На странице выберите строку, выделите слово и задайте размер в пунктах или нажмите **B**. На ленте доступны шрифт, цвет, маркер, стили и выравнивание. Если строке тесно, нажмите **«Расширить»** и проверьте соседние элементы. Кнопка **«Готово»** возвращает к просмотру, **«Изменить текст»** снова открывает ленту.
+
+Правки остаются в рабочей копии. При экспорте изменённые страницы превращаются в изображения с текстовым слоем для поиска. Исходный PDF сохраняется без изменений. Для сканов без текста используйте **«Распознать»**.
+
+- **Word.** Набор текста в длинных документах с большим числом абзацев стал быстрее. При сохранении DOCX точнее передаются размер и цвет текста, выделение маркером и оформление ячеек таблиц.
+- **Sheet.** Редактор читает из XLSX фильтры с двумя условиями «И» или «ИЛИ». В точном поиске `ВПР`, `ГПР` и `ПОИСКПОЗ` работают маски `*` и `?`. Улучшено отображение чисел в тысячах и миллионах.
+- **Show.** Для каждого из восьми возможных вложений на слайде можно отдельно настроить громкость, повтор и автозапуск. При экспорте видео можно отключить звук и следить за размером файла и оставшимся временем. Исправлено сохранение аудио WAV в PPTX.
+- **Next Drive.** Во время передачи вложений видно имя файла, а если известен размер, ещё и процент выполнения. При конфликте приложение показывает, какая локальная копия перестала синхронизироваться.
+- **Интерфейс.** На узких экранах исправлены обрезанные подписи кнопок. Обновлены английские подсказки и формат дат. Снижена нагрузка на процессор при появлении маскота.
 
 <details>
-<summary>Сравнение с версией 2.1.34</summary>
+<summary>Скорость ввода текста в Word по сравнению с 2.1.35</summary>
 
-| Сценарий | 2.1.34 | 2.1.35 |
+| Документ Word | 2.1.35 | 2.1.36 |
 | --- | ---: | ---: |
-| Sheet · открытие XLSX с 80 000 числовых ячеек и отчётом | 850 мс | 524 мс |
-| Sheet · пересчёт 24 формул в этой книге | 386 мс | 76 мс |
-| Show · 8 переходов в презентации из 120 слайдов | 423 мс | 251 мс |
-| Word · первое распознавание текста на изображении | 683 мс | 415 мс |
-| Team · подготовка списка из 300 папок и 3 000 документов | 56 мс | 23 мс |
+| 1 000 абзацев | 2 571 мс | 229 мс |
+| Один длинный абзац | 823 мс | 824 мс |
 
-Медианы 5–17 прогонов на одном компьютере с Windows, округлены до миллисекунд. Редакторы проверяли в Edge на тестовых материалах, Team — на локальном сервере без сетевой задержки. Время переходов в Show измеряли после открытия презентации. Скорость на вашем устройстве зависит от содержимого файлов и нагрузки.
+В обоих случаях измеряли время ввода 15 символов с перерисовкой после каждого символа. Объём исходного текста одинаковый. В таблице приведены медианы трёх прогонов в Edge на одном компьютере с Windows. Наибольший выигрыш даёт разбиение длинного текста на абзацы.
 
 </details>
+
+[Что изменилось в 2.1.35](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.35)
 
 ## Организации в Next Drive
 
@@ -55,8 +58,6 @@
 - **Аккаунт.** В «Почта и доступ → Вход и устройства» можно подключить второй фактор и завершить сеансы на других устройствах. Единый вход доступен при настроенном провайдере.
 
 [Как создать организацию](INSTALL.md#организации-в-next-drive) · [Как подключить папки на компьютере](INSTALL.md#синхронизация-папок-организации)
-
-[Что изменилось в 2.1.34](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.34)
 
 ## Примеры работы
 
@@ -75,8 +76,8 @@
 
 Откройте PDF через меню NEXTOffice или перетащите его в окно Show. Документ откроется в **просмотрщике Word**. Чтобы продолжить работу над презентацией, вернитесь в Show.
 
-- В PDF с текстовым слоем можно выделять и копировать текст. Для редактирования выберите **«Текстовая копия»**.
-- В **Next Drive** появился фильтр **PDF**. Если для текущей версии сохранён исходный файл, Word откроет его локальную копию. При загрузке без оригинала сохраняются только изображения страниц.
+- Для редактирования PDF с текстовым слоем выберите **«Текстовая копия»**. В меню **«Шрифт»** доступны гарнитура, кегль, цвет и маркер. В меню **«Абзац»** можно изменить отступ и ширину строки. [Пошаговая инструкция](INSTALL.md#открытие-pdf)
+- В **Next Drive** выберите фильтр **PDF**. Если для текущей версии сохранён исходный файл, Word откроет его локальную копию. При загрузке без оригинала сохраняются только изображения страниц.
 - Старые документы, которые сохранились только в виде слайдов, могут открываться в Show. Чтобы получить доступ к исходному тексту, откройте оригинальный PDF.
 
 ### Таблицы XLSX
@@ -186,7 +187,7 @@
 ![Пример фотопротокола и пояснений в NEXTWord](media/word.png)
 
 - **Форматы.** Открывайте DOCX и ODT, импортируйте Apple Pages. При преобразовании сложная вёрстка может измениться.
-- **PDF.** В режиме «Текстовая копия» можно исправить отдельные строки и экспортировать копию. Для сканов потребуется распознавание. Шрифты могут отличаться. [Что сохраняется при экспорте](INSTALL.md#частые-вопросы)
+- **PDF.** В режиме «Текстовая копия» можно исправить строку и изменить оформление отдельного слова. Для сканов потребуется распознавание. Шрифты могут отличаться. [Что сохраняется при экспорте](INSTALL.md#частые-вопросы)
 - **Правописание.** Доступны русские и английские словари, включая медицинские и стоматологические термины.
 - **Диктовка в Windows x64.** Нажмите «Диктовать» на ленте. GigaAM v4 распознаёт русский и английский на компьютере. Полный установщик включает модель. После обновления может понадобиться однократная загрузка 242 МБ. На macOS и Linux диктовка в этой версии недоступна.
 
@@ -208,6 +209,7 @@
 
 - **Сравнение «Было / Стало».** Добавьте два снимка с одного ракурса и перемещайте границу между ними. Совместите снимки заранее.
 - **Оформление.** Редактируйте текст прямо на слайде. Цвет фона можно применить к одному слайду или ко всей презентации. Для удаления слайда наведите курсор на миниатюру или откройте её контекстное меню.
+- **Звук.** В разделе «Вставка» выберите «Аудио и видео». В списке дорожек укажите нужную запись, задайте громкость и нажмите «Применить».
 - **Видео в PPTX.** Нажмите на ролик в редакторе или во время показа. Доступны пауза, звук и перемотка. Воспроизведение зависит от кодеков системы. Замечания к файлу доступны по кнопке «Импорт».
 - **Сохранение.** Для дальнейшей работы сохраните проект в `.nextshow`. Для PowerPoint экспортируйте `.pptx`. Если вы исправили только текст в исходном PPTX, экспортируйте его сразу после правки, чтобы сохранить исходные объекты и видео. При пересборке слайдов часть эффектов и объектов может измениться.
 
@@ -227,15 +229,19 @@
 
 NEXTOffice Lite is a desktop suite for Windows, macOS and Linux. Open and edit local files offline without an account. Sign in to NEXTOffice Team when you want to share a copy.
 
-### [What's new in 2.1.35](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.35)
+### [What's new in 2.1.36](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.36)
 
-- **Sheet** opens large XLSX workbooks faster and avoids repeated work when several `SUMIF` or `COUNTIF` formulas use the same column. This release fixes a memory leak when reopening and closing edited workbooks.
-- **Show** keeps the thumbnail strip in place as you move between slides. In long decks, it prepares previews for visible slides and their neighbors.
-- **Word and PDF.** Word reuses unchanged library entries when switching tabs. Creating an editable PDF copy takes less time. The bundled text recognition module loads from your computer the first time you use it.
-- **Next Drive and Team** reuse unchanged names when refreshing a folder listing. A fix prevents delayed responses from a previous account from affecting the new session or its drive connection.
-- **Animation.** The sidebar animation pauses when another window takes focus and resumes when you return.
+**Edit PDF text with the Word ribbon.** Open a PDF and choose **Editable copy**. Click a line, select a word, then enter a point size or click **B**. You can also change the font, text color, highlight, style and alignment. If the text overflows, choose **Widen** and check the surrounding elements. Choose **Done** to return to the preview.
 
-In a test workbook with 80,000 numeric cells, Sheet opened the XLSX report in **524 ms** (previously 850 ms) and recalculated 24 formulas in **76 ms** (previously 386 ms). Eight transitions in an open 120-slide deck took **251 ms** (previously 423 ms). These are rounded medians of five runs per version in Edge on one Windows computer using generated files. Results vary by device and file.
+The original PDF stays intact. Keep the working copy for further edits. When you export the PDF, edited pages become images with a searchable text layer. For scans without a text layer, choose **Recognize text**.
+
+- **Word.** Typing is faster in long documents with many paragraphs. DOCX export better preserves font size, color, highlighting and table cell formatting.
+- **Sheet** reads XLSX filters that combine two conditions with AND or OR. Exact matches in `VLOOKUP`, `HLOOKUP` and `MATCH` now support `*` and `?` wildcards. Sheet also displays numbers scaled to thousands and millions more accurately.
+- **Show.** Adjust volume, looping and autoplay separately for up to eight media files on a slide. When exporting a video, you can turn off sound and track the file size and remaining time. This release fixes how Show saves WAV audio in PPTX files.
+- **Next Drive** shows the attachment name during transfer and a percentage when the size is known. If a sync conflict occurs, the app identifies the local copy that stopped syncing.
+- **Interface.** Buttons fit better on narrow screens. English tooltips and date formatting have been updated. The mascot uses less CPU when it appears.
+
+In a document with 1,000 paragraphs, entering 15 characters and rendering each change took **229 ms**, down from **2,571 ms** in 2.1.35. With the same text in one long paragraph, the time was nearly unchanged at 824 ms versus 823 ms. These are medians of three runs in Edge on one Windows PC.
 
 ### Organizations in Next Drive
 
