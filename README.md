@@ -8,19 +8,42 @@
 
 ## Скачать
 
-**[NEXTOffice Lite 2.1.34](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.34)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
+**[NEXTOffice Lite 2.1.35](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.35)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
 | Система | Новая установка | Обновление и прежний профиль |
 | --- | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTOffice-Lite-2.1.34-Setup-x64.exe) | [С NEXTOffice 2.0.2–2.1.33](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTOffice-Lite-2.1.34-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTWord-Lite-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTOffice-Lite-2.1.34-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTOffice-Lite-2.1.34-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTWord-Lite-2.1.34-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/next-office-lite_2.1.34_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/NEXTOffice-Lite-2.1.34-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/next-office-lite_2.1.34_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.34/next-word-lite_2.1.34_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTOffice-Lite-2.1.35-Setup-x64.exe) | [С NEXTOffice 2.0.2–2.1.34](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTOffice-Lite-2.1.35-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTOffice-Lite-2.1.35-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTOffice-Lite-2.1.35-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTWord-Lite-2.1.35-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/next-office-lite_2.1.35_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/NEXTOffice-Lite-2.1.35-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/next-office-lite_2.1.35_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.35/next-word-lite_2.1.35_amd64.deb) |
 
 Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели Word или Sheet. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». Пакеты DEB для Linux поддерживают автоматические обновления. При ручной установке сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
 ## Что нового
 
-### NEXTOffice Lite 2.1.34 · Организации в Next Drive
+### NEXTOffice Lite 2.1.35 · Большие таблицы, презентации и общие папки
+
+- **Sheet.** Книги XLSX с большими таблицами открываются быстрее. Если несколько формул `SUMIF` или `COUNTIF` обращаются к одному столбцу, Sheet выполняет меньше повторных вычислений. Исправлена утечка памяти при повторном открытии и закрытии книг с правками.
+- **Show.** При переходе к следующему слайду сохраняется лента миниатюр. В длинных презентациях Show подготавливает изображения для видимых слайдов и ближайших соседей.
+- **Word и PDF.** При смене вкладок Word повторно использует неизменившиеся строки библиотеки. Быстрее создаётся «Текстовая копия» PDF. Встроенный модуль распознавания текста загружается с компьютера при первом обращении к нему.
+- **Next Drive и Team.** При обновлении списка приложение повторно использует уже расшифрованные названия. Исправлена ошибка, из-за которой запоздалый ответ после смены аккаунта мог повлиять на подключение диска или данные нового сеанса.
+- **Анимация.** Когда вы переключаетесь в другое окно, анимация боковой панели приостанавливается. При возврате она возобновляется.
+
+<details>
+<summary>Сравнение с версией 2.1.34</summary>
+
+| Сценарий | 2.1.34 | 2.1.35 |
+| --- | ---: | ---: |
+| Sheet · открытие XLSX с 80 000 числовых ячеек и отчётом | 850 мс | 524 мс |
+| Sheet · пересчёт 24 формул в этой книге | 386 мс | 76 мс |
+| Show · 8 переходов в презентации из 120 слайдов | 423 мс | 251 мс |
+| Word · первое распознавание текста на изображении | 683 мс | 415 мс |
+| Team · подготовка списка из 300 папок и 3 000 документов | 56 мс | 23 мс |
+
+Медианы 5–17 прогонов на одном компьютере с Windows, округлены до миллисекунд. Редакторы проверяли в Edge на тестовых материалах, Team — на локальном сервере без сетевой задержки. Время переходов в Show измеряли после открытия презентации. Скорость на вашем устройстве зависит от содержимого файлов и нагрузки.
+
+</details>
+
+## Организации в Next Drive
 
 В Word или Sheet откройте **Next Drive → Организации**. Для каждого проекта можно создать рабочее пространство со своими папками и участниками. Личные файлы остаются на вашем диске. В рабочее пространство попадают только те материалы, которые вы туда добавили или подключили к синхронизации.
 
@@ -33,13 +56,7 @@
 
 [Как создать организацию](INSTALL.md#организации-в-next-drive) · [Как подключить папки на компьютере](INSTALL.md#синхронизация-папок-организации)
 
-### Сохранение документов и совместная работа
-
-- **Word.** При выходе приложение ждёт сохранения открытых вкладок. Текст защищённых паролем ODT не попадает в обычные снимки и архивы папок. При переходе в другой редактор или сворачивании приложения диктовка в Windows останавливается.
-- **Sheet.** Исправлены округление денежных сумм и расчёт `SUBTOTAL` для скрытых строк и вложенных итогов. Введённые проценты сохраняются в XLSX как числа с процентным форматом.
-- **Show.** Команда «Обновить из NEXTSheet» меняет связанные данные, сохраняя фотографии и оформление слайда. Исправлены сохранение фоновых вкладок, звук при экспорте нескольких дорожек и переход к следующему слайду при зацикленном видео.
-- **PDF.** Распознавание учитывает правки на странице. При восстановлении версии в Next Drive сохраняется текстовый слой, если вместе с этой версией был загружен оригинал с текстом.
-- **Next Drive.** Приложение отправляет накопленные без сети правки частями. Если файл потерял связь с серверной копией, вы увидите предупреждение. Сохраните локальные правки под другим именем и проверьте доступ.
+[Что изменилось в 2.1.34](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.34)
 
 ## Примеры работы
 
@@ -210,24 +227,33 @@
 
 NEXTOffice Lite is a desktop suite for Windows, macOS and Linux. Open and edit local files offline without an account. Sign in to NEXTOffice Team when you want to share a copy.
 
-**[Version 2.1.34](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.34)** introduces **Organizations in Next Drive**. Create a workspace per project, invite employees and guests, and grant view, comment or edit access to individuals, groups or all employees. Set an expiration date or choose **More → File permissions** for a single document. Personal files remain separate.
+### [What's new in 2.1.35](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.35)
+
+- **Sheet** opens large XLSX workbooks faster and avoids repeated work when several `SUMIF` or `COUNTIF` formulas use the same column. This release fixes a memory leak when reopening and closing edited workbooks.
+- **Show** keeps the thumbnail strip in place as you move between slides. In long decks, it prepares previews for visible slides and their neighbors.
+- **Word and PDF.** Word reuses unchanged library entries when switching tabs. Creating an editable PDF copy takes less time. The bundled text recognition module loads from your computer the first time you use it.
+- **Next Drive and Team** reuse unchanged names when refreshing a folder listing. A fix prevents delayed responses from a previous account from affecting the new session or its drive connection.
+- **Animation.** The sidebar animation pauses when another window takes focus and resumes when you return.
+
+In a test workbook with 80,000 numeric cells, Sheet opened the XLSX report in **524 ms** (previously 850 ms) and recalculated 24 formulas in **76 ms** (previously 386 ms). Eight transitions in an open 120-slide deck took **251 ms** (previously 423 ms). These are rounded medians of five runs per version in Edge on one Windows computer using generated files. Results vary by device and file.
+
+### Organizations in Next Drive
+
+Create a workspace per project, invite employees and guests, and grant view, comment or edit access to individuals, groups or all employees. Set an expiration date or choose **More → File permissions** for a single document. Personal files remain separate.
 
 In Word or Sheet, open **Next Drive → Organizations**, select a workspace and choose a folder. On Windows, connect a drive first and select **File Explorer**. On macOS and Linux, select **Folder sync**. Choose **Sync entire folder tree** to include the subfolders you can access. [Setup and permissions](INSTALL.md#english)
 
-- **Word** waits for background tabs to save when you exit and keeps password-protected ODT content out of ordinary snapshots and folder archives. Windows dictation stops when you leave Word or minimize the app.
-- **Sheet** fixes rounding and `SUBTOTAL` calculations for hidden rows and nested subtotals. Percentages entered in the grid remain numeric in XLSX.
-- **Show** preserves slide styling and photos when you refresh linked spreadsheet data. This release also fixes multi-track sound during export and automatic slide advance with looping video.
-- **Next Drive** sends queued offline edits in batches and warns when a file loses its link to the server copy. Restoring an older PDF preserves its text layer if that revision includes the original PDF with text.
+### Working with files
 
 **NEXTSheet automation.** Open **Tools → Macros** to edit steps, repeat a calculation across selected rows, or run a single-row relative macro when you enter or paste data in a column range. Star a macro to reuse it in another workbook on this device. Only the results are shared through XLSX and Next Drive. [Try it with a sample order](INSTALL.md#english).
 
 **Word** opens PDF files in the **Word PDF viewer**, including when you open a file from Show or drop it onto the presentation window. Switch back to Show to resume your presentation.
 
-**Next Drive** adds a PDF icon and filter. Word opens a local copy of the original if it is available for the current revision. Uploads without the original preserve page images only. Older files stored as slides may still open in Show.
+**Next Drive** has a PDF icon and filter. Word opens a local copy of the original if it is available for the current revision. Uploads without the original preserve page images only. Older files stored as slides may still open in Show.
 
-**Sheet** includes the XLSX improvements introduced in 2.1.27. Phone numbers fit narrow columns, and rows expand for wrapped text on screen and in print. Text and number masks retain leading zeros. Sheet also handles more date, time and currency formats. Select **XLSX details** in the status bar to see which workbook features are preserved when you edit individual cells.
+**Sheet** fits phone numbers into narrow columns and expands rows for wrapped text on screen and in print. Text and number masks retain leading zeros. Sheet also handles more date, time and currency formats. Select **XLSX details** in the status bar to see which workbook features are preserved when you edit individual cells.
 
-**Navigation.** Word and Sheet put **Next Drive**, **Account**, **Theme** and **Export** in the same order on the Word and Sheet sidebars. To open a shared presentation, select it in Next Drive in Word or Sheet. It opens in Show, where the orange sidebar has Theme and Export. Use **Share** on the ribbon in any editor to share a copy or check access. A green globe marks a connected Team document. Only authorized users can open it.
+**Navigation.** The Word and Sheet sidebars list **Next Drive**, **Account**, **Theme** and **Export** in the same order. To open a shared presentation, select it in Next Drive in Word or Sheet. It opens in Show, where the orange sidebar has Theme and Export. Use **Share** on the ribbon in any editor to share a copy or check access. A green globe marks a connected Team document. Only authorized users can open it.
 
 **Windows sync.** Connect a drive letter or choose a local folder in Next Drive. Create a folder at the root of the virtual drive and it appears on the Next Drive home screen. Only you can access it until you add participants. Synced files include the full original, including hidden sheets and metadata. Wait for sync to finish and exit NEXTOffice from the tray before updating. On smaller screens, hover over an icon to see the command name.
 
