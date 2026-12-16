@@ -20,7 +20,9 @@
 
 ## Шаблоны Sheet
 
-В версии 2.1.28 доступны **24 шаблона** и пустая книга. На миниатюрах видны примеры данных. Поиск учитывает и названия столбцов. Например, запрос «выручка» найдёт «План продаж».
+В версии 2.1.29 доступны **24 шаблона** и пустая книга. На миниатюрах видны примеры данных. Поиск учитывает и названия столбцов. Например, запрос «выручка» найдёт «План продаж».
+
+После создания книги откройте **Сервис → Макросы**, чтобы записать расчёт или взять готовый макрос из личной библиотеки. Перед автозапуском проверьте, что выходные ячейки не заняты формулами шаблона. [Пример настройки](INSTALL.md#макросы-в-nextsheet)
 
 [![Карточки с примерами таблиц, разделы и поиск в NEXTSheet](media/sheet-templates.png)](media/sheet-templates.png)
 
@@ -206,7 +208,7 @@
 
 ## English
 
-Open the documents menu in Word or Sheet and choose **Templates** or press **Ctrl+Shift+N**. Word offers 19 templates and a blank document. Sheet offers [24 spreadsheet templates](#шаблоны-sheet) and a blank workbook. Search by title or column heading, then select a preview to create an editable copy.
+Open the documents menu in Word or Sheet and choose **Templates** or press **Ctrl+Shift+N**. Word offers 19 templates and a blank document. Sheet offers [24 spreadsheet templates](#шаблоны-sheet) and a blank workbook. Search by title or column heading, then select a preview to create an editable copy. Use **Tools → Macros** to add a personal macro. Check the output range first to avoid replacing template formulas.
 
 In NEXTShow, choose **Medicine** to browse [48 topics](#медицинские-презентации) in general medicine, dentistry, orthodontics, prosthodontics, dental surgery, restorative dentistry, periodontics and oral hygiene. Every topic has both a static and an animated version. You can also combine [124 individual slide layouts](#124-макета-слайдов) or start from [a complete deck](#готовые-презентации).
 
