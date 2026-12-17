@@ -20,7 +20,7 @@
 
 ## Шаблоны Sheet
 
-В NEXTSheet 2.1.36 доступны **24 шаблона** и пустая книга. На миниатюрах видны примеры данных. Поиск учитывает и названия столбцов. Например, запрос «выручка» найдёт «План продаж».
+В NEXTSheet 2.1.37 доступны **24 шаблона** и пустая книга. На миниатюрах видны примеры данных. Поиск учитывает и названия столбцов. Например, запрос «выручка» найдёт «План продаж».
 
 После создания книги откройте **Сервис → Макросы**, чтобы записать расчёт или взять готовый макрос из личной библиотеки. Перед автозапуском проверьте, что выходные ячейки не заняты формулами шаблона. [Пример настройки](INSTALL.md#макросы-в-nextsheet)
 
@@ -73,9 +73,11 @@
 
 ## Готовые презентации
 
-Если нужен целый набор слайдов, начните с галереи тем. В длинных презентациях Show 2.1.36 подготавливает миниатюры по мере прокрутки. Номера слайдов доступны сразу. Каждый слайд можно изменить. Сохраните удачный вариант в «Мои модули», чтобы использовать его повторно.
+Если нужен целый набор слайдов, начните с галереи тем. В длинных презентациях Show 2.1.37 подготавливает миниатюры по мере прокрутки. Номера слайдов доступны сразу. Каждый слайд можно изменить. Сохраните удачный вариант в «Мои модули», чтобы использовать его повторно.
 
 Чтобы добавить голосовое пояснение к готовому слайду, откройте **«Вставка» → «Аудио и видео»** и нажмите **«Добавить»**. Если на слайде уже есть видео, выберите его в списке и уменьшите громкость, чтобы было слышно голос. Нажмите **«Применить»** и проверьте результат в режиме показа.
+
+**Проверка перед выступлением.** Сохраните презентацию в PPTX и откройте её снова. На слайде с несколькими дорожками проверьте громкость, автозапуск и повтор каждой из них. Если вы заменили видео, Show сверит содержимое вложения, даже когда размер файла остался прежним. Сохранение крупного ролика может занять дополнительное время.
 
 ![Десять сценариев для ортодонтии](media/orthodontics.jpg)
 
@@ -212,9 +214,11 @@
 
 Open the documents menu in Word or Sheet and choose **Templates** or press **Ctrl+Shift+N**. Word offers 19 templates and a blank document. Sheet offers [24 spreadsheet templates](#шаблоны-sheet) and a blank workbook. Search by title or column heading, then select a preview to create an editable copy. Use **Tools → Macros** to add a personal macro. Check the output range first to avoid replacing template formulas.
 
-In long decks, Show 2.1.36 prepares previews as you scroll. Slide numbers stay available throughout the deck.
+In long decks, Show 2.1.37 prepares previews as you scroll. Slide numbers stay available throughout the deck.
 
 To narrate a slide, choose **Insert → Audio and video → Add** and select an audio file. If the slide already contains a video, select it in the list and lower its volume so the narration is easy to hear. Choose **Apply** and check playback in the slide show.
+
+**Before presenting**, save the deck as a PPTX and reopen it. Check the volume, autoplay and loop settings for each audio track. When you replace a video, Show checks the attachment contents even if the file size stays the same. Large videos can take extra time to save.
 
 In NEXTShow, choose **Medicine** to browse [48 topics](#медицинские-презентации) in general medicine, dentistry, orthodontics, prosthodontics, dental surgery, restorative dentistry, periodontics and oral hygiene. Every topic has both a static and an animated version. You can also combine [124 individual slide layouts](#124-макета-слайдов) or start from [a complete deck](#готовые-презентации).
 
