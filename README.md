@@ -8,46 +8,48 @@
 
 ## Скачать
 
-**[NEXTOffice Lite 2.1.37](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.37)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
+**[NEXTOffice Lite 2.1.38](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.38)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
 | Система | Новая установка | Обновление и прежний профиль |
 | --- | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.37/NEXTOffice-Lite-2.1.37-Setup-x64.exe) | [С NEXTOffice 2.0.2–2.1.36](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.37/NEXTOffice-Lite-2.1.37-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.37/NEXTWord-Lite-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.37/NEXTOffice-Lite-2.1.37-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.37/NEXTOffice-Lite-2.1.37-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.37/NEXTWord-Lite-2.1.37-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.37/next-office-lite_2.1.37_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.37/NEXTOffice-Lite-2.1.37-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.37/next-office-lite_2.1.37_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.37/next-word-lite_2.1.37_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.38/NEXTOffice-Lite-2.1.38-Setup-x64.exe) | [С NEXTOffice 2.0.2–2.1.37](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.38/NEXTOffice-Lite-2.1.38-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.38/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.38/NEXTOffice-Lite-2.1.38-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.38/NEXTOffice-Lite-2.1.38-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.38/NEXTWord-Lite-2.1.38-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.38/next-office-lite_2.1.38_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.38/NEXTOffice-Lite-2.1.38-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.38/next-office-lite_2.1.38_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.38/next-word-lite_2.1.38_amd64.deb) |
 
 Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели Word или Sheet. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». Пакеты DEB для Linux поддерживают автоматические обновления. При ручной установке сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
 ## Что нового
 
-### NEXTOffice Lite 2.1.37 · Правка сканов PDF и две версии файла в Next Drive
+### NEXTOffice Lite 2.1.38 · Таблицы PDF, новые формулы и докачка в Next Drive
 
-**Исправьте строку прямо на скане.** Откройте PDF в Word и нажмите **«Текстовая копия»**. На странице без текстового слоя выберите **«Распознать строки для правки»**, укажите язык и нажмите **«Распознать»**. Обработка проходит на компьютере. Щёлкните по строке, внесите исправление и проверьте подчёркнутые места.
+**Исправьте цену в прайс-листе PDF.** Откройте файл в Word и выберите **«Текстовая копия»**. Если это скан, сначала распознайте строки. На ленте выберите **«Таблица» → «Распознать таблицу»**, проверьте расположение столбцов, исправьте ячейку и нажмите **«Применить»**. Лучше всего распознаются ровные строки без объединённых ячеек.
 
-**Сохраните обе версии файла в Next Drive.** Если вы и коллега изменили один файл независимо друг от друга, откройте **«Конфликты правок»** в окне синхронизации. Можно оставить свою копию на компьютере. Если доступна команда **«Создать отдельный документ…»**, проверьте папку и нажмите **«Загрузить копию»**. Два файла будут синхронизироваться отдельно. Участники общей папки смогут скачать файл вместе с метаданными и скрытыми листами.
+**Продолжите передачу файла в Next Drive.** Если при загрузке пропала связь, после её восстановления нажмите **«Повторить»** или снова выберите тот же файл. Пока доступна запись о прерывании, Next Drive передаст только недостающие или изменённые части. Для этого нужны приложение и сервер Team версии 2.1.38.
 
-- **Word.** Ускорен набор в длинных абзацах. При сохранении DOCX точнее передаются двойное подчёркивание, направление письма справа налево, заголовки таблиц, высота строк, границы и отступы ячеек.
-- **PDF.** Текст переносится внутри блока. Вставленную таблицу можно редактировать по ячейкам. На подходящих страницах при экспорте сохраняется исходная векторная графика. Для сканов и сложной вёрстки программа может сохранить всю страницу как изображение с текстовым слоем.
-- **Sheet.** В поддерживаемых книгах XLSX можно расширить таблицу вправо, изменить стиль и скрыть столбец, сохранив ссылки, фильтры и проверки данных. Для сложных изменений программа по-прежнему может предложить упрощённую копию.
-- **Show.** Исправлено сохранение громкости, повтора и автозапуска разных аудиодорожек на одном слайде PPTX. Show теперь замечает замену вложения даже при совпадении размеров файлов.
-- **Next Drive.** Ускорена фоновая проверка неизменённых файлов. Если связь прервалась при чтении списка документов, приложение повторит запрос до двух раз.
+- **Word.** Большие документы быстрее готовятся к печати. При быстром переключении вкладок можно сразу печатать текст, пока редактор готовит миниатюры выбранного документа. Исправлена замена текста в режиме просмотра страниц.
+- **PDF.** При правке абзаца текст может переноситься на соседние строки той же страницы. При экспорте совместимых правок на кириллице Word встраивает шрифт. Сложные страницы могут сохраняться изображением с текстовым слоем.
+- **Sheet.** В каталоге теперь 131 функция. Пользуйтесь `XLOOKUP` для поиска цены по коду и `XMATCH` для поиска позиции. Сравнивайте варианты с помощью `SWITCH` и проверяйте условия с помощью `XOR`. Функции `ISFORMULA` и `FORMULATEXT` позволяют проверить наличие формулы и увидеть её текст. Поиск возвращает одно значение.
+- **Show.** Ускорены переходы между слайдами в длинных презентациях и сохранение PPTX с крупными записями WAV. При повторном открытии PPTX точнее передаётся направление появления объектов.
+- **Team.** Ускорена выдача списков документов при одновременных запросах нескольких сотрудников. Next Drive тратит меньше времени на сверку папок без изменений.
 
 <details>
-<summary>Сравнение скорости с 2.1.36</summary>
+<summary>Сравнение скорости с 2.1.37</summary>
 
-| Действие | 2.1.36 | 2.1.37 |
+| Действие | 2.1.37 | 2.1.38 |
 | --- | ---: | ---: |
-| Word · ввод 15 символов в один длинный абзац | 782 мс | 284 мс |
-| Word · тот же ввод в документе из 1 000 абзацев | 242 мс | 238 мс |
-| PDF · экспорт двух страниц после правки строки | 332 мс | 46,1 мс |
-| Sheet · сохранение правки в XLSX с 24 000 ячеек | 231 мс | 175,3 мс |
-| Show · чтение PPTX с 64 слайдами | 94,3 мс | 75,4 мс |
+| Word · подготовить 500 страниц к печати | 9 358,3 мс | 1 202,3 мс |
+| PDF · экспортировать две страницы после правки строки | 155,8 мс | 57,3 мс |
+| Sheet · открыть XLSX со 100 000 строк | 735,4 мс | 524,7 мс |
+| Sheet · изменить последнее значение и сохранить ту же книгу | 1 425,1 мс | 973,1 мс |
+| Show · сохранить PPTX с дорожкой WAV объёмом 40 МиБ | 765,7 мс | 295,1 мс |
 
-Медианы на одном компьютере с Windows в Edge. Для Word и PDF выполнили по пять прогонов на версию, для XLSX и PPTX по одиннадцать. В Word объём исходного текста одинаковый. Файлы обрабатывались в памяти. Проверка крупных вложений может занять больше времени. В отдельном тесте сохранение PPTX с вложением 40 МиБ заняло 686 мс вместо 606 мс.
+Медианы на одном ПК с Windows в Edge. Для Word и Sheet выполнили по три замера на версию, для PDF — девять, для Show — пять. Файлы обрабатывались в памяти. На скорость влияют структура документа и степень сжатия вложений. Из-за встроенного шрифта тестовый PDF вырос с 77 до 100 КБ.
+
+В отдельном тесте Next Drive связь прервали после передачи 64 МиБ. При повторе приложение передало 33 части из 97. В предыдущей версии пришлось передать все 97.
 
 </details>
 
-[Что изменилось в 2.1.36](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.36)
+[Что изменилось в 2.1.37](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.37)
 
 ## Организации в Next Drive
 
@@ -109,7 +111,7 @@
 
 **Как открыть общую презентацию.** Переключитесь в Word или Sheet, нажмите **Next Drive** и выберите презентацию. Она откроется в Show.
 
-Перетащите документ с компьютера в **Next Drive** или прямо на общую папку. В Word, Sheet и Show можно открыть рабочую копию на другом компьютере под тем же аккаунтом. Для повторного открытия приложение использует локальный кэш и сверяет изменения с сервером. Неизменённые фото и видео загружаются из кэша, пока они в нём доступны.
+Перетащите документ с компьютера в **Next Drive** или прямо на общую папку. В Word, Sheet и Show можно открыть рабочую копию на другом компьютере под тем же аккаунтом. Для повторного открытия приложение использует локальный кэш и сверяет изменения с сервером. Неизменённые фото и видео загружаются из кэша, пока они в нём доступны. [Как продолжить передачу после обрыва связи](INSTALL.md#как-продолжить-передачу-файла)
 
 ![Контурная кнопка Next Drive на синей панели Word и команда «Предоставить доступ» на ленте](media/shared-controls.png)
 
@@ -191,13 +193,13 @@
 ![Пример фотопротокола и пояснений в NEXTWord](media/word.png)
 
 - **Форматы.** Открывайте DOCX и ODT, импортируйте Apple Pages. При преобразовании сложная вёрстка может измениться.
-- **PDF.** В режиме «Текстовая копия» можно исправить строку и изменить оформление отдельного слова. Для сканов потребуется распознавание. Шрифты могут отличаться. [Что сохраняется при экспорте](INSTALL.md#частые-вопросы)
+- **PDF.** В режиме «Текстовая копия» можно исправить строку и изменить оформление отдельного слова. Для сканов потребуется распознавание. Шрифты могут отличаться. [Как править ячейки и что сохраняется при экспорте](INSTALL.md#как-изменить-текст-и-оформление-в-pdf)
 - **Правописание.** Доступны русские и английские словари, включая медицинские и стоматологические термины.
 - **Диктовка в Windows x64.** Нажмите «Диктовать» на ленте. GigaAM v4 распознаёт русский и английский на компьютере. Полный установщик включает модель. После обновления может понадобиться однократная загрузка 242 МБ. На macOS и Linux диктовка в этой версии недоступна.
 
 ### NEXTSheet · Расчёты и макросы
 
-Открывайте XLSX, CSV и TSV. Для нескольких листов используйте XLSX. Нажмите **Shift+F3**, чтобы найти одну из 125 функций на русском или английском.
+Открывайте XLSX, CSV и TSV. Для нескольких листов используйте XLSX. В каталоге **131 функция**. Нажмите **Shift+F3** для поиска по русскому или английскому названию. [Пример поиска цены по коду](INSTALL.md#как-проверить-таблицу-после-обновления)
 
 ![Расчёт стоимости материалов в NEXTSheet](media/sheet.png)
 
@@ -233,19 +235,19 @@
 
 NEXTOffice Lite is a desktop suite for Windows, macOS and Linux. Open and edit local files offline without an account. Sign in to NEXTOffice Team when you want to share a copy.
 
-### [What's new in 2.1.37](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.37)
+### [What's new in 2.1.38](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.38)
 
-**Edit a line on a scanned page.** Open the PDF in Word and choose **Editable copy**. On a page without a text layer, choose **Recognize editable lines**, select the language and click **Recognize**. Recognition runs on your device. Click a line to edit it and check the underlined words.
+**Correct a price in a PDF table.** Open the PDF in Word and choose **Editable copy**. For a scan, recognize the lines first. Select **Table → Detect table** on the ribbon. Check the column alignment, edit the cell and choose **Apply**. Detection works best with aligned rows and no merged cells.
 
-**Keep both versions in Next Drive.** If you and a colleague edited the same file independently, look under **Edit conflicts** in the sync window. You can keep your local copy separate. If **Create a separate document…** is available, check the destination and choose **Upload copy**. The two files will sync separately. Members of a shared folder can download the entire file, including metadata and hidden sheets.
+**Resume a transfer in Next Drive.** If an upload stops because the connection drops, reconnect and choose **Retry** or select the same file again. While the saved transfer state is available, Next Drive sends only missing or changed parts. This requires version 2.1.38 of both the app and the Team server.
 
-- **Word.** Typing is faster in long paragraphs. DOCX export better preserves double underlining, right-to-left text, table headers, row heights, cell borders and padding.
-- **PDF.** Text wraps within its block. Edit inserted tables cell by cell. PDF export keeps the original vector graphics on supported pages. Scans and complex layouts may be exported as full-page images with a searchable text layer.
-- **Sheet.** In supported XLSX workbooks, you can extend a table to the right, change its style and hide columns while keeping links, filters and data validation. More complex changes may still require a simplified copy.
-- **Show.** Each audio track on a PPTX slide keeps its own volume, loop and autoplay settings. Show detects a replaced attachment even when its size stays the same.
-- **Next Drive.** Background checks skip redundant work on unchanged files. If the connection drops while loading the document list, the app retries up to twice.
+- **Word** prepares long documents for printing faster. When you switch tabs quickly, you can type while Word prepares page previews for the selected document. Find and replace now works in page view.
+- **PDF** edits can wrap onto adjacent lines in the same paragraph on a page. Word embeds a font for supported Cyrillic edits. Complex pages may still export as images with searchable text.
+- **Sheet** now has 131 functions. Use `XLOOKUP` and `XMATCH` to look up a value or its position, `SWITCH` and `XOR` for conditions, and `ISFORMULA` and `FORMULATEXT` to inspect formulas. Lookups return a single result.
+- **Show** switches slides faster in long presentations and saves PPTX files with large WAV tracks more quickly. More entrance effects retain their direction when you reopen a PPTX.
+- **Team** returns document lists faster when several people request them at once. Next Drive also checks unchanged folders more quickly.
 
-In tests on one Windows PC running Edge, typing 15 characters in a single long paragraph took **284 ms** in 2.1.37, down from **782 ms** in 2.1.36. Exporting a two-page PDF after editing one line took **46.1 ms**, down from **332 ms**. Both figures are medians of five runs per version. Checking large attachments can add time. In one run, saving a PPTX with a 40 MiB attachment took 686 ms, up from 606 ms.
+On one Windows PC running Edge, preparing 500 pages for printing took **1.20 s** in 2.1.38, down from **9.36 s** in 2.1.37. Opening a 100,000-row XLSX took **525 ms**, down from **735 ms**. These are medians of three in-memory runs per version. Results depend on document structure. In a separate Next Drive test, a transfer interrupted after 64 MiB needed 33 of 97 parts on retry, down from all 97.
 
 ### Organizations in Next Drive
 
@@ -272,5 +274,5 @@ In Word or Sheet, open **Next Drive → Organizations**, select a workspace and 
 **Shared folders.** In a standard shared folder, owners can grant view, comment or edit access to existing and future documents, including their history and comments. Editors can add documents. Folders without attachments work from version 2.1.17. Team is a pilot. Use fictional examples without patient data. Keep your personal recovery code private.
 
 - **NEXTWord** supports DOCX, ODT, local drafts, editable PDF text copies, and Russian and English spelling. Local GigaAM v4 dictation is available on Windows x64.
-- **NEXTSheet** supports XLSX, CSV, TSV, 125 functions, charts and local macros with editable steps and automatic runs on edit. Choose a template by its preview or search for a column heading.
+- **NEXTSheet** supports XLSX, CSV, TSV, 131 functions, charts and local macros with editable steps and automatic runs on edit. Choose a template by its preview or search for a column heading.
 - **NEXTShow** includes 124 slide layouts and 48 medical topics across eight specialties. Each topic has a static and an animated version. Compare photos, play embedded PPTX video, save an editable `.nextshow` project or export a PowerPoint copy. Playback depends on system codecs.
