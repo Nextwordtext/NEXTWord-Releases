@@ -20,9 +20,11 @@
 
 ## Шаблоны Sheet
 
-В NEXTSheet 2.1.38 доступны **24 шаблона** и пустая книга. На миниатюрах видны примеры данных. Поиск учитывает и названия столбцов. Например, запрос «выручка» найдёт «План продаж».
+В NEXTSheet 2.1.39 доступны **24 шаблона** и пустая книга. На миниатюрах видны примеры данных. Поиск учитывает и названия столбцов. Например, запрос «выручка» найдёт «План продаж».
 
-**Как проверить расчёт в шаблоне.** Выберите пустую ячейку и введите `=FORMULATEXT(C2)`, заменив C2 адресом ячейки с формулой. Рядом с результатом можно вывести саму формулу. В каталоге **Shift+F3** доступна 131 функция. [Попробовать поиск цены по коду](INSTALL.md#как-проверить-таблицу-после-обновления)
+**Как проверить расчёт в шаблоне.** Выберите пустую ячейку и введите `=FORMULATEXT(C2)`, заменив C2 адресом ячейки с формулой. Рядом с результатом можно вывести саму формулу. В каталоге **Shift+F3** доступно 136 функций. [Примеры динамического списка цен и поиска по коду](INSTALL.md#как-проверить-таблицу-после-обновления)
+
+**Список без повторов.** Если в A2–A4 записаны цены, введите `=SORT(UNIQUE(A2:A4))` в свободную ячейку за пределами таблицы. Оставьте место под результат. При изменении исходных цен список обновится автоматически.
 
 После создания книги откройте **Сервис → Макросы**, чтобы записать расчёт или взять готовый макрос из личной библиотеки. Перед автозапуском проверьте, что выходные ячейки не заняты формулами шаблона. [Пример настройки](INSTALL.md#макросы-в-nextsheet)
 
@@ -75,7 +77,7 @@
 
 ## Готовые презентации
 
-Если нужен целый набор слайдов, начните с галереи тем. В длинных презентациях Show 2.1.38 подготавливает миниатюры по мере прокрутки. Номера слайдов доступны сразу. Каждый слайд можно изменить. Сохраните удачный вариант в «Мои модули», чтобы использовать его повторно.
+Если нужен целый набор слайдов, начните с галереи тем. Для анимированной презентации можно настроить направление движения слайдов и объектов, в том числе сверху вниз. В длинных презентациях Show 2.1.39 подготавливает миниатюры по мере прокрутки. Номера слайдов доступны сразу. Каждый слайд можно изменить. Сохраните удачный вариант в «Мои модули», чтобы использовать его повторно.
 
 Чтобы добавить голосовое пояснение к готовому слайду, откройте **«Вставка» → «Аудио и видео»** и нажмите **«Добавить»**. Если на слайде уже есть видео, выберите его в списке и уменьшите громкость, чтобы было слышно голос. Нажмите **«Применить»** и проверьте результат в режиме показа.
 
@@ -216,9 +218,11 @@
 
 Open the documents menu in Word or Sheet and choose **Templates** or press **Ctrl+Shift+N**. Word offers 19 templates and a blank document. Sheet offers [24 spreadsheet templates](#шаблоны-sheet) and a blank workbook. Search by title or column heading, then select a preview to create an editable copy. Use **Tools → Macros** to add a personal macro. Check the output range first to avoid replacing template formulas.
 
-**Inspect a template calculation.** Enter `=FORMULATEXT(C2)` in an empty cell, replacing C2 with the address of a formula cell. The formula text appears alongside your calculation. Press **Shift+F3** to browse 131 functions. [Try looking up a price by code](INSTALL.md#english).
+**Inspect a template calculation.** Enter `=FORMULATEXT(C2)` in an empty cell, replacing C2 with the address of a formula cell. The formula text appears alongside your calculation. Press **Shift+F3** to browse 136 functions. [Try a dynamic price list or a lookup by code](INSTALL.md#english).
 
-In long decks, Show 2.1.38 prepares previews as you scroll. Slide numbers stay available throughout the deck.
+**List distinct prices.** With prices in A2 through A4, enter `=SORT(UNIQUE(A2:A4))` in an empty cell outside the table. Leave room for the results below. The list updates when prices change.
+
+In long decks, Show 2.1.39 prepares previews as you scroll. Slide numbers stay available throughout the deck. In animated presentations, you can choose the motion direction for slides and objects, including top to bottom.
 
 To narrate a slide, choose **Insert → Audio and video → Add** and select an audio file. If the slide already contains a video, select it in the list and lower its volume so the narration is easy to hear. Choose **Apply** and check playback in the slide show.
 
