@@ -2,7 +2,7 @@
 
 # Установка и обновления NEXTOffice Lite
 
-Инструкция для [версии 2.1.39](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.39). Word, Sheet и Show устанавливаются вместе. Для локальной работы регистрация не нужна. [Вход в Team и общие папки](#совместная-работа) · [Организации](#организации-в-next-drive) · [Подключение папок](#синхронизация-папок-организации)
+Инструкция для [версии 2.1.40](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.40). Word, Sheet и Show устанавливаются вместе. Для локальной работы регистрация не нужна. [Вход в Team и общие папки](#совместная-работа) · [Организации](#организации-в-next-drive) · [Подключение папок](#синхронизация-папок-организации)
 
 **Перед обновлением** сохраните открытые файлы и экспортируйте важные черновики. Если вы уже работали с Team, убедитесь, что сохранили личный резервный код. При ручном обновлении закройте приложение полностью.
 
@@ -41,9 +41,9 @@
 5. Чтобы **добавить новую таблицу**, нажмите **«Вставка» → «Таблица»**. Заполните ячейки или вставьте диапазон из Sheet и нажмите **«Применить»**. Щёлкните по вставленной таблице, чтобы изменить её структуру. В таблицах свыше 450 ячеек доступен текстовый ввод.
 6. Нажмите **«Готово»** для просмотра. Чтобы продолжить правку копии, выберите **«Изменить текст»**.
 
-**Если таблица не найдена.** На скане сначала распознайте строки. Нужны как минимум две выровненные строки и два столбца. Редактор распознаёт до 30 столбцов и 450 ячеек в одной таблице. При чётких границах сетки редактор учитывает объединённые ячейки и показывает каждую строку текста отдельно. В пустой ячейке нет текста для замены. Если границы плохо видны, проверьте результат распознавания или измените строку прямо на странице.
+**Если таблица не найдена.** На скане сначала распознайте строки. Нужны как минимум две выровненные строки и два столбца. Редактор распознаёт до 30 столбцов и 450 ячеек в одной таблице. При чётких границах сетки редактор учитывает объединённые ячейки и показывает каждую строку текста отдельно. Если видны границы пустой ячейки, её можно заполнить. Проверьте, поместилось ли новое значение в ячейку. Если границы плохо видны, проверьте результат распознавания или измените строку прямо на странице.
 
-**Что сохраняется при экспорте.** На подходящих страницах Word сохраняет исходную векторную графику, изображения и неизменённый текст. Для совместимых правок Word встраивает используемые символы Liberation Sans. Это экономит место по сравнению со встраиванием всего шрифта. Для других символов или начертаний исправленная строка может сохраняться изображением с текстовым слоем для поиска. Для сканов, повёрнутых страниц и сложной вёрстки может потребоваться отрисовка всей страницы. Сохраните рабочую копию для последующих изменений.
+**Что сохраняется при экспорте.** На подходящих страницах Word сохраняет исходную векторную графику, изображения и неизменённый текст. Для совместимых правок Word встраивает только нужные символы Liberation Sans, Serif или Mono. Например, для кириллицы в Times New Roman и Courier New используются Liberation Serif и Mono соответственно. Проверьте ширину строки после экспорта. Для других символов или начертаний исправленная строка может сохраняться изображением с текстовым слоем для поиска. Для сканов, повёрнутых страниц и сложной вёрстки может потребоваться отрисовка всей страницы. Сохраните рабочую копию для последующих изменений.
 
 Электронная подпись исходного документа на копию не переносится. Изменение видимого текста не гарантирует удаления конфиденциальных данных из метаданных и вложений.
 
@@ -51,7 +51,19 @@
 
 **Пример динамического списка.** В новой книге введите в A2, A3, A4 и A5 числа 350, 0, 200 и 350. В C2 введите `=SORT(UNIQUE(FILTER(A2:A5;A2:A5>0)))`. Формула оставит положительные цены, исключит повторы и отсортирует результат. В C2 и C3 появятся 200 и 350. В D2 введите `=SUM(C2#)`. Сумма равна 550. Замените в A5 число 350 на 500, и сумма станет 1050.
 
-Меняйте формулу в C2. Остальные ячейки результата пересчитываются сами. При ошибке `#SPILL!` проверьте, свободны ли соседние ячейки, нет ли там объединения или умной таблицы. Если место занято, перенесите формулу в свободный диапазон. В каталоге **Shift+F3** теперь 136 функций, включая `SEQUENCE` для числовых последовательностей и `LET` для промежуточных расчётов.
+Меняйте формулу в C2. Остальные ячейки результата пересчитываются сами. При ошибке `#SPILL!` проверьте, свободны ли соседние ячейки, нет ли там объединения или умной таблицы. Если место занято, перенесите формулу в свободный диапазон. В каталоге **Shift+F3** теперь 151 функция, включая `SEQUENCE` для числовых последовательностей и `LET` для промежуточных расчётов.
+
+**Объедините два списка.** На чистом листе введите в A2 и A3 числа 10 и 20, а в B2 и B3 — 30 и 40. Введите в D2 формулу `=VSTACK(A2:A3;B2:B3)`. В D2–D5 появятся 10, 20, 30 и 40. Для сравнения в двух соседних столбцах введите в F2 `=HSTACK(A2:A3;B2:B3)`.
+
+| Задача | Новые функции Sheet 2.1.40 |
+|---|---|
+| Собрать диапазоны друг под другом или рядом | `VSTACK`, `HSTACK` |
+| Взять или отбросить крайние строки и столбцы | `TAKE`, `DROP` |
+| Выбрать столбцы или строки по номеру | `CHOOSECOLS`, `CHOOSEROWS` |
+| Свернуть диапазон в одну строку или столбец | `TOROW`, `TOCOL` |
+| Разложить список по строкам или столбцам | `WRAPROWS`, `WRAPCOLS` |
+| Расширить диапазон или поменять строки и столбцы местами | `EXPAND`, `TRANSPOSE` |
+| Взять текст до или после разделителя, разбить запись на части | `TEXTBEFORE`, `TEXTAFTER`, `TEXTSPLIT` |
 
 **Ограничения Sheet.** Импорт XLSX поддерживает до 600 000 ячеек. Для формул с выводом в несколько ячеек предел составляет 100 000 ячеек на массив и 200 000 на книгу. На открытие больших файлов также влияют размер распакованных данных и сложность формул. При обмене с другими редакторами проверьте, что они поддерживают используемые функции.
 
@@ -89,9 +101,9 @@
 
 | Что установлено | Какой файл открыть |
 | --- | --- |
-| Первая установка | [NEXTOffice Lite 2.1.39 · Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.39/NEXTOffice-Lite-2.1.39-Setup-x64.exe) |
-| NEXTOffice Lite 2.0.2–2.1.38 | [Обновление до 2.1.39 · Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.39/NEXTOffice-Lite-2.1.39-Update-x64.exe) |
-| NEXTWord Lite 1.4.9–1.4.14 | [Переход с NEXTWord Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.39/NEXTWord-Lite-Update-x64.exe) |
+| Первая установка | [NEXTOffice Lite 2.1.40 · Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-Setup-x64.exe) |
+| NEXTOffice Lite 2.0.2–2.1.39 | [Обновление до 2.1.40 · Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-Update-x64.exe) |
+| NEXTWord Lite 1.4.9–1.4.14 | [Переход с NEXTWord Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTWord-Lite-Update-x64.exe) |
 
 Для работы требуется Microsoft Edge WebView2 Runtime. Если пакет Update просит выбрать папку, укажите каталог с прежним приложением и WebView2Loader.dll. При первой установке используйте Setup. В установщике можно выбрать ассоциации файлов. По умолчанию отмечены все 35 поддерживаемых форматов. Выбор можно изменить.
 
@@ -101,20 +113,20 @@
 
 | Приложение в «Программах» | Что скачать |
 | --- | --- |
-| Первая установка или `NEXTOffice Lite.app` | [Универсальный ZIP NEXTOffice Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.39/NEXTOffice-Lite-2.1.39-macOS-Universal.zip) |
-| `NEXTWord Lite.app`, в том числе после перехода с 1.4.11 | [ZIP с прежним профилем NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.39/NEXTWord-Lite-2.1.39-macOS-Migration.zip) |
+| Первая установка или `NEXTOffice Lite.app` | [Универсальный ZIP NEXTOffice Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-macOS-Universal.zip) |
+| `NEXTWord Lite.app`, в том числе после перехода с 1.4.11 | [ZIP с прежним профилем NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTWord-Lite-2.1.40-macOS-Migration.zip) |
 
 1. Выйдите из редактора через **⌘Q**. Закрытие окна может оставить процесс запущенным.
 2. Распакуйте ZIP. Перетащите приложение в «Программы» через Finder. При обновлении замените приложение с тем же именем.
 3. Запустите его из «Программ» и проверьте версию. При запуске с образа диска или из временной папки macOS установщик может не суметь заменить приложение.
 
-**Если на 2.0.7–2.0.9 кнопка установки не реагирует**, выполните ручную замену через Finder по инструкции выше. Если у вас NEXTWord Lite 1.4.9–1.4.14, для его старого механизма обновления также доступен [архив TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.39/NEXTWord-Lite-macOS.app.tar.gz). Профили NEXTWord и NEXTOffice хранятся отдельно.
+**Если на 2.0.7–2.0.9 кнопка установки не реагирует**, выполните ручную замену через Finder по инструкции выше. Если у вас NEXTWord Lite 1.4.9–1.4.14, для его старого механизма обновления также доступен [архив TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTWord-Lite-macOS.app.tar.gz). Профили NEXTWord и NEXTOffice хранятся отдельно.
 
 ## Linux Mint 22 x64
 
-- **Первая установка или профиль NEXTOffice.** Установите [next-office-lite 2.1.39](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.39/next-office-lite_2.1.39_amd64.deb) через менеджер пакетов. При переходе с 2.0.6 один раз установите DEB вручную. Запускайте приложение из меню «Офис».
-- **Прежний профиль NEXTWord.** Используйте [next-word-lite 2.1.39](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.39/next-word-lite_2.1.39_amd64.deb), чтобы сохранить расположение локальной библиотеки.
-- **Переносная версия.** Распакуйте [архив Linux x64](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.39/NEXTOffice-Lite-2.1.39-Linux-Mint-x64.tar.gz) в отдельную папку и запустите `./next-office-lite`.
+- **Первая установка или профиль NEXTOffice.** Установите [next-office-lite 2.1.40](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/next-office-lite_2.1.40_amd64.deb) через менеджер пакетов. При переходе с 2.0.6 один раз установите DEB вручную. Запускайте приложение из меню «Офис».
+- **Прежний профиль NEXTWord.** Используйте [next-word-lite 2.1.40](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/next-word-lite_2.1.40_amd64.deb), чтобы сохранить расположение локальной библиотеки.
+- **Переносная версия.** Распакуйте [архив Linux x64](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-Linux-Mint-x64.tar.gz) в отдельную папку и запустите `./next-office-lite`.
 
 **Обновления Linux.** В сборках DEB приложение может само загрузить и проверить новый пакет. Для автоматической загрузки включите её в настройках обновлений. Установите проверенный пакет кнопкой «Установить и перезапустить» или при следующем запуске. Новая версия сохраняется в профиле пользователя, поэтому номер версии в системном менеджере пакетов может отличаться. Проверьте его в окне «Обновления» самого NEXTOffice.
 
@@ -142,6 +154,8 @@
 Если связь прервалась при загрузке с диска, восстановите соединение и нажмите **«Повторить»** или снова выберите тот же файл. Для подключённой папки оставьте приложение открытым и дождитесь следующей синхронизации. При повторной отправке или скачивании Next Drive сверяет уже переданные части и передаёт недостающие. Изменённые и повреждённые части передаются заново.
 
 Для продолжения передачи после обрыва связи нужны приложение и сервер Team версии 2.1.38 или новее. Начиная с 2.1.39 приложение сохраняет ход загрузки и при аварийном завершении. Снова откройте NEXTOffice, войдите в тот же аккаунт и выберите тот же файл. Для синхронизируемой папки дождитесь очередной проверки. Одну загрузку можно возобновлять только в одном окне за раз.
+
+**Если соединение пропало при завершении загрузки.** Когда приложение и сервер Team обновлены до 2.1.40 или новее, Next Drive при повторе проверит, сохранилась ли эта версия на сервере. Используйте тот же файл и ту же папку. Если изменились содержимое, версия или права доступа, сначала обновите список и сравните документы.
 
 Приложение хранит в профиле до восьми зашифрованных записей о передачах на срок до 20 часов. Если запись устарела или не успела сохраниться, часть данных придётся отправить повторно. Для восстановления после сбоя системе нужны поддержка IndexedDB и Web Locks и доступ к исходному файлу. При смене прав проверьте доступ к документу.
 
@@ -252,6 +266,10 @@
 
 Выберите слайд и откройте **«Вставка» → «Аудио и видео»**. Нажмите **«Добавить»** или выберите вложение из списка. Задайте громкость, выберите автозапуск или повтор и нажмите **«Применить»**. На слайд можно добавить до восьми файлов. При экспорте видео со звуком дорожки смешиваются, а воспроизведение обрывается при переходе к следующему слайду. Чтобы получить видео без звука, снимите флажок **«Включить звук»**.
 
+**Как сохранить большой видеофайл?**
+
+При экспорте из Show выберите место на диске и дождитесь сообщения о завершении. Если система поддерживает потоковую запись, приложение сохраняет ролик по частям. В остальных случаях действует ограничение 480 МиБ. Оно относится к экспорту видео. Размер исходной презентации может быть больше.
+
 **Как выбрать движок анимации?**
 
 Нажмите на значок персонажа и найдите **«Отрисовка анимации»** в окне **«Маскоты»**. Выберите **WebGL 2** или **Canvas 2D**, нажмите **«Готово»** и полностью перезапустите NEXTOffice. В Windows перед перезапуском дождитесь завершения синхронизации и выйдите из программы через меню Next Drive в области уведомлений.
@@ -291,13 +309,13 @@ WebGL 2 включён по умолчанию для ходьбы, узоров
 
 ## English
 
-**[Download NEXTOffice Lite 2.1.39](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.39)** · [Latest release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Template gallery](MODULES.md#english)
+**[Download NEXTOffice Lite 2.1.40](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.40)** · [Latest release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Template gallery](MODULES.md#english)
 
 Save open files and export important drafts before updating. In the Word or Sheet sidebar, open **Updates** and check for updates. Let the download and verification finish, then install and restart. For a manual upgrade, quit the app first and keep the same profile.
 
-- **Windows 10 and 11 x64.** Use [Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.39/NEXTOffice-Lite-2.1.39-Setup-x64.exe) for a new installation, [Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.39/NEXTOffice-Lite-2.1.39-Update-x64.exe) for NEXTOffice 2.0.2–2.1.38 or [the NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.39/NEXTWord-Lite-Update-x64.exe) for NEXTWord 1.4.9–1.4.14. WebView2 Runtime is required.
-- **macOS 13+ on Intel and Apple Silicon.** Press ⌘Q. Match the app name in Applications with the [NEXTOffice ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.39/NEXTOffice-Lite-2.1.39-macOS-Universal.zip) or [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.39/NEXTWord-Lite-2.1.39-macOS-Migration.zip). Extract the archive, replace the app in Applications and open it there. Use this manual procedure if the install button in 2.0.7–2.0.9 does not respond.
-- **Linux Mint 22 x64.** Choose the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.39/next-office-lite_2.1.39_amd64.deb) or [NEXTWord DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.39/next-word-lite_2.1.39_amd64.deb) for your existing profile. Install the NEXTOffice DEB manually once when upgrading from NEXTOffice 2.0.6. For a portable copy, extract the [Linux x64 archive](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.39/NEXTOffice-Lite-2.1.39-Linux-Mint-x64.tar.gz) to its own folder and run `./next-office-lite`.
+- **Windows 10 and 11 x64.** Use [Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-Setup-x64.exe) for a new installation, [Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-Update-x64.exe) for NEXTOffice 2.0.2–2.1.39 or [the NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTWord-Lite-Update-x64.exe) for NEXTWord 1.4.9–1.4.14. WebView2 Runtime is required.
+- **macOS 13+ on Intel and Apple Silicon.** Press ⌘Q. Match the app name in Applications with the [NEXTOffice ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-macOS-Universal.zip) or [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTWord-Lite-2.1.40-macOS-Migration.zip). Extract the archive, replace the app in Applications and open it there. Use this manual procedure if the install button in 2.0.7–2.0.9 does not respond.
+- **Linux Mint 22 x64.** Choose the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/next-office-lite_2.1.40_amd64.deb) or [NEXTWord DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/next-word-lite_2.1.40_amd64.deb) for your existing profile. Install the NEXTOffice DEB manually once when upgrading from NEXTOffice 2.0.6. For a portable copy, extract the [Linux x64 archive](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-Linux-Mint-x64.tar.gz) to its own folder and run `./next-office-lite`.
 
 The Linux DEB builds support automatic downloads. A verified update can be applied on restart and is stored in your user profile. Check the active version in **Updates**. For a portable copy, extract the new archive into its own folder.
 
@@ -328,15 +346,27 @@ The Windows packages use the project’s self-signed test certificate. Windows m
 5. To **add a new table**, choose **Insert → Table**. Fill in the cells or paste a range from Sheet, then choose **Apply**. Click the inserted table to edit its structure. Tables larger than 450 cells use text entry.
 6. Choose **Done** for a preview and **Edit text** to resume editing. Keep your working copy for future changes.
 
-**If no table appears**, recognize the lines first on a scan. Detection requires at least two aligned rows and two columns, with a maximum of 30 columns and 450 cells per table. When grid lines are clear, Word can identify merged cells and show each line of text separately. Empty cells have no text to replace. Check cells with faint borders or edit the lines directly on the page.
+**If no table appears**, recognize the lines first on a scan. Detection requires at least two aligned rows and two columns, with a maximum of 30 columns and 450 cells per table. When grid lines are clear, Word can identify merged cells and show each line of text separately. When the borders of an empty cell are detected, you can fill it in. Check that the new value fits. Check cells with faint borders or edit the lines directly on the page.
 
-On supported pages, PDF export retains original vector graphics, images and unchanged text. For supported edits, Word embeds only the required glyphs from Liberation Sans to reduce the size of the exported file. Other edits may become images with searchable text. Scans, rotated pages and complex layouts may require a full-page image. The original digital signature does not carry over. Editing visible text does not guarantee removal of sensitive data from metadata or attachments.
+On supported pages, PDF export retains original vector graphics, images and unchanged text. For supported edits, Word embeds only the required glyphs from Liberation Sans, Serif or Mono. Cyrillic text in Times New Roman and Courier New uses Liberation Serif and Mono respectively. Check line widths after export. Other edits may become images with searchable text. Scans, rotated pages and complex layouts may require a full-page image. The original digital signature does not carry over. Editing visible text does not guarantee removal of sensitive data from metadata or attachments.
 
 In Next Drive, use the PDF filter. To preserve the text layer when uploading, keep the original. People with access to the document can then download the original, including its metadata. Older files saved only as slides may still open in Show.
 
 **Create a dynamic list in Sheet.** In a blank workbook, enter 350, 0, 200 and 350 in A2 through A5. In C2, enter `=SORT(UNIQUE(FILTER(A2:A5,A2:A5>0)))` to filter out zeroes, remove duplicates and sort the list. C2 and C3 will show 200 and 350. Enter `=SUM(C2#)` in D2 to sum the entire result. The total is 550. Change A5 to 500 and the total becomes 1050.
 
-Edit the formula in C2. If you see `#SPILL!`, check for occupied or merged cells, or a table blocking the output. Move the formula to a free range if necessary. Press **Shift+F3** to browse 136 functions, including `SEQUENCE` for number sequences and `LET` for intermediate calculations.
+Edit the formula in C2. If you see `#SPILL!`, check for occupied or merged cells, or a table blocking the output. Move the formula to a free range if necessary. Press **Shift+F3** to browse 151 functions, including `SEQUENCE` for number sequences and `LET` for intermediate calculations.
+
+**Combine two lists.** In a blank sheet, enter 10 and 20 in A2 and A3, then 30 and 40 in B2 and B3. Enter `=VSTACK(A2:A3,B2:B3)` in D2. Cells D2 through D5 will show 10, 20, 30 and 40. Enter `=HSTACK(A2:A3,B2:B3)` in F2 to place the lists side by side.
+
+| Task | New functions in Sheet 2.1.40 |
+|---|---|
+| Stack ranges vertically or horizontally | `VSTACK`, `HSTACK` |
+| Keep or remove rows and columns at either end | `TAKE`, `DROP` |
+| Select columns or rows by number | `CHOOSECOLS`, `CHOOSEROWS` |
+| Flatten a range into a single row or column | `TOROW`, `TOCOL` |
+| Arrange a list into rows or columns | `WRAPROWS`, `WRAPCOLS` |
+| Expand a range or swap rows and columns | `EXPAND`, `TRANSPOSE` |
+| Extract text before or after a delimiter or split it into parts | `TEXTBEFORE`, `TEXTAFTER`, `TEXTSPLIT` |
 
 **Sheet limits.** XLSX import supports up to 600,000 cells. Dynamic arrays can fill up to 100,000 cells per array and 200,000 per workbook. The size of uncompressed data and formula complexity also affect large files. Before exchanging workbooks, check that the other editor supports the functions you use.
 
@@ -356,9 +386,13 @@ Open the original workbook to check phone numbers and identifiers. Sheet display
 
 **Show.** Open **Insert → Audio and video**. Choose **Add** or select an existing file. Adjust volume, autoplay and looping, then choose **Apply**. A slide holds up to eight media files. Video export mixes their audio and ends playback at the next slide. Clear **Include sound** for a silent video.
 
+**Large video exports.** Choose a destination and wait for Show to confirm that it has finished saving. On supported systems, Show writes the video to disk in chunks. A 480 MiB limit still applies to video exports where streaming is unavailable. This limit does not apply to the source presentation.
+
 **Next Drive.** Look for the attachment name and, when the total size is known, the transfer percentage. If the connection drops during an upload, reconnect and choose **Retry** or select the same file again. For a synced folder, keep the app open until the next sync. When a transfer resumes, Next Drive checks existing parts and transfers missing, changed or damaged parts.
 
-Resuming after a network interruption requires version 2.1.38 or later of both the app and the Team server. In 2.1.39 the app also saves upload progress in case it closes unexpectedly. Reopen NEXTOffice with the same account and select the same file, or wait for the next sync of the connected folder. Resume an upload in one window at a time.
+Resuming after a network interruption requires version 2.1.38 or later of both the app and the Team server. Since 2.1.39 the app also saves upload progress in case it closes unexpectedly. Reopen NEXTOffice with the same account and select the same file, or wait for the next sync of the connected folder. Resume an upload in one window at a time.
+
+**If the connection drops at the end of an upload**, retry with the same file in the same folder. With version 2.1.40 or later of the app and Team server, Next Drive checks whether the server already saved the revision. If the content, version or permissions changed, refresh the list and compare the files first.
 
 The app keeps up to eight encrypted transfer records per profile for up to 20 hours. If a record expires or is unavailable, the transfer may restart from the beginning. Recovery after a crash requires IndexedDB, Web Locks and access to the source file. If permissions changed, check your access to the document.
 
