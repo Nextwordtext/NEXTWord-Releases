@@ -8,19 +8,27 @@
 
 ## Скачать
 
-**[NEXTOffice Lite 2.1.41](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.41)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
+**[NEXTOffice Lite 2.1.50](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.50)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
 | Система | Новая установка | Обновление и прежний профиль |
 | --- | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-Setup-x64.exe) | [С NEXTOffice 2.0.2–2.1.40](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTWord-Lite-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTWord-Lite-2.1.41-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/next-office-lite_2.1.41_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/next-office-lite_2.1.41_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/next-word-lite_2.1.41_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-Setup-x64.exe) | [Update для 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTWord-Lite-2.1.50-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/next-office-lite_2.1.50_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/next-office-lite_2.1.50_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/next-word-lite_2.1.50_amd64.deb) |
 
 Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели Word или Sheet. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». Пакеты DEB для Linux поддерживают автоматические обновления. При ручной установке сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
 ## Что нового
 
-### NEXTOffice Lite 2.1.41 · Чаты и встречи в Team
+### NEXTOffice Lite 2.1.50 · Единое обновление для основной и тестовой версий
+
+**В 2.1.50 сохранены все функции официальной версии 2.1.41.** Мы пересобрали пакеты и заново подписали обновление под единым номером для Windows, macOS и Linux. Теперь пользователи основной и тестовой версий могут перейти на один выпуск.
+
+- **Официальная 2.1.41.** Доступно автообновление до 2.1.50. Для проверки вручную откройте **«Обновления» → «Проверить обновления»** в Word или Sheet.
+- **Тестовые сборки 2.1.42–2.1.46.** С них тоже можно перейти на 2.1.50. В Windows для официальных и тестовых версий используйте один и тот же пакет **Update** и выберите папку установленной программы.
+- **Переносная версия Linux.** Распакуйте новый архив в отдельную папку.
+
+### Чаты и встречи в Team
 
 Обсудите с коллегой правки к документу, пока он открыт на экране. Войдите в Next Drive и нажмите **Team** рядом с Word, Sheet и Show. В Windows можно нажать **Alt+4**.
 
@@ -32,7 +40,7 @@
 
 Гостю нужен браузер с поддержкой сквозного шифрования аудио и видео. Отправляйте ссылку целиком и только приглашённым, она содержит ключ встречи. Если ссылка попала к посторонним, отзовите её и создайте новую. Вход на встречу не даёт доступа к файлам. Team пока работает в пилотном режиме. Используйте тестовые данные без сведений о пациентах.
 
-### Что изменилось в редакторах
+### Возможности редакторов, добавленные в 2.1.41
 
 - **Word** снова печатает из окна предпросмотра. Улучшены нумерация по разделам DOCX и загрузка словаря правописания. В Windows x64 можно задать до 200 замен слов и фраз для локальной диктовки на GigaAM v4.
 - **PDF** лучше распознаёт таблицы с небольшими разрывами границ. При экспорте правок поиск по тексту сохраняется для большего числа начертаний. В отдельных случаях, например с Georgia в нашем тесте, текст сохраняется изображением.
@@ -41,11 +49,13 @@
 - **Next Drive** ждёт указанное сервером время, когда запросы списка документов отправляются слишком часто. Пауза действует только для текущего профиля.
 - **Анимация** персонажа в скафандре использует текстуру меньшего размера. Все 56 кадров сохранены.
 
-[Чаты и встречи](INSTALL.md#чаты-и-встречи-team) · [Все 29 новых функций Sheet](INSTALL.md#как-проверить-таблицу-после-обновления) · [Изменения в 2.1.40](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.40)
+[Чаты и встречи](INSTALL.md#чаты-и-встречи-team) · [29 функций Sheet из 2.1.41](INSTALL.md#как-проверить-таблицу-после-обновления)
 
 <details>
 
-<summary>Сравнение с 2.1.40 и проверка встреч</summary>
+<summary>Результаты испытаний 2.1.40 и 2.1.41</summary>
+
+Здесь приведены замеры предыдущего выпуска. Они показывают изменения между 2.1.40 и 2.1.41. Отдельных результатов производительности для 2.1.50 в таблице нет.
 
 | Задача | 2.1.40 | 2.1.41 |
 | --- | --- | --- |
@@ -245,7 +255,15 @@
 
 NEXTOffice Lite brings Word, Sheet and Show together on Windows, macOS and Linux. Work offline without an account. To collaborate, share a copy from the editor and open Team to discuss changes or host a meeting.
 
-### [What’s new in 2.1.41](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.41)
+### [NEXTOffice Lite 2.1.50 · Upgrade from official and test builds](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.50)
+
+**2.1.50 has the same features as the official 2.1.41 release.** We rebuilt the packages and signed the update again under one version number for Windows, macOS and Linux. Users of the official release and the test builds can now move to the same version.
+
+- **Official 2.1.41.** Automatic updates to 2.1.50 are available. To check manually, open **Updates → Check for updates** in Word or Sheet.
+- **Test builds 2.1.42–2.1.46.** You can upgrade to 2.1.50 too. On Windows, use the same **Update** package for both official and test builds. Select the folder containing your installed copy.
+- **Portable Linux version.** Extract the new archive into a separate folder.
+
+### Chats and meetings in Team
 
 Discuss a document while it is open. Sign in to Next Drive and choose **Team** next to Word, Sheet and Show. On Windows, you can also press **Alt+4**.
 
@@ -257,7 +275,7 @@ Discuss a document while it is open. Sign in to Next Drive and choose **Team** n
 
 Guests need a browser that supports end-to-end encryption of audio and video. Share the complete link privately with invitees because it includes the meeting key. If it reaches someone else, revoke it and create a new one. Joining a meeting does not grant file access. Team is in pilot testing. Use sample data and keep patient information out of the service.
 
-### Editor updates
+### Editor features introduced in 2.1.41
 
 - **Word** can print from preview again. DOCX section numbering and spelling dictionary loading have improved. On Windows x64, local GigaAM v4 dictation supports up to 200 custom word and phrase corrections.
 - **PDF** detects more tables with small gaps in their borders. More font styles keep edited text searchable after export. Some text can still become an image, as Georgia did in our test.
@@ -266,11 +284,13 @@ Guests need a browser that supports end-to-end encryption of audio and video. Sh
 - **Next Drive** waits for the interval specified by the server when document list requests arrive too frequently. Only the current profile pauses.
 - **Animation** uses a smaller texture for the astronaut while retaining all 56 frames.
 
-[Getting started and all 29 new functions](INSTALL.md#english) · [Previous release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.40)
+[Getting started and the 29 Sheet functions added in 2.1.41](INSTALL.md#english)
 
 <details>
 
-<summary>Timing comparison and meeting tests</summary>
+<summary>Test results for 2.1.40 and 2.1.41</summary>
+
+These measurements come from the previous release and compare 2.1.40 with 2.1.41. The table does not include a separate performance test of 2.1.50.
 
 | Task | 2.1.40 | 2.1.41 |
 | --- | --- | --- |

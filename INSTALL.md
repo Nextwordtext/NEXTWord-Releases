@@ -2,9 +2,15 @@
 
 # Установка и обновления NEXTOffice Lite
 
-Инструкция для [версии 2.1.41](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.41). Word, Sheet и Show устанавливаются вместе. Для локальной работы регистрация не нужна. [Вход в Team и общие папки](#совместная-работа) · [Организации](#организации-в-next-drive) · [Подключение папок](#синхронизация-папок-организации)
+Инструкция для [версии 2.1.50](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.50). Word, Sheet и Show устанавливаются вместе. Для локальной работы регистрация не нужна. [Вход в Team и общие папки](#совместная-работа) · [Организации](#организации-в-next-drive) · [Подключение папок](#синхронизация-папок-организации)
 
-Если у вас уже установлена тестовая версия с более высоким номером, не устанавливайте 2.1.41 поверх неё. Интерфейс сборок для Mac и Linux проверяли в Edge под Windows. Запуск этих пакетов на компьютерах с macOS и Linux не проверяли.
+**В 2.1.50 сохранены все функции официальной версии 2.1.41.** Мы пересобрали пакеты и заново подписали обновление под единым номером для Windows, macOS и Linux. Теперь пользователи основной и тестовой версий могут перейти на один выпуск.
+
+- **Официальная 2.1.41.** Доступно автообновление до 2.1.50. Для проверки вручную откройте **«Обновления» → «Проверить обновления»** в Word или Sheet.
+- **Тестовые сборки 2.1.42–2.1.46.** С них тоже можно перейти на 2.1.50. В Windows для официальных и тестовых версий используйте один и тот же пакет **Update** и выберите папку установленной программы.
+- **Переносная версия Linux.** Распакуйте новый архив в отдельную папку.
+
+В 2.1.41 интерфейс версий для Mac и Linux проверяли в Edge на Windows. Запуск 2.1.50 на компьютерах с macOS и Linux в этих тестах не проверяли.
 
 **Перед обновлением** сохраните открытые файлы и экспортируйте важные черновики. Если вы уже работали с Team, убедитесь, что сохранили личный резервный код. При ручном обновлении закройте приложение полностью.
 
@@ -53,7 +59,7 @@
 
 **Номер недели для отчёта.** Введите в свободную ячейку `=ISOWEEKNUM(DATE(2021;1;1))`. Получится 53. Первое января 2021 года относится к последней неделе 2020 года по ISO.
 
-| Раздел | 29 новых функций Sheet в 2.1.41 |
+| Раздел | 29 функций Sheet, добавленных в 2.1.41 |
 | --- | --- |
 | Статистика | `CORREL`, `SLOPE`, `INTERCEPT`, `FORECAST`, `RSQ`, `DEVSQ`, `AVEDEV`, `GEOMEAN`, `HARMEAN` |
 | Математика | `SUMXMY2`, `SUMX2MY2`, `SUMX2PY2`, `SQRTPI`, `MROUND`, `CEILING.MATH`, `FLOOR.MATH` |
@@ -113,9 +119,9 @@
 
 | Что установлено | Какой файл открыть |
 | --- | --- |
-| Первая установка | [NEXTOffice Lite 2.1.41 · Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-Setup-x64.exe) |
-| NEXTOffice Lite 2.0.2–2.1.40 | [Обновление до 2.1.41 · Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-Update-x64.exe) |
-| NEXTWord Lite 1.4.9–1.4.14 | [Переход с NEXTWord Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTWord-Lite-Update-x64.exe) |
+| Первая установка | [NEXTOffice Lite 2.1.50 · Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-Setup-x64.exe) |
+| NEXTOffice Lite 2.0.2–2.1.41 и тестовые сборки 2.1.42–2.1.46 | [Обновление до 2.1.50 · Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-Update-x64.exe) |
+| NEXTWord Lite 1.4.9–1.4.14 | [Переход с NEXTWord Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTWord-Lite-Update-x64.exe) |
 
 Для работы требуется Microsoft Edge WebView2 Runtime. Если пакет Update просит выбрать папку, укажите каталог с прежним приложением и WebView2Loader.dll. При первой установке используйте Setup. В установщике можно выбрать ассоциации файлов. По умолчанию отмечены все 35 поддерживаемых форматов. Выбор можно изменить.
 
@@ -125,20 +131,20 @@
 
 | Приложение в «Программах» | Что скачать |
 | --- | --- |
-| Первая установка или `NEXTOffice Lite.app` | [Универсальный ZIP NEXTOffice Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-macOS-Universal.zip) |
-| `NEXTWord Lite.app`, в том числе после перехода с 1.4.11 | [ZIP с прежним профилем NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTWord-Lite-2.1.41-macOS-Migration.zip) |
+| Первая установка или `NEXTOffice Lite.app` | [Универсальный ZIP NEXTOffice Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-macOS-Universal.zip) |
+| `NEXTWord Lite.app`, в том числе после перехода с 1.4.11 | [ZIP с прежним профилем NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTWord-Lite-2.1.50-macOS-Migration.zip) |
 
 1. Выйдите из редактора через **⌘Q**. Закрытие окна может оставить процесс запущенным.
 2. Распакуйте ZIP. Перетащите приложение в «Программы» через Finder. При обновлении замените приложение с тем же именем.
 3. Запустите его из «Программ» и проверьте версию. При запуске с образа диска или из временной папки macOS установщик может не суметь заменить приложение.
 
-**Если на 2.0.7–2.0.9 кнопка установки не реагирует**, выполните ручную замену через Finder по инструкции выше. Если у вас NEXTWord Lite 1.4.9–1.4.14, для его старого механизма обновления также доступен [архив TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTWord-Lite-macOS.app.tar.gz). Профили NEXTWord и NEXTOffice хранятся отдельно.
+**Если на 2.0.7–2.0.9 кнопка установки не реагирует**, выполните ручную замену через Finder по инструкции выше. Если у вас NEXTWord Lite 1.4.9–1.4.14, для его старого механизма обновления также доступен [архив TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTWord-Lite-macOS.app.tar.gz). Профили NEXTWord и NEXTOffice хранятся отдельно.
 
 ## Linux Mint 22 x64
 
-- **Первая установка или профиль NEXTOffice.** Установите [next-office-lite 2.1.41](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/next-office-lite_2.1.41_amd64.deb) через менеджер пакетов. При переходе с 2.0.6 один раз установите DEB вручную. Запускайте приложение из меню «Офис».
-- **Прежний профиль NEXTWord.** Используйте [next-word-lite 2.1.41](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/next-word-lite_2.1.41_amd64.deb), чтобы сохранить расположение локальной библиотеки.
-- **Переносная версия.** Распакуйте [архив Linux x64](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-Linux-Mint-x64.tar.gz) в отдельную папку и запустите `./next-office-lite`.
+- **Первая установка или профиль NEXTOffice.** Установите [next-office-lite 2.1.50](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/next-office-lite_2.1.50_amd64.deb) через менеджер пакетов. При переходе с 2.0.6 один раз установите DEB вручную. Запускайте приложение из меню «Офис».
+- **Прежний профиль NEXTWord.** Используйте [next-word-lite 2.1.50](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/next-word-lite_2.1.50_amd64.deb), чтобы сохранить расположение локальной библиотеки.
+- **Переносная версия.** Распакуйте [архив Linux x64](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-Linux-Mint-x64.tar.gz) в отдельную папку и запустите `./next-office-lite`.
 
 **Обновления Linux.** В сборках DEB приложение может само загрузить и проверить новый пакет. Для автоматической загрузки включите её в настройках обновлений. Установите проверенный пакет кнопкой «Установить и перезапустить» или при следующем запуске. Новая версия сохраняется в профиле пользователя, поэтому номер версии в системном менеджере пакетов может отличаться. Проверьте его в окне «Обновления» самого NEXTOffice.
 
@@ -335,19 +341,25 @@ WebGL 2 включён по умолчанию для ходьбы, узоров
 
 ## English
 
-**[Download NEXTOffice Lite 2.1.41](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.41)** · [Latest release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Template gallery](MODULES.md#english)
+**[Download NEXTOffice Lite 2.1.50](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.50)** · [Latest release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Template gallery](MODULES.md#english)
 
 Save open files and export important drafts before updating. In the Word or Sheet sidebar, open **Updates** and check for updates. Let the download and verification finish, then install and restart. For a manual upgrade, quit the app first and keep the same profile.
 
-- **Windows 10 and 11 x64.** Use [Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-Setup-x64.exe) for a new installation, [Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-Update-x64.exe) for NEXTOffice 2.0.2–2.1.40 or [the NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTWord-Lite-Update-x64.exe) for NEXTWord 1.4.9–1.4.14. WebView2 Runtime is required.
-- **macOS 13+ on Intel and Apple Silicon.** Press ⌘Q. Match the app name in Applications with the [NEXTOffice ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-macOS-Universal.zip) or [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTWord-Lite-2.1.41-macOS-Migration.zip). Extract the archive, replace the app in Applications and open it there. Use this manual procedure if the install button in 2.0.7–2.0.9 does not respond.
-- **Linux Mint 22 x64.** Choose the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/next-office-lite_2.1.41_amd64.deb) or [NEXTWord DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/next-word-lite_2.1.41_amd64.deb) for your existing profile. Install the NEXTOffice DEB manually once when upgrading from NEXTOffice 2.0.6. For a portable copy, extract the [Linux x64 archive](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-Linux-Mint-x64.tar.gz) to its own folder and run `./next-office-lite`.
+- **Windows 10 and 11 x64.** Use [Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-Setup-x64.exe) for a new installation, [Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-Update-x64.exe) for NEXTOffice 2.0.2–2.1.41 and test builds 2.1.42–2.1.46 or [the NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTWord-Lite-Update-x64.exe) for NEXTWord 1.4.9–1.4.14. WebView2 Runtime is required.
+- **macOS 13+ on Intel and Apple Silicon.** Press ⌘Q. Match the app name in Applications with the [NEXTOffice ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-macOS-Universal.zip) or [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTWord-Lite-2.1.50-macOS-Migration.zip). Extract the archive, replace the app in Applications and open it there. Use this manual procedure if the install button in 2.0.7–2.0.9 does not respond.
+- **Linux Mint 22 x64.** Choose the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/next-office-lite_2.1.50_amd64.deb) or [NEXTWord DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/next-word-lite_2.1.50_amd64.deb) for your existing profile. Install the NEXTOffice DEB manually once when upgrading from NEXTOffice 2.0.6. For a portable copy, extract the [Linux x64 archive](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-Linux-Mint-x64.tar.gz) to its own folder and run `./next-office-lite`.
 
 The Linux DEB builds support automatic downloads. A verified update can be applied on restart and is stored in your user profile. Check the active version in **Updates**. For a portable copy, extract the new archive into its own folder.
 
 The Windows packages use the project’s self-signed test certificate. Windows may warn about an unrecognized publisher. The macOS builds use local ad hoc signatures without Apple notarization. macOS may also show a warning. Use the official release links above.
 
-If you have a higher-numbered test build, avoid installing 2.1.41 over it. We checked the interface from the Mac and Linux packages in Edge on Windows. We have not tested these packages on native macOS or Linux systems.
+**2.1.50 has the same features as the official 2.1.41 release.** We rebuilt the packages and signed the update again under one version number for Windows, macOS and Linux. Users of the official release and the test builds can now move to the same version.
+
+- **Official 2.1.41.** Automatic updates to 2.1.50 are available. To check manually, open **Updates → Check for updates** in Word or Sheet.
+- **Test builds 2.1.42–2.1.46.** You can upgrade to 2.1.50 too. On Windows, use the same **Update** package for both official and test builds. Select the folder containing your installed copy.
+- **Portable Linux version.** Extract the new archive into a separate folder.
+
+For 2.1.41, we checked the Mac and Linux interfaces in Edge on Windows. Those tests did not cover running 2.1.50 on macOS or Linux.
 
 ### Team chats and meetings
 
@@ -392,7 +404,7 @@ In Next Drive, use the PDF filter. To preserve the text layer when uploading, ke
 
 **Week numbers in reports.** Enter `=ISOWEEKNUM(DATE(2021,1,1))` in an empty cell. The result is 53 because January 1, 2021 belongs to the last ISO week of 2020.
 
-| Category | 29 new Sheet functions in 2.1.41 |
+| Category | 29 Sheet functions added in 2.1.41 |
 | --- | --- |
 | Statistics | `CORREL`, `SLOPE`, `INTERCEPT`, `FORECAST`, `RSQ`, `DEVSQ`, `AVEDEV`, `GEOMEAN`, `HARMEAN` |
 | Math | `SUMXMY2`, `SUMX2MY2`, `SUMX2PY2`, `SQRTPI`, `MROUND`, `CEILING.MATH`, `FLOOR.MATH` |
