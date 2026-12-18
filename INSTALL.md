@@ -2,7 +2,9 @@
 
 # Установка и обновления NEXTOffice Lite
 
-Инструкция для [версии 2.1.40](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.40). Word, Sheet и Show устанавливаются вместе. Для локальной работы регистрация не нужна. [Вход в Team и общие папки](#совместная-работа) · [Организации](#организации-в-next-drive) · [Подключение папок](#синхронизация-папок-организации)
+Инструкция для [версии 2.1.41](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.41). Word, Sheet и Show устанавливаются вместе. Для локальной работы регистрация не нужна. [Вход в Team и общие папки](#совместная-работа) · [Организации](#организации-в-next-drive) · [Подключение папок](#синхронизация-папок-организации)
+
+Если у вас уже установлена тестовая версия с более высоким номером, не устанавливайте 2.1.41 поверх неё. Интерфейс сборок для Mac и Linux проверяли в Edge под Windows. Запуск этих пакетов на компьютерах с macOS и Linux не проверяли.
 
 **Перед обновлением** сохраните открытые файлы и экспортируйте важные черновики. Если вы уже работали с Team, убедитесь, что сохранили личный резервный код. При ручном обновлении закройте приложение полностью.
 
@@ -49,13 +51,23 @@
 
 ## Как проверить таблицу после обновления
 
+**Номер недели для отчёта.** Введите в свободную ячейку `=ISOWEEKNUM(DATE(2021;1;1))`. Получится 53. Первое января 2021 года относится к последней неделе 2020 года по ISO.
+
+| Раздел | 29 новых функций Sheet в 2.1.41 |
+| --- | --- |
+| Статистика | `CORREL`, `SLOPE`, `INTERCEPT`, `FORECAST`, `RSQ`, `DEVSQ`, `AVEDEV`, `GEOMEAN`, `HARMEAN` |
+| Математика | `SUMXMY2`, `SUMX2MY2`, `SUMX2PY2`, `SQRTPI`, `MROUND`, `CEILING.MATH`, `FLOOR.MATH` |
+| Дата и время | `NETWORKDAYS`, `WORKDAY`, `NETWORKDAYS.INTL`, `WORKDAY.INTL`, `WEEKNUM`, `ISOWEEKNUM` |
+| Текст | `UNICHAR`, `UNICODE`, `T` |
+| Проверки | `N`, `ISERR`, `ISEVEN`, `ISODD` |
+
 **Пример динамического списка.** В новой книге введите в A2, A3, A4 и A5 числа 350, 0, 200 и 350. В C2 введите `=SORT(UNIQUE(FILTER(A2:A5;A2:A5>0)))`. Формула оставит положительные цены, исключит повторы и отсортирует результат. В C2 и C3 появятся 200 и 350. В D2 введите `=SUM(C2#)`. Сумма равна 550. Замените в A5 число 350 на 500, и сумма станет 1050.
 
-Меняйте формулу в C2. Остальные ячейки результата пересчитываются сами. При ошибке `#SPILL!` проверьте, свободны ли соседние ячейки, нет ли там объединения или умной таблицы. Если место занято, перенесите формулу в свободный диапазон. В каталоге **Shift+F3** теперь 151 функция, включая `SEQUENCE` для числовых последовательностей и `LET` для промежуточных расчётов.
+Меняйте формулу в C2. Остальные ячейки результата пересчитываются сами. При ошибке `#SPILL!` проверьте, свободны ли соседние ячейки, нет ли там объединения или умной таблицы. Если место занято, перенесите формулу в свободный диапазон. В каталоге **Shift+F3** теперь 180 функций, включая `SEQUENCE` для числовых последовательностей и `LET` для промежуточных расчётов.
 
 **Объедините два списка.** На чистом листе введите в A2 и A3 числа 10 и 20, а в B2 и B3 — 30 и 40. Введите в D2 формулу `=VSTACK(A2:A3;B2:B3)`. В D2–D5 появятся 10, 20, 30 и 40. Для сравнения в двух соседних столбцах введите в F2 `=HSTACK(A2:A3;B2:B3)`.
 
-| Задача | Новые функции Sheet 2.1.40 |
+| Задача | Функции для работы со списками и текстом |
 |---|---|
 | Собрать диапазоны друг под другом или рядом | `VSTACK`, `HSTACK` |
 | Взять или отбросить крайние строки и столбцы | `TAKE`, `DROP` |
@@ -101,9 +113,9 @@
 
 | Что установлено | Какой файл открыть |
 | --- | --- |
-| Первая установка | [NEXTOffice Lite 2.1.40 · Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-Setup-x64.exe) |
-| NEXTOffice Lite 2.0.2–2.1.39 | [Обновление до 2.1.40 · Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-Update-x64.exe) |
-| NEXTWord Lite 1.4.9–1.4.14 | [Переход с NEXTWord Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTWord-Lite-Update-x64.exe) |
+| Первая установка | [NEXTOffice Lite 2.1.41 · Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-Setup-x64.exe) |
+| NEXTOffice Lite 2.0.2–2.1.40 | [Обновление до 2.1.41 · Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-Update-x64.exe) |
+| NEXTWord Lite 1.4.9–1.4.14 | [Переход с NEXTWord Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTWord-Lite-Update-x64.exe) |
 
 Для работы требуется Microsoft Edge WebView2 Runtime. Если пакет Update просит выбрать папку, укажите каталог с прежним приложением и WebView2Loader.dll. При первой установке используйте Setup. В установщике можно выбрать ассоциации файлов. По умолчанию отмечены все 35 поддерживаемых форматов. Выбор можно изменить.
 
@@ -113,20 +125,20 @@
 
 | Приложение в «Программах» | Что скачать |
 | --- | --- |
-| Первая установка или `NEXTOffice Lite.app` | [Универсальный ZIP NEXTOffice Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-macOS-Universal.zip) |
-| `NEXTWord Lite.app`, в том числе после перехода с 1.4.11 | [ZIP с прежним профилем NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTWord-Lite-2.1.40-macOS-Migration.zip) |
+| Первая установка или `NEXTOffice Lite.app` | [Универсальный ZIP NEXTOffice Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-macOS-Universal.zip) |
+| `NEXTWord Lite.app`, в том числе после перехода с 1.4.11 | [ZIP с прежним профилем NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTWord-Lite-2.1.41-macOS-Migration.zip) |
 
 1. Выйдите из редактора через **⌘Q**. Закрытие окна может оставить процесс запущенным.
 2. Распакуйте ZIP. Перетащите приложение в «Программы» через Finder. При обновлении замените приложение с тем же именем.
 3. Запустите его из «Программ» и проверьте версию. При запуске с образа диска или из временной папки macOS установщик может не суметь заменить приложение.
 
-**Если на 2.0.7–2.0.9 кнопка установки не реагирует**, выполните ручную замену через Finder по инструкции выше. Если у вас NEXTWord Lite 1.4.9–1.4.14, для его старого механизма обновления также доступен [архив TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTWord-Lite-macOS.app.tar.gz). Профили NEXTWord и NEXTOffice хранятся отдельно.
+**Если на 2.0.7–2.0.9 кнопка установки не реагирует**, выполните ручную замену через Finder по инструкции выше. Если у вас NEXTWord Lite 1.4.9–1.4.14, для его старого механизма обновления также доступен [архив TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTWord-Lite-macOS.app.tar.gz). Профили NEXTWord и NEXTOffice хранятся отдельно.
 
 ## Linux Mint 22 x64
 
-- **Первая установка или профиль NEXTOffice.** Установите [next-office-lite 2.1.40](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/next-office-lite_2.1.40_amd64.deb) через менеджер пакетов. При переходе с 2.0.6 один раз установите DEB вручную. Запускайте приложение из меню «Офис».
-- **Прежний профиль NEXTWord.** Используйте [next-word-lite 2.1.40](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/next-word-lite_2.1.40_amd64.deb), чтобы сохранить расположение локальной библиотеки.
-- **Переносная версия.** Распакуйте [архив Linux x64](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-Linux-Mint-x64.tar.gz) в отдельную папку и запустите `./next-office-lite`.
+- **Первая установка или профиль NEXTOffice.** Установите [next-office-lite 2.1.41](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/next-office-lite_2.1.41_amd64.deb) через менеджер пакетов. При переходе с 2.0.6 один раз установите DEB вручную. Запускайте приложение из меню «Офис».
+- **Прежний профиль NEXTWord.** Используйте [next-word-lite 2.1.41](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/next-word-lite_2.1.41_amd64.deb), чтобы сохранить расположение локальной библиотеки.
+- **Переносная версия.** Распакуйте [архив Linux x64](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-Linux-Mint-x64.tar.gz) в отдельную папку и запустите `./next-office-lite`.
 
 **Обновления Linux.** В сборках DEB приложение может само загрузить и проверить новый пакет. Для автоматической загрузки включите её в настройках обновлений. Установите проверенный пакет кнопкой «Установить и перезапустить» или при следующем запуске. Новая версия сохраняется в профиле пользователя, поэтому номер версии в системном менеджере пакетов может отличаться. Проверьте его в окне «Обновления» самого NEXTOffice.
 
@@ -196,6 +208,18 @@
 - **Загрузка.** В разрешённых для записи папках отправляются файлы вместе с оригиналами, скрытыми листами и метаданными. При праве просмотра правки остаются на этом устройстве. Для конкретного файла учитываются собственные разрешения.
 - **Конфликт.** Сравните сохранённые версии и [выберите действие для локальной копии](#конфликты-правок). При предупреждении «Связь с файлом потеряна» сохраните копию под новым именем и проверьте доступ. Оригинальный файл с потерянной связью не передаёт новые изменения автоматически.
 - **Отключение.** Удаление файла на компьютере не удаляет его с сервера. Команда «Вернуть отсутствующие файлы на ПК» позволяет скачать его заново. Чтобы остановить обмен, откройте исходную папку подключения и нажмите «Отключить дерево». После отключения или отзыва доступа ранее загруженные файлы остаются на компьютере.
+
+## Чаты и встречи Team
+
+1. [Войдите в аккаунт](#совместная-работа) через Word или Sheet. Откройте **Team** в ряду редакторов. В Windows работает **Alt+4**.
+2. В **Чаты → Личные** выберите коллегу с общим документом или папкой. Для обсуждения со всеми участниками документа выберите его в **Чаты → Файлы**.
+3. Для звонка нажмите **«Новая встреча»**. Для будущей встречи выберите **«Запланировать»** и проверьте дату и время в календаре.
+4. Передайте приглашённым полную гостевую ссылку. Одной ссылки достаточно для всей группы. Получателю не нужен аккаунт NEXTOffice. Ссылка содержит ключ встречи. Если её получили посторонние, отзовите ссылку и создайте новую.
+5. Сверните Team в плавающее окно, чтобы работать над файлом во время разговора. В Team можно вернуться к переписке и календарю.
+
+**Если гость не может войти**, проверьте время и число участников. Вход открывается за 15 минут до запланированного начала и закрывается в конце встречи. В комнате 15 мест, включая подключённого организатора. Когда кто-то выходит, место освобождается. Если в браузере нет поддержки сквозного шифрования аудио и видео, вход блокируется.
+
+**Если гость не видит документ**, проверьте права на файл. Приглашение на встречу разрешает только участие в звонке. Чтобы открыть доступ к документу, используйте **«Предоставить доступ»** в редакторе. В пилотном режиме используйте тестовые данные без сведений о пациентах.
 
 ## Совместная работа
 
@@ -268,7 +292,7 @@
 
 **Как сохранить большой видеофайл?**
 
-При экспорте из Show выберите место на диске и дождитесь сообщения о завершении. Если система поддерживает потоковую запись, приложение сохраняет ролик по частям. В остальных случаях действует ограничение 480 МиБ. Оно относится к экспорту видео. Размер исходной презентации может быть больше.
+При экспорте из Show выберите место на диске и дождитесь сообщения о завершении. Если система поддерживает потоковую запись, приложение сохраняет ролик по частям. В Linux с WebKitGTK запись по частям доступна для длинных роликов. Для коротких записей и экспорта без потоковой записи действует ограничение 480 МиБ. Оно относится к экспорту видео. Размер исходной презентации может быть больше.
 
 **Как выбрать движок анимации?**
 
@@ -298,6 +322,8 @@ WebGL 2 включён по умолчанию для ходьбы, узоров
 
 Распознавание работает на компьютере без интернета. Звук не передаётся на сервер. Проверьте названия, медицинские термины и числа перед сохранением текста. На macOS и Linux в этом выпуске диктовка недоступна.
 
+**Словарь диктовки.** Добавляйте по одной замене на строку, до 200 строк. Например, введите `некст офис = NEXTOffice`. Слева укажите то, что распознал GigaAM, справа напишите нужный вариант. Word применяет замены после распознавания. Словарь хранится на этом устройстве.
+
 **Как перенести материал в слайды?**
 
 Откройте текст в Word или выделите диапазон в Sheet и нажмите «В презентацию». После редактирования сохраните проект как `.nextshow`. Для передачи в PowerPoint экспортируйте отдельную копию `.pptx`.
@@ -309,21 +335,33 @@ WebGL 2 включён по умолчанию для ходьбы, узоров
 
 ## English
 
-**[Download NEXTOffice Lite 2.1.40](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.40)** · [Latest release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Template gallery](MODULES.md#english)
+**[Download NEXTOffice Lite 2.1.41](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.41)** · [Latest release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Template gallery](MODULES.md#english)
 
 Save open files and export important drafts before updating. In the Word or Sheet sidebar, open **Updates** and check for updates. Let the download and verification finish, then install and restart. For a manual upgrade, quit the app first and keep the same profile.
 
-- **Windows 10 and 11 x64.** Use [Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-Setup-x64.exe) for a new installation, [Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-Update-x64.exe) for NEXTOffice 2.0.2–2.1.39 or [the NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTWord-Lite-Update-x64.exe) for NEXTWord 1.4.9–1.4.14. WebView2 Runtime is required.
-- **macOS 13+ on Intel and Apple Silicon.** Press ⌘Q. Match the app name in Applications with the [NEXTOffice ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-macOS-Universal.zip) or [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTWord-Lite-2.1.40-macOS-Migration.zip). Extract the archive, replace the app in Applications and open it there. Use this manual procedure if the install button in 2.0.7–2.0.9 does not respond.
-- **Linux Mint 22 x64.** Choose the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/next-office-lite_2.1.40_amd64.deb) or [NEXTWord DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/next-word-lite_2.1.40_amd64.deb) for your existing profile. Install the NEXTOffice DEB manually once when upgrading from NEXTOffice 2.0.6. For a portable copy, extract the [Linux x64 archive](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-Linux-Mint-x64.tar.gz) to its own folder and run `./next-office-lite`.
+- **Windows 10 and 11 x64.** Use [Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-Setup-x64.exe) for a new installation, [Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-Update-x64.exe) for NEXTOffice 2.0.2–2.1.40 or [the NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTWord-Lite-Update-x64.exe) for NEXTWord 1.4.9–1.4.14. WebView2 Runtime is required.
+- **macOS 13+ on Intel and Apple Silicon.** Press ⌘Q. Match the app name in Applications with the [NEXTOffice ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-macOS-Universal.zip) or [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTWord-Lite-2.1.41-macOS-Migration.zip). Extract the archive, replace the app in Applications and open it there. Use this manual procedure if the install button in 2.0.7–2.0.9 does not respond.
+- **Linux Mint 22 x64.** Choose the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/next-office-lite_2.1.41_amd64.deb) or [NEXTWord DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/next-word-lite_2.1.41_amd64.deb) for your existing profile. Install the NEXTOffice DEB manually once when upgrading from NEXTOffice 2.0.6. For a portable copy, extract the [Linux x64 archive](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-Linux-Mint-x64.tar.gz) to its own folder and run `./next-office-lite`.
 
 The Linux DEB builds support automatic downloads. A verified update can be applied on restart and is stored in your user profile. Check the active version in **Updates**. For a portable copy, extract the new archive into its own folder.
 
 The Windows packages use the project’s self-signed test certificate. Windows may warn about an unrecognized publisher. The macOS builds use local ad hoc signatures without Apple notarization. macOS may also show a warning. Use the official release links above.
 
+If you have a higher-numbered test build, avoid installing 2.1.41 over it. We checked the interface from the Mac and Linux packages in Edge on Windows. We have not tested these packages on native macOS or Linux systems.
+
+### Team chats and meetings
+
+Sign in to Next Drive in Word or Sheet. Open **Team** beside the editors or press **Alt+4** on Windows. In Chats, choose a colleague who shares a document or folder with you for a direct message. Choose a file instead to talk to all its participants. Start a meeting now or schedule one in the calendar. Use the floating call window to keep working.
+
+Send the full link privately to the group. It contains the meeting key. Revoke it and create a new one if it reaches anyone else. Guests can join without a NEXTOffice account. Grant document access separately with **Share** in the editor. Team is in pilot testing. Use sample data without patient information.
+
+**If a guest cannot join**, check the time, room capacity and browser. Entry opens 15 minutes before the scheduled start and closes when the meeting ends. The room has 15 seats including the connected host. A guest can take a seat as soon as someone leaves. Joining requires a browser with end-to-end audio and video encryption support.
+
 **Animation.** Click the character icon, open **Mascots → Animation renderer**, select **WebGL 2** or **Canvas 2D**, click **Done** and restart NEXTOffice. On Windows, wait for sync to finish and quit the app from the Next Drive tray menu. The default WebGL 2 renderer handles walking, the sidebar and snow. If WebGL is unavailable, the affected layer switches to Canvas 2D. Other mascot actions, rain, sun and sand use Canvas 2D. Animations pause when the window loses focus.
 
 **Dictation on Windows x64.** In Word, place the cursor and select **Dictate**. Setup includes GigaAM v4. After an update, the first use may download the 242 MB model from Hugging Face. Select **Dictate** again when verification finishes. Allow microphone access and speak in Russian or English for up to two minutes. Press Esc to cancel. Recording stops if you switch to Sheet or Show or minimize the app. Audio stays on your computer. This feature is unavailable on macOS and Linux in this release.
+
+**Dictation dictionary.** Add up to 200 corrections, one per line. For example, enter `next office = NEXTOffice`. Put what the model recognized on the left and the desired spelling on the right. Word applies corrections after recognition and stores the dictionary on this device.
 
 **Organizations.** In Word or Sheet, sign in and open **Next Drive → Organizations** to create or join a workspace. Invite colleagues by email or import up to 100 addresses from a CSV or XLSX file. The owner verifies each applicant’s public participant code. Assign permissions to a person, a group or all employees. Guests are excluded from **All employees**. For a single file, select **More → File permissions**. Check inherited rights and other grants before limiting access. The broadest active grant applies.
 
@@ -352,13 +390,23 @@ On supported pages, PDF export retains original vector graphics, images and unch
 
 In Next Drive, use the PDF filter. To preserve the text layer when uploading, keep the original. People with access to the document can then download the original, including its metadata. Older files saved only as slides may still open in Show.
 
+**Week numbers in reports.** Enter `=ISOWEEKNUM(DATE(2021,1,1))` in an empty cell. The result is 53 because January 1, 2021 belongs to the last ISO week of 2020.
+
+| Category | 29 new Sheet functions in 2.1.41 |
+| --- | --- |
+| Statistics | `CORREL`, `SLOPE`, `INTERCEPT`, `FORECAST`, `RSQ`, `DEVSQ`, `AVEDEV`, `GEOMEAN`, `HARMEAN` |
+| Math | `SUMXMY2`, `SUMX2MY2`, `SUMX2PY2`, `SQRTPI`, `MROUND`, `CEILING.MATH`, `FLOOR.MATH` |
+| Date and time | `NETWORKDAYS`, `WORKDAY`, `NETWORKDAYS.INTL`, `WORKDAY.INTL`, `WEEKNUM`, `ISOWEEKNUM` |
+| Text | `UNICHAR`, `UNICODE`, `T` |
+| Value checks | `N`, `ISERR`, `ISEVEN`, `ISODD` |
+
 **Create a dynamic list in Sheet.** In a blank workbook, enter 350, 0, 200 and 350 in A2 through A5. In C2, enter `=SORT(UNIQUE(FILTER(A2:A5,A2:A5>0)))` to filter out zeroes, remove duplicates and sort the list. C2 and C3 will show 200 and 350. Enter `=SUM(C2#)` in D2 to sum the entire result. The total is 550. Change A5 to 500 and the total becomes 1050.
 
-Edit the formula in C2. If you see `#SPILL!`, check for occupied or merged cells, or a table blocking the output. Move the formula to a free range if necessary. Press **Shift+F3** to browse 151 functions, including `SEQUENCE` for number sequences and `LET` for intermediate calculations.
+Edit the formula in C2. If you see `#SPILL!`, check for occupied or merged cells, or a table blocking the output. Move the formula to a free range if necessary. Press **Shift+F3** to browse 180 functions, including `SEQUENCE` for number sequences and `LET` for intermediate calculations.
 
 **Combine two lists.** In a blank sheet, enter 10 and 20 in A2 and A3, then 30 and 40 in B2 and B3. Enter `=VSTACK(A2:A3,B2:B3)` in D2. Cells D2 through D5 will show 10, 20, 30 and 40. Enter `=HSTACK(A2:A3,B2:B3)` in F2 to place the lists side by side.
 
-| Task | New functions in Sheet 2.1.40 |
+| Task | List and text functions |
 |---|---|
 | Stack ranges vertically or horizontally | `VSTACK`, `HSTACK` |
 | Keep or remove rows and columns at either end | `TAKE`, `DROP` |
@@ -386,7 +434,7 @@ Open the original workbook to check phone numbers and identifiers. Sheet display
 
 **Show.** Open **Insert → Audio and video**. Choose **Add** or select an existing file. Adjust volume, autoplay and looping, then choose **Apply**. A slide holds up to eight media files. Video export mixes their audio and ends playback at the next slide. Clear **Include sound** for a silent video.
 
-**Large video exports.** Choose a destination and wait for Show to confirm that it has finished saving. On supported systems, Show writes the video to disk in chunks. A 480 MiB limit still applies to video exports where streaming is unavailable. This limit does not apply to the source presentation.
+**Large video exports.** Choose a destination and wait for Show to confirm that it has finished saving. On supported systems, Show writes the video to disk in chunks. Linux with WebKitGTK now supports streaming for long exports. A 480 MiB limit still applies to short recordings and exports without streaming. This limit does not apply to the source presentation.
 
 **Next Drive.** Look for the attachment name and, when the total size is known, the transfer percentage. If the connection drops during an upload, reconnect and choose **Retry** or select the same file again. For a synced folder, keep the app open until the next sync. When a transfer resumes, Next Drive checks existing parts and transfers missing, changed or damaged parts.
 

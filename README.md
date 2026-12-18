@@ -1,58 +1,65 @@
 # NEXTOffice Lite
 
-**[Скачать последнюю версию](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest)** · [Что нового](#что-нового) · [Установка и обновления](INSTALL.md) · [Организации](INSTALL.md#организации-в-next-drive) · [Шаблоны и макеты](MODULES.md) · [English](#english)
+**[Скачать последнюю версию](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest)** · [Что нового](#что-нового) · [Установка и обновления](INSTALL.md) · [Team](INSTALL.md#чаты-и-встречи-team) · [Организации](INSTALL.md#организации-в-next-drive) · [Шаблоны и макеты](MODULES.md) · [English](#english)
 
-Документы, таблицы и презентации в одном настольном приложении для **Windows, macOS и Linux**. Работайте с файлами на компьютере без регистрации и интернета. Для совместной работы нажмите **«Предоставить доступ»** на ленте Word, Sheet или Show.
+В **Word** можно подготовить договор, в **Sheet** рассчитать стоимость проекта, а в **Show** собрать презентацию. Файлы открываются без регистрации и интернета на **Windows, macOS и Linux**. Для совместной работы нажмите **«Предоставить доступ»** в редакторе. Обсудить правки и провести встречу можно в **Team**.
 
 ![NEXTOffice · Документы, таблицы и презентации для стоматологов и ортодонтов](media/next-office.jpg)
 
 ## Скачать
 
-**[NEXTOffice Lite 2.1.40](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.40)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
+**[NEXTOffice Lite 2.1.41](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.41)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
 | Система | Новая установка | Обновление и прежний профиль |
 | --- | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-Setup-x64.exe) | [С NEXTOffice 2.0.2–2.1.39](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTWord-Lite-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTWord-Lite-2.1.40-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/next-office-lite_2.1.40_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/NEXTOffice-Lite-2.1.40-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/next-office-lite_2.1.40_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.40/next-word-lite_2.1.40_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-Setup-x64.exe) | [С NEXTOffice 2.0.2–2.1.40](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTWord-Lite-2.1.41-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/next-office-lite_2.1.41_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/NEXTOffice-Lite-2.1.41-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/next-office-lite_2.1.41_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.41/next-word-lite_2.1.41_amd64.deb) |
 
 Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели Word или Sheet. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». Пакеты DEB для Linux поддерживают автоматические обновления. При ручной установке сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
 ## Что нового
 
-### NEXTOffice Lite 2.1.40 · Пустые ячейки PDF, 15 новых функций Sheet и видео в Show
+### NEXTOffice Lite 2.1.41 · Чаты и встречи в Team
 
-**Заполните пропуск в таблице PDF.** Откройте PDF в Word и выберите **«Текстовая копия» → «Таблица» → «Распознать таблицу»**. Если редактор нашёл границы пустой ячейки, введите в неё значение и нажмите **«Применить»**. На скане сначала распознайте текст.
+Обсудите с коллегой правки к документу, пока он открыт на экране. Войдите в Next Drive и нажмите **Team** рядом с Word, Sheet и Show. В Windows можно нажать **Alt+4**.
 
-**Разделите запись на два столбца.** В Sheet введите в A2 текст `Москва/Север`, а в B2 формулу `=TEXTSPLIT(A2;"/")`. В B2 появится «Москва», в C2 — «Север». Оставьте C2 свободной для результата.
+- **Личная переписка.** В разделе **Чаты → Личные** выберите коллегу, с которым у вас есть общий файл или папка. Отправьте сообщение или стикер.
+- **Обсуждение документа.** В разделе **Чаты → Файлы** выберите документ. Переписку видят его участники.
+- **Встреча.** Выберите **«Новая встреча»** или **«Запланировать»**. Во время разговора можно свернуть Team в плавающее окно и продолжить работу в редакторе.
 
-- **Word** лучше сохраняет разные колонтитулы, логотипы и нумерацию в разделах DOCX. В предпросмотре одинаковые страницы используют общую разметку, а номера остаются индивидуальными.
-- **PDF** точнее распознаёт светлые границы таблиц. При экспорте совместимых правок кириллица в Times New Roman и Courier New остаётся текстом. Word встраивает нужные символы шрифтов Liberation Serif и Mono. Внешний вид может немного отличаться.
-- **Sheet** поддерживает 151 функцию. С помощью `VSTACK` можно поместить второй список под первым, с помощью `HSTACK` — расположить их рядом. Ускорены открытие больших XLSX и сохранение отдельных правок.
-- **Show** быстрее открывает презентации с некоторыми встроенными видео. При экспорте видео точнее совпадают звук и смена слайдов. На системах с поддержкой потоковой записи можно сохранить ролик размером больше 480 МиБ.
-- **Next Drive** проверяет, успел ли сервер сохранить файл до обрыва связи. Если загрузка завершилась и потерялся только ответ, повторная попытка с тем же файлом не создаёт дубликат. Для этой проверки нужны приложение и сервер Team версии 2.1.40 или новее.
-- **Анимация** сохраняет частоту до 30 кадров/с при ходьбе персонажа, движении боковой панели и снегопаде. Уменьшен размер текстуры персонажа. После отключения погоды приложение освобождает память для её отрисовки.
+**В комнате 15 мест.** Если организатор подключился, остаётся 14 мест. Одну ссылку можно отправить всей группе. Гостей пустят без аккаунта NEXTOffice за 15 минут до начала запланированной встречи и до её окончания. Когда участник выходит, место освобождается.
 
-[Примеры новых функций](INSTALL.md#как-проверить-таблицу-после-обновления) · [Как править PDF](INSTALL.md#как-изменить-текст-и-оформление-в-pdf)
+Гостю нужен браузер с поддержкой сквозного шифрования аудио и видео. Отправляйте ссылку целиком и только приглашённым, она содержит ключ встречи. Если ссылка попала к посторонним, отзовите её и создайте новую. Вход на встречу не даёт доступа к файлам. Team пока работает в пилотном режиме. Используйте тестовые данные без сведений о пациентах.
+
+### Что изменилось в редакторах
+
+- **Word** снова печатает из окна предпросмотра. Улучшены нумерация по разделам DOCX и загрузка словаря правописания. В Windows x64 можно задать до 200 замен слов и фраз для локальной диктовки на GigaAM v4.
+- **PDF** лучше распознаёт таблицы с небольшими разрывами границ. При экспорте правок поиск по тексту сохраняется для большего числа начертаний. В отдельных случаях, например с Georgia в нашем тесте, текст сохраняется изображением.
+- **Sheet** получил 29 новых функций. Теперь в каталоге **180 функций**. Например, `NETWORKDAYS` считает рабочие дни, а `ISOWEEKNUM` определяет номер недели по ISO. Ускорены пересчёт больших диапазонов и подготовка XLSX к сохранению после точечной правки.
+- **Show** быстрее собирает сложные слайды и раньше освобождает элементы длинных презентаций. В Linux с WebKitGTK добавлена потоковая запись длинного видео. Для коротких записей и экспорта без потоковой записи остаётся предел 480 МиБ.
+- **Next Drive** ждёт указанное сервером время, когда запросы списка документов отправляются слишком часто. Пауза действует только для текущего профиля.
+- **Анимация** персонажа в скафандре использует текстуру меньшего размера. Все 56 кадров сохранены.
+
+[Чаты и встречи](INSTALL.md#чаты-и-встречи-team) · [Все 29 новых функций Sheet](INSTALL.md#как-проверить-таблицу-после-обновления) · [Изменения в 2.1.40](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.40)
 
 <details>
-<summary>Сравнение с 2.1.39</summary>
 
-| Действие | 2.1.39 | 2.1.40 |
-|---|---:|---:|
-| Открыть XLSX с 25 000 строк и четырьмя столбцами разных типов | 593 мс | 123 мс |
-| Подготовить тот же XLSX к сохранению после одной правки | 829 мс | 262 мс |
-| Открыть XLSX со 100 000 чисел в одном столбце | 126 мс | 86 мс |
-| Пересчитать сумму, количество, минимум и максимум в числовом столбце | 105 мс | 119 мс |
-| Открыть PPTX со встроенным видео объёмом 24 МиБ | 118 мс | 26 мс |
+<summary>Сравнение с 2.1.40 и проверка встреч</summary>
 
-Медианы трёх прогонов каждой версии на одном ПК с Windows в Edge. Измеряли обработку в памяти без записи на диск. На числовом столбце пересчёт четырёх функций занял больше времени. Результат зависит от содержимого файла и компьютера.
+| Задача | 2.1.40 | 2.1.41 |
+| --- | --- | --- |
+| Sheet · Пересчёт 100 000 строк | 127,0 мс | 59,8 мс |
+| Sheet · Пересчёт 500 000 строк | 614,9 мс | 292,0 мс |
+| Sheet · Подготовка XLSX после одной правки в 500 000 строк | 1 376,2 мс | 907,4 мс |
+| Show · Открытие PPTX с видео 24 МиБ | 25,9 мс | 25,3 мс |
+| Show · Открытие PPTX с видео 500 МиБ | 26,2 мс | 29,3 мс |
 
-В отдельной проверке экспорта 12 слайдов по секунде отклонение последнего звукового сигнала сократилось с 273 до 15 мс. Локальный сервер Team обработал 1000 одновременных запросов списка документов за 1,30 с против 2,02 с в 2.1.39. По сети время ответа может отличаться.
+Медианы трёх прогонов каждой версии в Edge на одном компьютере с Windows. Для XLSX измеряли пересчёт `SUM`, `COUNT`, `MIN` и `MAX` по одному числовому столбцу и подготовку файла в памяти без записи на диск. В Show измеряли открытие презентации со встроенным видео. На других файлах результаты могут отличаться.
+
+Отдельно проверяли вход 15 гостей в независимых сеансах Edge с выключенными камерами и микрофонами. Шестнадцатый гость смог войти только после выхода одного из участников. Зашифрованные аудио и видео проверили на двух гостях с тестовыми устройствами. Нагрузку от 15 одновременных видеопотоков не измеряли.
 
 </details>
-
-[Что изменилось в 2.1.39](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.39)
 
 ## Организации в Next Drive
 
@@ -202,7 +209,7 @@
 
 ### NEXTSheet · Расчёты и макросы
 
-Открывайте XLSX, CSV и TSV. Для нескольких листов используйте XLSX. В каталоге **151 функция**. Нажмите **Shift+F3** для поиска по русскому или английскому названию. [Как составить список цен и найти товар по коду](INSTALL.md#как-проверить-таблицу-после-обновления)
+Открывайте XLSX, CSV и TSV. Для нескольких листов используйте XLSX. В каталоге **180 функций**. Нажмите **Shift+F3** для поиска по русскому или английскому названию. [Как составить список цен и найти товар по коду](INSTALL.md#как-проверить-таблицу-после-обновления)
 
 ![Расчёт стоимости материалов в NEXTSheet](media/sheet.png)
 
@@ -236,27 +243,46 @@
 
 **[Download the latest NEXTOffice Lite release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest)** · [Installation and updates](INSTALL.md#english) · [Template gallery](MODULES.md#english) · [Report an issue](https://github.com/Nextwordtext/NEXTWord-Releases/issues/new)
 
-NEXTOffice Lite is a desktop suite for Windows, macOS and Linux. Open and edit local files offline without an account. Sign in to NEXTOffice Team when you want to share a copy.
+NEXTOffice Lite brings Word, Sheet and Show together on Windows, macOS and Linux. Work offline without an account. To collaborate, share a copy from the editor and open Team to discuss changes or host a meeting.
 
-### [What's new in 2.1.40](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.40)
+### [What’s new in 2.1.41](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.41)
 
-**Fill in a blank PDF cell.** Open the PDF in Word and choose **Editable copy → Table → Detect table**. If Word detects the borders of an empty cell, enter a value and choose **Apply**. For a scan, recognize the text first.
+Discuss a document while it is open. Sign in to Next Drive and choose **Team** next to Word, Sheet and Show. On Windows, you can also press **Alt+4**.
 
-**Split one entry into two columns.** In Sheet, enter `London/North` in A2 and `=TEXTSPLIT(A2,"/")` in B2. The formula puts “London” in B2 and “North” in C2. Leave C2 empty for the result.
+- **Direct messages.** Open the personal chats tab and choose a colleague who shares a file or folder with you. Send a message or a sticker.
+- **Document discussions.** In the file chats tab, choose a shared document. Its participants can read the discussion.
+- **Meetings.** Start a meeting now or schedule one in the calendar. Switch to the floating call window to keep working in the editors.
 
-- **Word** better preserves headers, footers, logos and page numbers across DOCX sections. Print preview reuses layouts while keeping page numbers separate.
-- **PDF** detects faint table borders more reliably. Supported edits in Times New Roman and Courier New keep Cyrillic text searchable. Word embeds the required characters from Liberation Serif and Mono, so the appearance may differ slightly.
-- **Sheet** now has 151 functions. Use `VSTACK` to append a second list below the first, or `HSTACK` to place them side by side. Opening large XLSX files and saving individual edits is faster.
-- **Show** opens some presentations with embedded video faster. Exported video keeps sound more closely aligned with slide changes. Systems with streaming file support can save video exports larger than 480 MiB.
-- **Next Drive** checks whether the server saved a file before a connection dropped. When only the acknowledgement was lost, retrying with the same file avoids a duplicate. This check requires version 2.1.40 or later of both the app and the Team server.
-- **Animation** still runs at up to 30 fps for walking mascots, the sidebar and snow. Walking mascots use a smaller texture. Turning the weather effect off releases its drawing surfaces.
+**A room holds 15 people in total.** A connected host takes one seat, leaving 14 for others. Guests can use the same link without a NEXTOffice account. They can join from 15 minutes before the scheduled start until the meeting ends. A seat becomes available when someone leaves.
+
+Guests need a browser that supports end-to-end encryption of audio and video. Share the complete link privately with invitees because it includes the meeting key. If it reaches someone else, revoke it and create a new one. Joining a meeting does not grant file access. Team is in pilot testing. Use sample data and keep patient information out of the service.
+
+### Editor updates
+
+- **Word** can print from preview again. DOCX section numbering and spelling dictionary loading have improved. On Windows x64, local GigaAM v4 dictation supports up to 200 custom word and phrase corrections.
+- **PDF** detects more tables with small gaps in their borders. More font styles keep edited text searchable after export. Some text can still become an image, as Georgia did in our test.
+- **Sheet** adds 29 functions, bringing the total to **180 functions**. Try `NETWORKDAYS` to count workdays or `ISOWEEKNUM` for ISO week numbers. Recalculating large ranges and preparing an XLSX file for saving after a single edit are faster.
+- **Show** builds complex slides faster and releases elements of long decks sooner. On Linux with WebKitGTK, long video exports can now stream to disk. The 480 MiB limit still applies to short recordings and exports without streaming.
+- **Next Drive** waits for the interval specified by the server when document list requests arrive too frequently. Only the current profile pauses.
+- **Animation** uses a smaller texture for the astronaut while retaining all 56 frames.
+
+[Getting started and all 29 new functions](INSTALL.md#english) · [Previous release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.40)
 
 <details>
-<summary>Comparison with 2.1.39</summary>
 
-In Edge on one Windows PC, opening an XLSX file with 25,000 rows and four columns of mixed data took 123 ms, down from 593 ms. Preparing that file for saving after a single edit took 262 ms, down from 829 ms. For one column of 100,000 numbers, opening took 86 ms, down from 126 ms. Recalculating `SUM`, `COUNT`, `MIN` and `MAX` on that column took longer, rising from 105 to 119 ms. Opening a PPTX with a 24 MiB video took 26 ms, down from 118 ms. These are medians of three runs per version, excluding disk writes.
+<summary>Timing comparison and meeting tests</summary>
 
-In a separate export test with 12 one-second slides, the last audio cue was off by 15 ms, down from 273 ms. A local Team server handled 1,000 concurrent document list requests in 1.30 s, down from 2.02 s. Network response times may vary.
+| Task | 2.1.40 | 2.1.41 |
+| --- | --- | --- |
+| Sheet · Recalculate 100,000 rows | 127.0 ms | 59.8 ms |
+| Sheet · Recalculate 500,000 rows | 614.9 ms | 292.0 ms |
+| Sheet · Prepare a 500,000-row XLSX after one edit | 1,376.2 ms | 907.4 ms |
+| Show · Open a PPTX with a 24 MiB video | 25.9 ms | 25.3 ms |
+| Show · Open a PPTX with a 500 MiB video | 26.2 ms | 29.3 ms |
+
+These are medians of three runs per version in Edge on one Windows PC. The XLSX tests recalculated `SUM`, `COUNT`, `MIN` and `MAX` on one numeric column and prepared the workbook in memory, excluding disk writes. The Show tests measured opening a deck containing an embedded video. Results may vary with other files.
+
+In a separate test, 15 guests joined in independent Edge sessions with cameras and microphones off. A sixteenth guest could join only after someone left. We tested encrypted audio and video with two guests using test devices. We did not measure 15 simultaneous video streams.
 
 </details>
 
@@ -285,5 +311,5 @@ In Word or Sheet, open **Next Drive → Organizations**, select a workspace and 
 **Shared folders.** In a standard shared folder, owners can grant view, comment or edit access to existing and future documents, including their history and comments. Editors can add documents. Folders without attachments work from version 2.1.17. Team is a pilot. Use fictional examples without patient data. Keep your personal recovery code private.
 
 - **NEXTWord** supports DOCX, ODT, local drafts, editable PDF text copies, and Russian and English spelling. Local GigaAM v4 dictation is available on Windows x64.
-- **NEXTSheet** supports XLSX, CSV, TSV, 151 functions, charts and local macros with editable steps and automatic runs on edit. Choose a template by its preview or search for a column heading.
+- **NEXTSheet** supports XLSX, CSV, TSV, 180 functions, charts and local macros with editable steps and automatic runs on edit. Choose a template by its preview or search for a column heading.
 - **NEXTShow** includes 124 slide layouts and 48 medical topics across eight specialties. Each topic has a static and an animated version. Compare photos, play embedded PPTX video, save an editable `.nextshow` project or export a PowerPoint copy. Playback depends on system codecs.
