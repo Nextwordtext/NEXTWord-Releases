@@ -2,15 +2,13 @@
 
 # Установка и обновления NEXTOffice Lite
 
-Инструкция для [версии 2.1.50](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.50). Word, Sheet и Show устанавливаются вместе. Для локальной работы регистрация не нужна. [Вход в Team и общие папки](#совместная-работа) · [Организации](#организации-в-next-drive) · [Подключение папок](#синхронизация-папок-организации)
+Инструкция для [версии 2.1.51](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.51). Word, Sheet и Show устанавливаются вместе. Для локальной работы регистрация не нужна. [Вход в Team и общие папки](#совместная-работа) · [Организации](#организации-в-next-drive) · [Подключение папок](#синхронизация-папок-организации)
 
-**В 2.1.50 сохранены все функции официальной версии 2.1.41.** Мы пересобрали пакеты и заново подписали обновление под единым номером для Windows, macOS и Linux. Теперь пользователи основной и тестовой версий могут перейти на один выпуск.
+**В 2.1.51** можно [открыть приглашение и настроить напоминания в Team](#чаты-и-встречи-team). Верхняя и боковая панели теперь совпадают по размеру с панелями Word, Sheet и Show. В Windows справа вверху появились кнопки управления окном.
 
-- **Официальная 2.1.41.** Доступно автообновление до 2.1.50. Для проверки вручную откройте **«Обновления» → «Проверить обновления»** в Word или Sheet.
-- **Тестовые сборки 2.1.42–2.1.46.** С них тоже можно перейти на 2.1.50. В Windows для официальных и тестовых версий используйте один и тот же пакет **Update** и выберите папку установленной программы.
-- **Переносная версия Linux.** Распакуйте новый архив в отдельную папку.
+Для обновления с 2.1.50 откройте **«Обновления» → «Проверить обновления»** в Word или Sheet. Пакет **Update** для Windows подходит для NEXTOffice Lite 2.1.50, версий 2.0.2–2.1.41 и тестовых сборок 2.1.42–2.1.46.
 
-В 2.1.41 интерфейс версий для Mac и Linux проверяли в Edge на Windows. Запуск 2.1.50 на компьютерах с macOS и Linux в этих тестах не проверяли.
+Интерфейс сборок для macOS и Linux проверяли в Edge на Windows. Приложение на самих macOS и Linux в этих тестах не запускали.
 
 **Перед обновлением** сохраните открытые файлы и экспортируйте важные черновики. Если вы уже работали с Team, убедитесь, что сохранили личный резервный код. При ручном обновлении закройте приложение полностью.
 
@@ -119,9 +117,9 @@
 
 | Что установлено | Какой файл открыть |
 | --- | --- |
-| Первая установка | [NEXTOffice Lite 2.1.50 · Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-Setup-x64.exe) |
-| NEXTOffice Lite 2.0.2–2.1.41 и тестовые сборки 2.1.42–2.1.46 | [Обновление до 2.1.50 · Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-Update-x64.exe) |
-| NEXTWord Lite 1.4.9–1.4.14 | [Переход с NEXTWord Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTWord-Lite-Update-x64.exe) |
+| Первая установка | [NEXTOffice Lite 2.1.51 · Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTOffice-Lite-2.1.51-Setup-x64.exe) |
+| NEXTOffice Lite 2.1.50, 2.0.2–2.1.41 и тестовые сборки 2.1.42–2.1.46 | [Обновление до 2.1.51 · Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTOffice-Lite-2.1.51-Update-x64.exe) |
+| NEXTWord Lite 1.4.9–1.4.14 | [Переход с NEXTWord Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTWord-Lite-Update-x64.exe) |
 
 Для работы требуется Microsoft Edge WebView2 Runtime. Если пакет Update просит выбрать папку, укажите каталог с прежним приложением и WebView2Loader.dll. При первой установке используйте Setup. В установщике можно выбрать ассоциации файлов. По умолчанию отмечены все 35 поддерживаемых форматов. Выбор можно изменить.
 
@@ -131,20 +129,20 @@
 
 | Приложение в «Программах» | Что скачать |
 | --- | --- |
-| Первая установка или `NEXTOffice Lite.app` | [Универсальный ZIP NEXTOffice Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-macOS-Universal.zip) |
-| `NEXTWord Lite.app`, в том числе после перехода с 1.4.11 | [ZIP с прежним профилем NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTWord-Lite-2.1.50-macOS-Migration.zip) |
+| Первая установка или `NEXTOffice Lite.app` | [Универсальный ZIP NEXTOffice Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTOffice-Lite-2.1.51-macOS-Universal.zip) |
+| `NEXTWord Lite.app`, в том числе после перехода с 1.4.11 | [ZIP с прежним профилем NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTWord-Lite-2.1.51-macOS-Migration.zip) |
 
 1. Выйдите из редактора через **⌘Q**. Закрытие окна может оставить процесс запущенным.
 2. Распакуйте ZIP. Перетащите приложение в «Программы» через Finder. При обновлении замените приложение с тем же именем.
 3. Запустите его из «Программ» и проверьте версию. При запуске с образа диска или из временной папки macOS установщик может не суметь заменить приложение.
 
-**Если на 2.0.7–2.0.9 кнопка установки не реагирует**, выполните ручную замену через Finder по инструкции выше. Если у вас NEXTWord Lite 1.4.9–1.4.14, для его старого механизма обновления также доступен [архив TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTWord-Lite-macOS.app.tar.gz). Профили NEXTWord и NEXTOffice хранятся отдельно.
+**Если на 2.0.7–2.0.9 кнопка установки не реагирует**, выполните ручную замену через Finder по инструкции выше. Если у вас NEXTWord Lite 1.4.9–1.4.14, для его старого механизма обновления также доступен [архив TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTWord-Lite-macOS.app.tar.gz). Профили NEXTWord и NEXTOffice хранятся отдельно.
 
 ## Linux Mint 22 x64
 
-- **Первая установка или профиль NEXTOffice.** Установите [next-office-lite 2.1.50](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/next-office-lite_2.1.50_amd64.deb) через менеджер пакетов. При переходе с 2.0.6 один раз установите DEB вручную. Запускайте приложение из меню «Офис».
-- **Прежний профиль NEXTWord.** Используйте [next-word-lite 2.1.50](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/next-word-lite_2.1.50_amd64.deb), чтобы сохранить расположение локальной библиотеки.
-- **Переносная версия.** Распакуйте [архив Linux x64](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-Linux-Mint-x64.tar.gz) в отдельную папку и запустите `./next-office-lite`.
+- **Первая установка или профиль NEXTOffice.** Установите [next-office-lite 2.1.51](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/next-office-lite_2.1.51_amd64.deb) через менеджер пакетов. При переходе с 2.0.6 один раз установите DEB вручную. Запускайте приложение из меню «Офис».
+- **Прежний профиль NEXTWord.** Используйте [next-word-lite 2.1.51](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/next-word-lite_2.1.51_amd64.deb), чтобы сохранить расположение локальной библиотеки.
+- **Переносная версия.** Распакуйте [архив Linux x64](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTOffice-Lite-2.1.51-Linux-Mint-x64.tar.gz) в отдельную папку и запустите `./next-office-lite`.
 
 **Обновления Linux.** В сборках DEB приложение может само загрузить и проверить новый пакет. Для автоматической загрузки включите её в настройках обновлений. Установите проверенный пакет кнопкой «Установить и перезапустить» или при следующем запуске. Новая версия сохраняется в профиле пользователя, поэтому номер версии в системном менеджере пакетов может отличаться. Проверьте его в окне «Обновления» самого NEXTOffice.
 
@@ -220,10 +218,26 @@
 1. [Войдите в аккаунт](#совместная-работа) через Word или Sheet. Откройте **Team** в ряду редакторов. В Windows работает **Alt+4**.
 2. В **Чаты → Личные** выберите коллегу с общим документом или папкой. Для обсуждения со всеми участниками документа выберите его в **Чаты → Файлы**.
 3. Для звонка нажмите **«Новая встреча»**. Для будущей встречи выберите **«Запланировать»** и проверьте дату и время в календаре.
-4. Передайте приглашённым полную гостевую ссылку. Одной ссылки достаточно для всей группы. Получателю не нужен аккаунт NEXTOffice. Ссылка содержит ключ встречи. Если её получили посторонние, отзовите ссылку и создайте новую.
-5. Сверните Team в плавающее окно, чтобы работать над файлом во время разговора. В Team можно вернуться к переписке и календарю.
+4. Отправьте полную ссылку приглашённым. В ней есть ключ встречи. Если ссылка попала к посторонним, отзовите её и создайте новую.
+5. Сверните Team в плавающее окно, чтобы работать над файлом во время разговора.
 
-**Если гость не может войти**, проверьте время и число участников. Вход открывается за 15 минут до запланированного начала и закрывается в конце встречи. В комнате 15 мест, включая подключённого организатора. Когда кто-то выходит, место освобождается. Если в браузере нет поддержки сквозного шифрования аудио и видео, вход блокируется.
+### Вход по ссылке
+
+- **В приложении.** После входа в Next Drive откройте **Team**. Нажмите значок ссылки **«Войти по ссылке»** на верхней панели, вставьте полную ссылку и нажмите **«Продолжить»**.
+- **В чате Team.** Нажмите **«Открыть встречу»** в сообщении с приглашением. Если кнопки нет, скопируйте ссылку и вставьте её вручную.
+- **Без аккаунта.** Откройте полную ссылку в браузере с поддержкой сквозного шифрования аудио и видео.
+
+Перед подключением проверьте имя, камеру и микрофон. Нажмите **«Присоединиться»**, когда будете готовы.
+
+### Напоминания о встречах
+
+В разделе **Team → Напомнить** выберите **«За 1 час»**, **«За 15 минут»** или оба варианта и нажмите **«Сохранить»**. Чтобы отключить напоминания, снимите обе отметки и сохраните настройки. Кнопка **«Показать пример»** позволяет проверить, как выглядит уведомление. Настройки сохраняются отдельно для каждого аккаунта на этом устройстве.
+
+После каждого запуска NEXTOffice откройте Team один раз, чтобы загрузить календарь. Напоминания появятся в приложении, даже если вы вернётесь в редактор. Когда приложение закрыто, напоминания не приходят. Если вы запланировали встречу за 30 минут до начала, из двух напоминаний сработает только второе, за 15 минут.
+
+### Если не получается войти
+
+**В комнате 15 мест**, включая подключённого организатора. Одной ссылки достаточно для всей группы. На запланированную встречу можно войти за 15 минут до начала и до её окончания. Если все места заняты, дождитесь выхода одного из участников. Если устройство не поддерживает сквозное шифрование аудио и видео, подключение блокируется. Попробуйте открыть приглашение в совместимом браузере.
 
 **Если гость не видит документ**, проверьте права на файл. Приглашение на встречу разрешает только участие в звонке. Чтобы открыть доступ к документу, используйте **«Предоставить доступ»** в редакторе. В пилотном режиме используйте тестовые данные без сведений о пациентах.
 
@@ -341,33 +355,43 @@ WebGL 2 включён по умолчанию для ходьбы, узоров
 
 ## English
 
-**[Download NEXTOffice Lite 2.1.50](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.50)** · [Latest release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Template gallery](MODULES.md#english)
+**[Download NEXTOffice Lite 2.1.51](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.51)** · [Latest release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Template gallery](MODULES.md#english)
 
 Save open files and export important drafts before updating. In the Word or Sheet sidebar, open **Updates** and check for updates. Let the download and verification finish, then install and restart. For a manual upgrade, quit the app first and keep the same profile.
 
-- **Windows 10 and 11 x64.** Use [Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-Setup-x64.exe) for a new installation, [Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-Update-x64.exe) for NEXTOffice 2.0.2–2.1.41 and test builds 2.1.42–2.1.46 or [the NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTWord-Lite-Update-x64.exe) for NEXTWord 1.4.9–1.4.14. WebView2 Runtime is required.
-- **macOS 13+ on Intel and Apple Silicon.** Press ⌘Q. Match the app name in Applications with the [NEXTOffice ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-macOS-Universal.zip) or [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTWord-Lite-2.1.50-macOS-Migration.zip). Extract the archive, replace the app in Applications and open it there. Use this manual procedure if the install button in 2.0.7–2.0.9 does not respond.
-- **Linux Mint 22 x64.** Choose the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/next-office-lite_2.1.50_amd64.deb) or [NEXTWord DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/next-word-lite_2.1.50_amd64.deb) for your existing profile. Install the NEXTOffice DEB manually once when upgrading from NEXTOffice 2.0.6. For a portable copy, extract the [Linux x64 archive](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.50/NEXTOffice-Lite-2.1.50-Linux-Mint-x64.tar.gz) to its own folder and run `./next-office-lite`.
+- **Windows 10 and 11 x64.** Use [Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTOffice-Lite-2.1.51-Setup-x64.exe) for a new installation, [Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTOffice-Lite-2.1.51-Update-x64.exe) for NEXTOffice 2.1.50, versions 2.0.2–2.1.41 and test builds 2.1.42–2.1.46 or [the NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTWord-Lite-Update-x64.exe) for NEXTWord 1.4.9–1.4.14. WebView2 Runtime is required.
+- **macOS 13+ on Intel and Apple Silicon.** Press ⌘Q. Match the app name in Applications with the [NEXTOffice ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTOffice-Lite-2.1.51-macOS-Universal.zip) or [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTWord-Lite-2.1.51-macOS-Migration.zip). Extract the archive, replace the app in Applications and open it there. Use this manual procedure if the install button in 2.0.7–2.0.9 does not respond.
+- **Linux Mint 22 x64.** Choose the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/next-office-lite_2.1.51_amd64.deb) or [NEXTWord DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/next-word-lite_2.1.51_amd64.deb) for your existing profile. Install the NEXTOffice DEB manually once when upgrading from NEXTOffice 2.0.6. For a portable copy, extract the [Linux x64 archive](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTOffice-Lite-2.1.51-Linux-Mint-x64.tar.gz) to its own folder and run `./next-office-lite`.
 
 The Linux DEB builds support automatic downloads. A verified update can be applied on restart and is stored in your user profile. Check the active version in **Updates**. For a portable copy, extract the new archive into its own folder.
 
 The Windows packages use the project’s self-signed test certificate. Windows may warn about an unrecognized publisher. The macOS builds use local ad hoc signatures without Apple notarization. macOS may also show a warning. Use the official release links above.
 
-**2.1.50 has the same features as the official 2.1.41 release.** We rebuilt the packages and signed the update again under one version number for Windows, macOS and Linux. Users of the official release and the test builds can now move to the same version.
-
-- **Official 2.1.41.** Automatic updates to 2.1.50 are available. To check manually, open **Updates → Check for updates** in Word or Sheet.
-- **Test builds 2.1.42–2.1.46.** You can upgrade to 2.1.50 too. On Windows, use the same **Update** package for both official and test builds. Select the folder containing your installed copy.
-- **Portable Linux version.** Extract the new archive into a separate folder.
-
-For 2.1.41, we checked the Mac and Linux interfaces in Edge on Windows. Those tests did not cover running 2.1.50 on macOS or Linux.
+**In 2.1.51**, the Team sidebar and top bar match the editors in size. On Windows, the window controls are in the upper right corner. We tested the macOS and Linux interfaces in Edge on Windows. These tests did not include running the app on macOS or Linux.
 
 ### Team chats and meetings
 
-Sign in to Next Drive in Word or Sheet. Open **Team** beside the editors or press **Alt+4** on Windows. In Chats, choose a colleague who shares a document or folder with you for a direct message. Choose a file instead to talk to all its participants. Start a meeting now or schedule one in the calendar. Use the floating call window to keep working.
+Sign in to Next Drive in Word or Sheet. Open **Team** beside the editors or press **Alt+4** on Windows. Select a colleague who shares a document or folder with you to start a direct chat. Select a shared document to talk to its participants. Start a meeting now or schedule one on the calendar. Use the floating call window to keep working.
 
-Send the full link privately to the group. It contains the meeting key. Revoke it and create a new one if it reaches anyone else. Guests can join without a NEXTOffice account. Grant document access separately with **Share** in the editor. Team is in pilot testing. Use sample data without patient information.
+#### Join from an invitation
 
-**If a guest cannot join**, check the time, room capacity and browser. Entry opens 15 minutes before the scheduled start and closes when the meeting ends. The room has 15 seats including the connected host. A guest can take a seat as soon as someone leaves. Joining requires a browser with end-to-end audio and video encryption support.
+- **In the app**, sign in to Next Drive and open Team. Select the link icon in the top bar, paste the full link and continue.
+- **In a Team chat**, use the meeting button in the invitation message. If the button is missing, copy and paste the link into Team.
+- **Without an account**, open the full link in a browser that supports end-to-end encryption for audio and video.
+
+Check your name, camera and microphone, then join when you are ready.
+
+#### Meeting reminders
+
+Select the bell on the Team sidebar, choose one hour before a meeting, 15 minutes before, or both, then save. To turn off reminders, clear both options and save. Use the preview button to see a sample notification. Settings are saved separately for each account on this device.
+
+Open Team once each time you start NEXTOffice to load your calendar. Reminders appear inside the running app even after you switch back to an editor. They stop when you quit NEXTOffice. For example, if you schedule a meeting 30 minutes in advance and select both reminders, only the 15-minute reminder will appear.
+
+#### Troubleshooting
+
+**A meeting holds up to 15 people**, including the host when connected. You can send the same link to the whole group. Guests can join from 15 minutes before the scheduled start until the meeting ends. If the room is full, a seat opens as soon as someone leaves. Joining requires end-to-end audio and video encryption. If your device lacks support, try a compatible browser.
+
+The invitation link contains the meeting key. Send it only to your guests. Revoke it and create a new one if it reaches anyone else. Grant document access separately with **Share** in the editor. Team is in pilot testing. Use sample data without patient information.
 
 **Animation.** Click the character icon, open **Mascots → Animation renderer**, select **WebGL 2** or **Canvas 2D**, click **Done** and restart NEXTOffice. On Windows, wait for sync to finish and quit the app from the Next Drive tray menu. The default WebGL 2 renderer handles walking, the sidebar and snow. If WebGL is unavailable, the affected layer switches to Canvas 2D. Other mascot actions, rain, sun and sand use Canvas 2D. Animations pause when the window loses focus.
 
