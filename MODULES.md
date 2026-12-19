@@ -4,7 +4,7 @@
 
 [Word](#шаблоны-word) · [Sheet](#шаблоны-sheet) · [Медицинские презентации](#медицинские-презентации) · [124 макета Show](#124-макета-слайдов) · [Готовые презентации](#готовые-презентации)
 
-**NEXT AI в шаблонах.** В панели виден остаток из 20 запросов в сутки на аккаунт. Откройте созданный документ и выделите текст для правки. В Sheet можно выбрать пустую ячейку и попросить создать таблицу задач. Для расширения нужен свободный диапазон. В Show нажмите на заголовок, чтобы изменить только его. Если текст стал длиннее, проверьте, помещается ли он в блок.
+**NEXT AI в шаблонах.** В панели виден остаток из 20 запросов в сутки на аккаунт. Откройте протокол в Word, выделите абзац и выберите **NEXT AI → Оформить → Выполнить**. Сравните оригинал слева с предложением справа. Перед принятием сверьте даты и имена. В Sheet можно выбрать пустую ячейку и попросить создать таблицу задач. Для расширения нужен свободный диапазон. В Show нажмите на заголовок, чтобы изменить только его. Если текст стал длиннее, проверьте, помещается ли он в блок.
 
 В Word и Sheet откройте меню документов → **«Шаблоны»** или нажмите **Ctrl+Shift+N**. Откроется галерея активного редактора. Нажмите на миниатюру, чтобы создать отдельный документ.
 
@@ -22,7 +22,7 @@
 
 ## Шаблоны Sheet
 
-В NEXTSheet 2.1.55 доступны **24 шаблона** и пустая книга. На миниатюрах видны примеры данных. Поиск учитывает и названия столбцов. Например, запрос «выручка» найдёт «План продаж».
+В NEXTSheet 2.1.56 доступны **24 шаблона** и пустая книга. На миниатюрах видны примеры данных. Поиск учитывает и названия столбцов. Например, запрос «выручка» найдёт «План продаж».
 
 **Как проверить расчёт в шаблоне.** Выберите пустую ячейку и введите `=FORMULATEXT(C2)`, заменив C2 адресом ячейки с формулой. Рядом с результатом можно вывести саму формулу. В каталоге **Shift+F3** доступно 180 функций. [Примеры динамического списка цен и поиска по коду](INSTALL.md#как-проверить-таблицу-после-обновления)
 
@@ -83,7 +83,7 @@
 
 ## Готовые презентации
 
-Если нужен целый набор слайдов, начните с галереи тем. Для анимированной презентации можно настроить направление движения слайдов и объектов, в том числе сверху вниз. В длинных презентациях Show 2.1.55 подготавливает миниатюры по мере прокрутки. Номера слайдов доступны сразу. Каждый слайд можно изменить. Сохраните удачный вариант в «Мои модули», чтобы использовать его повторно.
+Если нужен целый набор слайдов, начните с галереи тем. Для анимированной презентации можно настроить направление движения слайдов и объектов, в том числе сверху вниз. В длинных презентациях Show 2.1.56 подготавливает миниатюры по мере прокрутки. Номера слайдов доступны сразу. Каждый слайд можно изменить. Сохраните удачный вариант в «Мои модули», чтобы использовать его повторно.
 
 Чтобы добавить голосовое пояснение к готовому слайду, откройте **«Вставка» → «Аудио и видео»** и нажмите **«Добавить»**. Если на слайде уже есть видео, выберите его в списке и уменьшите громкость, чтобы было слышно голос. Нажмите **«Применить»** и проверьте результат в режиме показа.
 
@@ -222,7 +222,7 @@
 
 ## English
 
-**NEXT AI with templates.** The panel shows how many of your 20 daily requests remain. Open your new document and select text to edit. In Sheet, choose a blank cell and request a task table. Make sure the surrounding range is empty. In Show, select the title to edit it on its own. Check that longer text fits its box.
+**NEXT AI with templates.** The panel shows how many of your 20 daily requests remain. Open meeting minutes in Word, select a paragraph and choose **NEXT AI → Format → Run**. Compare the original on the left with the suggestion on the right. Check names and dates before accepting. In Sheet, choose a blank cell and request a task table. Make sure the surrounding range is empty. In Show, select the title to edit it on its own. Check that longer text fits its box.
 
 Open the documents menu in Word or Sheet and choose **Templates** or press **Ctrl+Shift+N**. Word offers 19 templates and a blank document. Sheet offers [24 spreadsheet templates](#шаблоны-sheet) and a blank workbook. Search by title or column heading, then select a preview to create an editable copy. Use **Tools → Macros** to add a personal macro. Check the output range first to avoid replacing template formulas.
 
@@ -234,7 +234,7 @@ Open the documents menu in Word or Sheet and choose **Templates** or press **Ctr
 
 **List distinct prices.** With prices in A2 through A4, enter `=SORT(UNIQUE(A2:A4))` in an empty cell outside the table. Leave room for the results below. The list updates when prices change.
 
-In long decks, Show 2.1.55 prepares previews as you scroll. Slide numbers stay available throughout the deck. In animated presentations, you can choose the motion direction for slides and objects, including top to bottom.
+In long decks, Show 2.1.56 prepares previews as you scroll. Slide numbers stay available throughout the deck. In animated presentations, you can choose the motion direction for slides and objects, including top to bottom.
 
 To narrate a slide, choose **Insert → Audio and video → Add** and select an audio file. If the slide already contains a video, select it in the list and lower its volume so the narration is easy to hear. Choose **Apply** and check playback in the slide show.
 

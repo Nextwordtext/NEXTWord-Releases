@@ -8,27 +8,34 @@
 
 ## Скачать
 
-**[NEXTOffice Lite 2.1.55](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.55)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
+**[NEXTOffice Lite 2.1.56](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.56)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
 | Система | Новая установка | Обновление и прежний профиль |
 | --- | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.55/NEXTOffice-Lite-2.1.55-Setup-x64.exe) | [Update для 2.1.50–2.1.54, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.55/NEXTOffice-Lite-2.1.55-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.55/NEXTWord-Lite-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.55/NEXTOffice-Lite-2.1.55-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.55/NEXTOffice-Lite-2.1.55-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.55/NEXTWord-Lite-2.1.55-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.55/next-office-lite_2.1.55_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.55/NEXTOffice-Lite-2.1.55-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.55/next-office-lite_2.1.55_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.55/next-word-lite_2.1.55_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/NEXTOffice-Lite-2.1.56-Setup-x64.exe) | [Update для 2.1.50–2.1.55, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/NEXTOffice-Lite-2.1.56-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/NEXTOffice-Lite-2.1.56-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/NEXTOffice-Lite-2.1.56-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/NEXTWord-Lite-2.1.56-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/next-office-lite_2.1.56_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/NEXTOffice-Lite-2.1.56-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/next-office-lite_2.1.56_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/next-word-lite_2.1.56_amd64.deb) |
 
 Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели Word или Sheet. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». Пакеты DEB для Linux поддерживают автоматические обновления. При ручной установке сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
 ## Что нового
 
-### NEXTOffice Lite 2.1.55
+### NEXTOffice Lite 2.1.56
 
-### Что нового в NEXT AI
+### Сравнение правок NEXT AI в Word
 
-- **До 20 запросов в сутки на аккаунт** суммарно в Word, Sheet и Show. Остаток виден прямо в панели NEXT AI. Счётчик обновляется в 00:00 UTC.
-- **Повторная попытка после ошибки.** Если сервер отклонил оборванный или некорректный ответ, дневной остаток сохранится. Для протоколов встреч действует отдельный лимит. Доступ к обеим функциям зависит от общего бюджета сервера.
-- **Длинные документы в Word.** Команда «Оформить» запрашивает разметку и применяет её к исходному тексту. Для команды «Перевести» сервер проверяет наличие каждого фрагмента и собирает перевод по порядку. Перед принятием проверьте термины, имена и числа.
+Откройте текст в Word и выберите **NEXT AI → Оформить → Выполнить**. Перед принятием правки вы увидите две страницы рядом. Слева останется оригинал, справа появится предложение NEXT AI. Редактор выравнивает соответствующие абзацы, когда находит в них общий текст.
 
-Локальное редактирование доступно без аккаунта и подключения к интернету.
+| Пометка | Что она означает |
+| --- | --- |
+| Зелёный текст | Слова совпадают в обеих версиях |
+| Красное зачёркивание слева | Эти слова предложено убрать |
+| Красное подчёркивание справа | Эти слова предложено добавить |
+| Красная черта на полях | Изменилась структура текста, например абзац стал заголовком или пунктом списка |
+
+**Исправили ошибку со шрифтом.** Если документ начинался с заголовка, после нажатия «Принять» обычные абзацы могли стать крупными и жирными. Теперь заголовки сохраняют свой стиль, а основной текст остаётся обычного размера. Цветные пометки видны только при сравнении и в файл не попадают.
+
+Для Word, Sheet и Show доступно суммарно до 20 запросов NEXT AI в сутки на аккаунт. Остаток виден в панели и обновляется в 00:00 UTC. Если сервер отклонит неполный или некорректный ответ, дневной остаток сохранится. У протоколов встреч отдельный лимит. Доступ зависит и от общего бюджета сервера. Локальное редактирование доступно без аккаунта и интернета.
 
 ### NEXT AI в открытом документе
 
@@ -302,15 +309,22 @@
 
 NEXTOffice Lite brings Word, Sheet and Show together on Windows, macOS and Linux. Work offline without an account. To collaborate, share a copy from the editor and open Team to discuss changes, host a meeting and [prepare minutes in NEXTWord](INSTALL.md#meeting-minutes-in-team).
 
-### [NEXTOffice Lite 2.1.55](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.55)
+### [NEXTOffice Lite 2.1.56](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.56)
 
-### What’s new in NEXT AI
+### Compare NEXT AI edits side by side in Word
 
-- **Up to 20 requests per account per day** across Word, Sheet and Show. The panel shows how many requests remain. The allowance resets at 00:00 UTC.
-- **Retry after an error.** If the server rejects an incomplete or invalid response, it leaves your daily allowance unchanged. Meeting summaries have a separate limit. Both features share the server budget.
-- **Long documents in Word.** Format uses the original text and requests formatting instructions. Translate checks that every fragment has a result and restores the original order. Review names, terminology and numbers before accepting a translation.
+Open a document and choose **NEXT AI → Format → Run**. Before you accept, Word shows the original on the left and the suggested version on the right. Word aligns corresponding paragraphs when it finds matching text.
 
-Local editing works offline without an account.
+| Mark | Meaning |
+| --- | --- |
+| Green text | The words match in both versions |
+| Red strikethrough on the left | Suggested deletion |
+| Red underline on the right | Suggested addition |
+| Red line in the margin | A change in structure, such as a paragraph becoming a heading or list item |
+
+**Fixed a formatting issue.** When a document started with a heading, accepting an edit could make ordinary paragraphs large and bold. Headings now keep their style and body text stays at its regular size. Comparison marks appear only during review and stay out of the saved document.
+
+Word, Sheet and Show share up to 20 NEXT AI requests per account per day. The panel shows how many remain. The allowance resets at 00:00 UTC. Incomplete or invalid responses rejected by the server leave the allowance unchanged. Meeting summaries have a separate limit. Both features share the server budget. Local editing works offline without an account.
 
 ### NEXT AI in the open document
 
