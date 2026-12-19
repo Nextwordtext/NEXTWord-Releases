@@ -8,19 +8,31 @@
 
 ## Скачать
 
-**[NEXTOffice Lite 2.1.56](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.56)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
+**[NEXTOffice Lite 2.1.57](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.57)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
 | Система | Новая установка | Обновление и прежний профиль |
 | --- | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/NEXTOffice-Lite-2.1.56-Setup-x64.exe) | [Update для 2.1.50–2.1.55, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/NEXTOffice-Lite-2.1.56-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/NEXTWord-Lite-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/NEXTOffice-Lite-2.1.56-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/NEXTOffice-Lite-2.1.56-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/NEXTWord-Lite-2.1.56-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/next-office-lite_2.1.56_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/NEXTOffice-Lite-2.1.56-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/next-office-lite_2.1.56_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.56/next-word-lite_2.1.56_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/NEXTOffice-Lite-2.1.57-Setup-x64.exe) | [Update для 2.1.50–2.1.56, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/NEXTOffice-Lite-2.1.57-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/NEXTOffice-Lite-2.1.57-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/NEXTOffice-Lite-2.1.57-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/NEXTWord-Lite-2.1.57-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/next-office-lite_2.1.57_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/NEXTOffice-Lite-2.1.57-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/next-office-lite_2.1.57_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/next-word-lite_2.1.57_amd64.deb) |
 
 Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели Word или Sheet. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». Пакеты DEB для Linux поддерживают автоматические обновления. При ручной установке сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
 ## Что нового
 
-### NEXTOffice Lite 2.1.56
+### NEXTOffice Lite 2.1.57
+
+**В Word, Sheet и Show все форматы теперь в меню «Сохранить».** Откройте документ, нажмите **«Сохранить»** на левой панели, выберите формат, затем укажите имя файла и папку. Отдельную кнопку «Экспорт» убрали.
+
+| Редактор | Что выбрать |
+| --- | --- |
+| Word | В первой строке доступны **DOCX, PDF, ODT и TXT**. Ниже есть другие форматы и **ODT с паролем**. У открытого PDF свой вариант сохранения в PDF. |
+| Sheet | **XLSX** для всей книги с формулами. **CSV** или **TSV** для видимых значений активного листа. Для PDF откройте **«PDF и печать»**, проверьте страницы и нажмите **«Сохранить PDF»**. |
+| Show | **.nextshow** для продолжения работы, **PPTX** для PowerPoint. В том же меню доступны ODP, автономный HTML, PDF, изображения и видео. |
+
+**Ctrl+Shift+S** открывает выбор формата. **Ctrl+S** сохраняет документ в рабочем формате. На Mac используйте **⌘** вместо Ctrl. В Show сочетание **Ctrl+S** сохраняет проект .nextshow.
+
+В Windows исправили ошибку, из-за которой окно выбора файла могло оказаться за редактором. При сохранении PDF из Word сохраняется размер страницы, а в Show — пропорции слайда 16∶9. В macOS для создания PDF из Word и Show выберите сохранение в PDF в системном окне печати.
 
 ### Сравнение правок NEXT AI в Word
 
@@ -173,9 +185,9 @@
 
 ### Боковые панели
 
-**В Sheet** кнопки расположены так же, как в Word. На зелёной панели слева откройте **Next Drive**, **Аккаунт**, **Тему** или **Экспорт**. Экспорт доступен при открытой книге.
+**В Sheet** на зелёной панели слева находятся **Сохранить**, **Next Drive**, **Аккаунт** и **Тема**. Для сохранения книги откройте её и выберите **«Сохранить» → XLSX**.
 
-**В Show** переключатель темы и экспорт презентации находятся на оранжевой панели. Кнопки Next Drive и аккаунта из Show убраны. Чтобы пригласить коллег или проверить права, нажмите **«Предоставить доступ»** на ленте.
+**В Show** команда «Сохранить» и переключатель темы находятся на оранжевой панели. Кнопки Next Drive и аккаунта из Show убраны. Чтобы пригласить коллег или проверить права, нажмите **«Предоставить доступ»** на ленте.
 
 | Sheet · План продаж | Show · Стратегия роста |
 | --- | --- |
@@ -309,7 +321,19 @@
 
 NEXTOffice Lite brings Word, Sheet and Show together on Windows, macOS and Linux. Work offline without an account. To collaborate, share a copy from the editor and open Team to discuss changes, host a meeting and [prepare minutes in NEXTWord](INSTALL.md#meeting-minutes-in-team).
 
-### [NEXTOffice Lite 2.1.56](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.56)
+### [NEXTOffice Lite 2.1.57](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.57)
+
+**All file formats in Word, Sheet and Show are now under Save.** Open a document, select **Save** in the sidebar, choose a format, then choose a filename and folder. This replaces the separate Export button.
+
+| Editor | Which format to choose |
+| --- | --- |
+| Word | The first row offers **DOCX, PDF, ODT and TXT**. More formats and **password-protected ODT** are below. An open PDF has its own PDF-only menu. |
+| Sheet | Choose **XLSX** for the entire workbook with formulas. **CSV** and **TSV** save visible values from the active sheet. To create a PDF, choose **PDF and print**, review the pages and select **Save PDF**. |
+| Show | Choose **.nextshow** to continue editing or **PPTX** for PowerPoint. The same menu offers ODP, standalone HTML, PDF, images and video. |
+
+**Ctrl+Shift+S** opens the format menu. **Ctrl+S** saves in the working format. On Mac, use **⌘** instead of Ctrl. In Show, **Ctrl+S** saves a .nextshow project.
+
+On Windows, we fixed a problem that could hide the file dialog behind the editor. PDF files keep the page size set in Word and the 16∶9 slide proportions in Show. On macOS, use the system print dialog to save a PDF from Word or Show.
 
 ### Compare NEXT AI edits side by side in Word
 
@@ -430,7 +454,7 @@ In Word or Sheet, open **Next Drive → Organizations**, select a workspace and 
 
 **Sheet** fits phone numbers into narrow columns and expands rows for wrapped text on screen and in print. Text and number masks retain leading zeros. Sheet also handles more date, time and currency formats. Select **XLSX details** in the status bar to see which workbook features are preserved when you edit individual cells.
 
-**Navigation.** The Word and Sheet sidebars list **Next Drive**, **Account**, **Theme** and **Export** in the same order. To open a shared presentation, select it in Next Drive in Word or Sheet. It opens in Show, where the orange sidebar has Theme and Export. Use **Share** on the ribbon in any editor to share a copy or check access. A green globe marks a connected Team document. Only authorized users can open it.
+**Navigation.** The Word and Sheet sidebars list **Save**, **Next Drive**, **Account** and **Theme** in the same order. To open a shared presentation, select it in Next Drive in Word or Sheet. It opens in Show, where the orange sidebar has Save and Theme. Use **Share** on the ribbon in any editor to share a copy or check access. A green globe marks a connected Team document. Only authorized users can open it.
 
 **Windows sync.** Connect a drive letter or choose a local folder in Next Drive. Create a folder at the root of the virtual drive and it appears on the Next Drive home screen. Only you can access it until you add participants. Synced files include the full original, including hidden sheets and metadata. Wait for sync to finish and exit NEXTOffice from the tray before updating. On smaller screens, hover over an icon to see the command name.
 

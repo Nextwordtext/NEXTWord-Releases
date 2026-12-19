@@ -8,6 +8,8 @@
 
 В Word и Sheet откройте меню документов → **«Шаблоны»** или нажмите **Ctrl+Shift+N**. Откроется галерея активного редактора. Нажмите на миниатюру, чтобы создать отдельный документ.
 
+После заполнения шаблона нажмите **«Сохранить»**. Для дальнейшего редактирования выберите DOCX в Word, XLSX в Sheet или .nextshow в Show. Для отправки готовых страниц выберите PDF.
+
 ## Шаблоны Word
 
 В галерее 19 готовых шаблонов и пустой документ. В «Настройках шаблонов» можно закрепить часто используемые варианты, сохранить собственный шаблон и передать его коллегам.
@@ -22,7 +24,7 @@
 
 ## Шаблоны Sheet
 
-В NEXTSheet 2.1.56 доступны **24 шаблона** и пустая книга. На миниатюрах видны примеры данных. Поиск учитывает и названия столбцов. Например, запрос «выручка» найдёт «План продаж».
+В NEXTSheet 2.1.57 доступны **24 шаблона** и пустая книга. На миниатюрах видны примеры данных. Поиск учитывает и названия столбцов. Например, запрос «выручка» найдёт «План продаж».
 
 **Как проверить расчёт в шаблоне.** Выберите пустую ячейку и введите `=FORMULATEXT(C2)`, заменив C2 адресом ячейки с формулой. Рядом с результатом можно вывести саму формулу. В каталоге **Shift+F3** доступно 180 функций. [Примеры динамического списка цен и поиска по коду](INSTALL.md#как-проверить-таблицу-после-обновления)
 
@@ -83,7 +85,7 @@
 
 ## Готовые презентации
 
-Если нужен целый набор слайдов, начните с галереи тем. Для анимированной презентации можно настроить направление движения слайдов и объектов, в том числе сверху вниз. В длинных презентациях Show 2.1.56 подготавливает миниатюры по мере прокрутки. Номера слайдов доступны сразу. Каждый слайд можно изменить. Сохраните удачный вариант в «Мои модули», чтобы использовать его повторно.
+Если нужен целый набор слайдов, начните с галереи тем. Для анимированной презентации можно настроить направление движения слайдов и объектов, в том числе сверху вниз. В длинных презентациях Show 2.1.57 подготавливает миниатюры по мере прокрутки. Номера слайдов доступны сразу. Каждый слайд можно изменить. Сохраните удачный вариант в «Мои модули», чтобы использовать его повторно.
 
 Чтобы добавить голосовое пояснение к готовому слайду, откройте **«Вставка» → «Аудио и видео»** и нажмите **«Добавить»**. Если на слайде уже есть видео, выберите его в списке и уменьшите громкость, чтобы было слышно голос. Нажмите **«Применить»** и проверьте результат в режиме показа.
 
@@ -226,6 +228,8 @@
 
 Open the documents menu in Word or Sheet and choose **Templates** or press **Ctrl+Shift+N**. Word offers 19 templates and a blank document. Sheet offers [24 spreadsheet templates](#шаблоны-sheet) and a blank workbook. Search by title or column heading, then select a preview to create an editable copy. Use **Tools → Macros** to add a personal macro. Check the output range first to avoid replacing template formulas.
 
+After filling out a template, choose **Save**. Keep a DOCX in Word, an XLSX in Sheet or a .nextshow project in Show for future edits. Choose PDF to share finished pages.
+
 **Inspect a template calculation.** Enter `=FORMULATEXT(C2)` in an empty cell, replacing C2 with the address of a formula cell. The formula text appears alongside your calculation. Press **Shift+F3** to browse 180 functions. [Try a dynamic price list or a lookup by code](INSTALL.md#english).
 
 **Project schedule.** With a start date in A2 and an end date in B2, `=NETWORKDAYS(A2,B2)` counts working days, including both dates if they fall on workdays. Saturdays and Sundays are weekends by default. Discuss the dates in the [shared file chat](INSTALL.md#english).
@@ -234,7 +238,7 @@ Open the documents menu in Word or Sheet and choose **Templates** or press **Ctr
 
 **List distinct prices.** With prices in A2 through A4, enter `=SORT(UNIQUE(A2:A4))` in an empty cell outside the table. Leave room for the results below. The list updates when prices change.
 
-In long decks, Show 2.1.56 prepares previews as you scroll. Slide numbers stay available throughout the deck. In animated presentations, you can choose the motion direction for slides and objects, including top to bottom.
+In long decks, Show 2.1.57 prepares previews as you scroll. Slide numbers stay available throughout the deck. In animated presentations, you can choose the motion direction for slides and objects, including top to bottom.
 
 To narrate a slide, choose **Insert → Audio and video → Add** and select an audio file. If the slide already contains a video, select it in the list and lower its volume so the narration is easy to hear. Choose **Apply** and check playback in the slide show.
 
