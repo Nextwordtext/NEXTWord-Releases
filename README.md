@@ -8,19 +8,37 @@
 
 ## Скачать
 
-**[NEXTOffice Lite 2.1.53](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.53)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
+**[NEXTOffice Lite 2.1.54](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.54)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
 | Система | Новая установка | Обновление и прежний профиль |
 | --- | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/NEXTOffice-Lite-2.1.53-Setup-x64.exe) | [Update для 2.1.50–2.1.52, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/NEXTOffice-Lite-2.1.53-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/NEXTWord-Lite-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/NEXTOffice-Lite-2.1.53-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/NEXTOffice-Lite-2.1.53-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/NEXTWord-Lite-2.1.53-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/next-office-lite_2.1.53_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/NEXTOffice-Lite-2.1.53-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/next-office-lite_2.1.53_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/next-word-lite_2.1.53_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.54/NEXTOffice-Lite-2.1.54-Setup-x64.exe) | [Update для 2.1.50–2.1.53, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.54/NEXTOffice-Lite-2.1.54-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.54/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.54/NEXTOffice-Lite-2.1.54-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.54/NEXTOffice-Lite-2.1.54-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.54/NEXTWord-Lite-2.1.54-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.54/next-office-lite_2.1.54_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.54/NEXTOffice-Lite-2.1.54-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.54/next-office-lite_2.1.54_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.54/next-word-lite_2.1.54_amd64.deb) |
 
 Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели Word или Sheet. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». Пакеты DEB для Linux поддерживают автоматические обновления. При ручной установке сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
 ## Что нового
 
-### NEXTOffice Lite 2.1.53 · Протокол встречи в NEXTWord
+### NEXTOffice Lite 2.1.54
+
+### NEXT AI в открытом документе
+
+Откройте файл, войдите в **Next Drive** и нажмите **NEXT AI** на верхней панели. Введите свою команду или выберите пример и нажмите **«Выполнить»**. Предложенные изменения появятся прямо в документе.
+
+| Редактор | Что выделить | Пример команды |
+| --- | --- | --- |
+| **Word** | Абзац или весь текст | «Сократи письмо до трёх абзацев. Сохрани даты и имена» |
+| **Sheet** | Ячейку или диапазон | «Исправь опечатки в названиях. Сохрани порядок строк» |
+| **Show** | Текстовый блок или текущий слайд | «Сделай заголовок короче. Оставь число и единицу измерения» |
+
+Проверьте результат и выберите **«Принять»**, **«Уточнить»** или **«Отклонить»**. Принятую правку можно отменить. В меню **«⋯»** можно создать отдельный файл, например, превратить текст Word в план презентации.
+
+**Какие данные отправляются.** После запуска команды сервис Team передаёт задание и выбранные данные в DeepSeek. Без выделения в Word это весь доступный текст документа, в Show — текст текущего слайда без заметок докладчика. В Sheet передаются адреса и содержимое выделенных ячеек, включая формулы. Уберите личные и конфиденциальные сведения перед отправкой. Проверяйте факты и расчёты.
+
+В пилотном режиме доступно до трёх команд NEXT AI в сутки на аккаунт для всех трёх редакторов вместе. Счётчик обновляется в 00:00 UTC. Для протоколов встреч действует отдельный лимит. Доступ зависит также от общего бюджета сервера. Локальное редактирование доступно без аккаунта и интернета.
+
+### Протокол встречи в NEXTWord
 
 **От обсуждения к списку задач.** По расшифровке разговора в Team модель DeepSeek Flash готовит конспект на русском языке с решениями, задачами, сроками и открытыми вопросами.
 
@@ -278,7 +296,25 @@
 
 NEXTOffice Lite brings Word, Sheet and Show together on Windows, macOS and Linux. Work offline without an account. To collaborate, share a copy from the editor and open Team to discuss changes, host a meeting and [prepare minutes in NEXTWord](INSTALL.md#meeting-minutes-in-team).
 
-### [NEXTOffice Lite 2.1.53 · Meeting minutes in NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.53)
+### [NEXTOffice Lite 2.1.54](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.54)
+
+### NEXT AI in the open document
+
+Open a file, sign in to **Next Drive** and select **NEXT AI** on the ribbon. Type an instruction or choose an example, then select **Run**. Review the changes directly in your document.
+
+| Editor | Selection | Example instruction |
+| --- | --- | --- |
+| **Word** | A passage or the full text | “Shorten the letter to three paragraphs. Keep the dates and names.” |
+| **Sheet** | A cell or range | “Correct spelling in the labels. Keep the row order.” |
+| **Show** | A text box or the current slide | “Shorten the heading. Keep the number and its unit.” |
+
+Choose **Accept**, **Revise** or **Discard**. You can undo an accepted edit. Use **⋯** to create a separate file, such as a slide outline from a Word document.
+
+**What gets sent.** When you run an instruction, Team sends the task and selected content to DeepSeek. Without a selection, Word uses the full available document text and Show uses the current slide text without speaker notes. Sheet sends the selected addresses and cell contents, including formulas. Remove sensitive data before submitting. Check facts and calculations.
+
+The pilot allows up to three commands per account per day across all three editors. The counter resets at 00:00 UTC. Meeting summaries have a separate quota. Both features share a server budget. Local editing remains available offline without an account.
+
+### Meeting minutes in NEXTWord
 
 **Turn a Team conversation into editable minutes.** DeepSeek Flash drafts a summary in Russian with decisions, action items, deadlines and open questions.
 
