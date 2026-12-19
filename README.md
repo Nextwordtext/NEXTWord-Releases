@@ -8,25 +8,35 @@
 
 ## Скачать
 
-**[NEXTOffice Lite 2.1.51](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.51)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
+**[NEXTOffice Lite 2.1.52](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.52)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
 | Система | Новая установка | Обновление и прежний профиль |
 | --- | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTOffice-Lite-2.1.51-Setup-x64.exe) | [Update для 2.1.50, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTOffice-Lite-2.1.51-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTWord-Lite-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTOffice-Lite-2.1.51-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTOffice-Lite-2.1.51-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTWord-Lite-2.1.51-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/next-office-lite_2.1.51_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/NEXTOffice-Lite-2.1.51-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/next-office-lite_2.1.51_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.51/next-word-lite_2.1.51_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/NEXTOffice-Lite-2.1.52-Setup-x64.exe) | [Update для 2.1.50–2.1.51, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/NEXTOffice-Lite-2.1.52-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/NEXTOffice-Lite-2.1.52-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/NEXTOffice-Lite-2.1.52-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/NEXTWord-Lite-2.1.52-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/next-office-lite_2.1.52_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/NEXTOffice-Lite-2.1.52-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/next-office-lite_2.1.52_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/next-word-lite_2.1.52_amd64.deb) |
 
 Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели Word или Sheet. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». Пакеты DEB для Linux поддерживают автоматические обновления. При ручной установке сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
 ## Что нового
 
-### NEXTOffice Lite 2.1.51 · Встречи и напоминания в Team
+### NEXTOffice Lite 2.1.52 · Видеозвонки и автоматические напоминания в Team
 
-**Встречи по ссылке.** Войдите в Next Drive, откройте **Team** и нажмите значок ссылки на верхней панели. Вставьте полное приглашение и выберите **«Продолжить»**. Если приглашение пришло в чат Team, нажмите **«Открыть встречу»** прямо в сообщении. В обоих случаях вы сможете проверить камеру и микрофон до подключения, оставаясь в NEXTOffice.
+**Напоминания после запуска.** Работайте в Word, Sheet или Show. После входа в Next Drive и разблокировки ключей NEXTOffice сам загрузит календарь. Открывать вкладку Team при каждом запуске больше не нужно. В **Team → Напомнить** выберите «За 1 час», «За 15 минут» или оба варианта. Для напоминаний оставьте приложение запущенным.
 
-**Напоминания.** Нажмите **«Напомнить»** на боковой панели. Выберите «За 1 час», «За 15 минут» или оба варианта. После каждого запуска NEXTOffice один раз откройте Team, чтобы загрузить календарь. Затем можно вернуться к документу. Напоминания появляются в приложении, пока оно работает.
+**Видео во время разговора.** Когда вы открываете чат, смотрите список участников или переключаетесь между сеткой и докладчиком, Team сохраняет подключение к видеопотокам. Новые сообщения появляются без перерисовки всей переписки.
 
-**Окно Team.** Верхняя и боковая панели теперь совпадают по размеру с панелями редакторов. Название NEXTTeam оформлено в стиле NEXTWord, часть Team выделена серым. В Windows справа вверху появились кнопки сворачивания, разворачивания и закрытия окна. На Mac используются системные кнопки.
+**Размытие фона.** При лёгком и сильном размытии ореол вдоль волос стал менее заметным. Team обрабатывает фон отдельно и чаще уточняет контур при движении. Перед подключением сравните оба режима в поле **«Фон камеры»**. Во время звонка это же меню доступно по стрелке рядом с камерой.
+
+<details>
+
+<summary>Проверка видеозвонков в 2.1.52</summary>
+
+**Как проверяли.** В тесте с двумя участниками за 50 переключений панелей и раскладки число повторных подключений видео снизилось со 100 до 0. Основной поток интерфейса был занят 323 мс вместо 719 мс. Это медианы трёх прогонов в Edge на одном ПК с Windows. Результаты зависят от устройства.
+
+В отдельном десятиминутном звонке два клиента обменивались зашифрованным видео и звуком на одном ПК с виртуальными камерами и микрофонами. Восьмичасовую встречу со сменой состава от 2 до 15 человек проверяли в симуляции с ускоренными часами.
+
+</details>
 
 ### Чаты и встречи в Team
 
@@ -35,6 +45,7 @@
 - **Личная переписка.** В разделе **Чаты → Личные** выберите коллегу, с которым у вас есть общий файл или папка. Отправьте сообщение или стикер.
 - **Обсуждение документа.** В разделе **Чаты → Файлы** выберите документ. Переписку видят его участники.
 - **Встреча.** Выберите **«Новая встреча»** или **«Запланировать»**. Во время разговора можно свернуть Team в плавающее окно и продолжить работу в редакторе.
+- **Приглашение.** Вставьте полную ссылку через **«Войти по ссылке»** или выберите **«Открыть встречу»** в сообщении чата.
 
 **В комнате 15 мест**, включая подключённого организатора. Одной ссылки достаточно для всей группы. На запланированную встречу можно войти за 15 минут до начала и до её окончания. Если все места заняты, дождитесь выхода одного из участников.
 
@@ -255,13 +266,23 @@
 
 NEXTOffice Lite brings Word, Sheet and Show together on Windows, macOS and Linux. Work offline without an account. To collaborate, share a copy from the editor and open Team to discuss changes or host a meeting.
 
-### [NEXTOffice Lite 2.1.51 · Meetings and reminders in Team](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.51)
+### [NEXTOffice Lite 2.1.52 · Video calls and automatic reminders in Team](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.52)
 
-**Join from a link.** Sign in to Next Drive, open **Team** and select the link icon in the top bar. Paste the full invitation link and continue. If you received an invitation in a Team chat, open the meeting directly from the message. Either way, you can check your camera and microphone before joining, all within NEXTOffice.
+**Reminders at startup.** Start working in Word, Sheet or Show. Once you’re signed in to Next Drive and your keys are unlocked, NEXTOffice loads your calendar automatically. You no longer need to open Team after each launch. Select the bell in Team to set a reminder one hour before a meeting, 15 minutes before, or both. Keep NEXTOffice running to receive reminders.
 
-**Reminders.** Select the bell on the sidebar. Choose one hour before the meeting, 15 minutes before, or both. Open Team once each time you start NEXTOffice to load your calendar. You can then return to your document. Reminders appear inside the app while it is running.
+**Video during calls.** Team keeps video streams connected when you open the chat, check the participant list or switch between grid and speaker views. New messages appear without redrawing the conversation.
 
-**Team window.** The top bar and sidebar now match the editors in size. The NEXTTeam logo follows the NEXTWord design, with Team in gray. On Windows, you can minimize, maximize and close the window from the top right. On Mac, use the standard macOS window controls.
+**Background blur.** Light and strong blur now produce less of a halo around hair. Team processes the background separately and updates the outline more often as you move. Compare the two settings in the camera preview before joining, or use the arrow beside the camera button during a call.
+
+<details>
+
+<summary>Video call tests in 2.1.52</summary>
+
+**How we tested.** During 50 panel and layout changes in a two-person call, the number of video reattachments fell from 100 to zero. The interface’s main thread was busy for 323 ms, down from 719 ms. These are medians of three runs in Edge on one Windows PC. Results vary by device.
+
+In a separate ten-minute call, two clients exchanged encrypted audio and video locally using virtual microphones and cameras. We also simulated an eight-hour meeting with a test clock and a changing roster of 2 to 15 people.
+
+</details>
 
 ### Chats and meetings in Team
 
@@ -270,6 +291,7 @@ Discuss a document while it is open. Sign in to Next Drive and choose **Team** n
 - **Direct messages.** Open the personal chats tab and choose a colleague who shares a file or folder with you. Send a message or a sticker.
 - **Document discussions.** In the file chats tab, choose a shared document. Its participants can read the discussion.
 - **Meetings.** Start a meeting now or schedule one in the calendar. Switch to the floating call window to keep working in the editors.
+- **Invitations.** Select the link icon and paste the complete invitation link, or open the meeting directly from the chat message.
 
 **A meeting holds up to 15 people**, including the host when connected. You can send the same link to the whole group. Guests can join from 15 minutes before the scheduled start until the meeting ends. If the room is full, a seat opens as soon as someone leaves.
 
