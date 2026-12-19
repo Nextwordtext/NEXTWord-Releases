@@ -2,25 +2,37 @@
 
 **[Скачать последнюю версию](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest)** · [Что нового](#что-нового) · [Установка и обновления](INSTALL.md) · [Team](INSTALL.md#чаты-и-встречи-team) · [Организации](INSTALL.md#организации-в-next-drive) · [Шаблоны и макеты](MODULES.md) · [English](#english)
 
-В **Word** можно подготовить договор, в **Sheet** рассчитать стоимость проекта, а в **Show** собрать презентацию. Файлы открываются без регистрации и интернета на **Windows, macOS и Linux**. Для совместной работы нажмите **«Предоставить доступ»** в редакторе. Обсудить правки и провести встречу можно в **Team**.
+В **Word** можно подготовить договор, в **Sheet** рассчитать стоимость проекта, а в **Show** собрать презентацию. Файлы открываются без регистрации и интернета на **Windows, macOS и Linux**. Для совместной работы нажмите **«Предоставить доступ»** в редакторе. В **Team** можно обсудить правки, провести встречу и [подготовить протокол в NEXTWord](INSTALL.md#протокол-встречи-в-team).
 
 ![NEXTOffice · Документы, таблицы и презентации для стоматологов и ортодонтов](media/next-office.jpg)
 
 ## Скачать
 
-**[NEXTOffice Lite 2.1.52](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.52)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
+**[NEXTOffice Lite 2.1.53](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.53)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
 | Система | Новая установка | Обновление и прежний профиль |
 | --- | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/NEXTOffice-Lite-2.1.52-Setup-x64.exe) | [Update для 2.1.50–2.1.51, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/NEXTOffice-Lite-2.1.52-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/NEXTWord-Lite-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/NEXTOffice-Lite-2.1.52-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/NEXTOffice-Lite-2.1.52-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/NEXTWord-Lite-2.1.52-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/next-office-lite_2.1.52_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/NEXTOffice-Lite-2.1.52-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/next-office-lite_2.1.52_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.52/next-word-lite_2.1.52_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/NEXTOffice-Lite-2.1.53-Setup-x64.exe) | [Update для 2.1.50–2.1.52, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/NEXTOffice-Lite-2.1.53-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/NEXTOffice-Lite-2.1.53-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/NEXTOffice-Lite-2.1.53-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/NEXTWord-Lite-2.1.53-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/next-office-lite_2.1.53_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/NEXTOffice-Lite-2.1.53-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/next-office-lite_2.1.53_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.53/next-word-lite_2.1.53_amd64.deb) |
 
 Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели Word или Sheet. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». Пакеты DEB для Linux поддерживают автоматические обновления. При ручной установке сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
 ## Что нового
 
-### NEXTOffice Lite 2.1.52 · Видеозвонки и автоматические напоминания в Team
+### NEXTOffice Lite 2.1.53 · Протокол встречи в NEXTWord
+
+**От обсуждения к списку задач.** По расшифровке разговора в Team модель DeepSeek Flash готовит конспект на русском языке с решениями, задачами, сроками и открытыми вопросами.
+
+1. **На встрече.** Организатор выбирает **«Протокол» → «Запросить согласие»**. Расшифровка начнётся, когда согласятся все участники, включая гостей.
+2. **Перед отправкой.** Завершите звонок или остановите расшифровку. Проверьте текст, удалите лишние сведения, подтвердите отправку в DeepSeek и нажмите **«Создать резюме»**. Вместо расшифровки звонка можно вставить готовый текст.
+3. **В NEXTWord.** Когда звонок завершён и ответ готов, конспект сам откроется в отдельной вкладке «Протокол встречи» с датой. Сверьте имена и сроки, внесите правки и экспортируйте документ в DOCX. Другие вкладки останутся открытыми.
+
+На **Windows x64** при наличии GigaAM речь обрабатывается на компьютере организатора. Если GigaAM недоступен, в том числе на **macOS и Linux**, Team может предложить облачный режим. С согласия участников он передаёт фрагменты речи через сервер NEXTOffice в DeepSeek во время встречи. Для создания резюме вы отдельно подтверждаете отправку текста.
+
+[Как подготовить протокол, проверить лимит и сохранить расшифровку](INSTALL.md#протокол-встречи-в-team)
+
+### Видеозвонки и напоминания в Team
 
 **Напоминания после запуска.** Работайте в Word, Sheet или Show. После входа в Next Drive и разблокировки ключей NEXTOffice сам загрузит календарь. Открывать вкладку Team при каждом запуске больше не нужно. В **Team → Напомнить** выберите «За 1 час», «За 15 минут» или оба варианта. Для напоминаний оставьте приложение запущенным.
 
@@ -264,9 +276,21 @@
 
 **[Download the latest NEXTOffice Lite release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest)** · [Installation and updates](INSTALL.md#english) · [Template gallery](MODULES.md#english) · [Report an issue](https://github.com/Nextwordtext/NEXTWord-Releases/issues/new)
 
-NEXTOffice Lite brings Word, Sheet and Show together on Windows, macOS and Linux. Work offline without an account. To collaborate, share a copy from the editor and open Team to discuss changes or host a meeting.
+NEXTOffice Lite brings Word, Sheet and Show together on Windows, macOS and Linux. Work offline without an account. To collaborate, share a copy from the editor and open Team to discuss changes, host a meeting and [prepare minutes in NEXTWord](INSTALL.md#meeting-minutes-in-team).
 
-### [NEXTOffice Lite 2.1.52 · Video calls and automatic reminders in Team](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.52)
+### [NEXTOffice Lite 2.1.53 · Meeting minutes in NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.53)
+
+**Turn a Team conversation into editable minutes.** DeepSeek Flash drafts a summary in Russian with decisions, action items, deadlines and open questions.
+
+1. **During the call**, the organizer selects **Протокол** (Meeting minutes) and requests consent. Transcription starts once everyone agrees, including guests.
+2. **Before sending**, end the call or stop transcription. Check the text, remove sensitive details, confirm that you want to send it to DeepSeek and select **Создать резюме** (Create summary). You can also paste an existing transcript.
+3. **In NEXTWord**, the summary opens automatically in a separate, dated tab once the call has ended and the response is ready. Check names and deadlines, edit the text and export it as DOCX. Your other tabs stay open.
+
+On **Windows x64** with GigaAM available, speech recognition runs on the organizer’s computer. If GigaAM is unavailable, including on **macOS and Linux**, Team may offer cloud transcription. With everyone’s consent, this sends speech clips through the NEXTOffice server to DeepSeek during the call. Sending text for a summary requires a separate confirmation.
+
+[Preparing minutes, checking limits and saving the transcript](INSTALL.md#meeting-minutes-in-team)
+
+### Video calls and reminders in Team
 
 **Reminders at startup.** Start working in Word, Sheet or Show. Once you’re signed in to Next Drive and your keys are unlocked, NEXTOffice loads your calendar automatically. You no longer need to open Team after each launch. Select the bell in Team to set a reminder one hour before a meeting, 15 minutes before, or both. Keep NEXTOffice running to receive reminders.
 
