@@ -8,21 +8,27 @@
 
 ## Скачать
 
-**[NEXTOffice Lite 2.1.57](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.57)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
+**[NEXTOffice Lite 2.1.58](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.58)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
 | Система | Новая установка | Обновление и прежний профиль |
 | --- | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/NEXTOffice-Lite-2.1.57-Setup-x64.exe) | [Update для 2.1.50–2.1.56, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/NEXTOffice-Lite-2.1.57-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/NEXTWord-Lite-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/NEXTOffice-Lite-2.1.57-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/NEXTOffice-Lite-2.1.57-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/NEXTWord-Lite-2.1.57-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/next-office-lite_2.1.57_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/NEXTOffice-Lite-2.1.57-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/next-office-lite_2.1.57_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.57/next-word-lite_2.1.57_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.58/NEXTOffice-Lite-2.1.58-Setup-x64.exe) | [Update для 2.1.50–2.1.57, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.58/NEXTOffice-Lite-2.1.58-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.58/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.58/NEXTOffice-Lite-2.1.58-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.58/NEXTOffice-Lite-2.1.58-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.58/NEXTWord-Lite-2.1.58-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.58/next-office-lite_2.1.58_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.58/NEXTOffice-Lite-2.1.58-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.58/next-office-lite_2.1.58_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.58/next-word-lite_2.1.58_amd64.deb) |
 
 Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели Word или Sheet. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». Пакеты DEB для Linux поддерживают автоматические обновления. При ручной установке сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
 ## Что нового
 
-### NEXTOffice Lite 2.1.57
+### NEXTOffice Lite 2.1.58
 
-**В Word, Sheet и Show все форматы теперь в меню «Сохранить».** Откройте документ, нажмите **«Сохранить»** на левой панели, выберите формат, затем укажите имя файла и папку. Отдельную кнопку «Экспорт» убрали.
+**NEXT AI сохраняет черновик при изменении размера окна.** В Word, Sheet и Show можно начать писать команду, развернуть окно и продолжить с того же места. Панель остаётся открытой, а текст и выделение в поле ввода сохраняются.
+
+Изменение размера окна не отправляет команду и не расходует дневной лимит. Если вы уже нажали **«Выполнить»**, помощник продолжит ждать ответ. В Word можно развернуть окно и во время сравнения правок.
+
+### Сохранение файлов
+
+**В Word, Sheet и Show все форматы собраны в меню «Сохранить».** Откройте документ, нажмите **«Сохранить»** на левой панели, выберите формат, затем укажите имя файла и папку. Отдельную кнопку «Экспорт» убрали.
 
 | Редактор | Что выбрать |
 | --- | --- |
@@ -321,9 +327,15 @@
 
 NEXTOffice Lite brings Word, Sheet and Show together on Windows, macOS and Linux. Work offline without an account. To collaborate, share a copy from the editor and open Team to discuss changes, host a meeting and [prepare minutes in NEXTWord](INSTALL.md#meeting-minutes-in-team).
 
-### [NEXTOffice Lite 2.1.57](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.57)
+### [NEXTOffice Lite 2.1.58](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.58)
 
-**All file formats in Word, Sheet and Show are now under Save.** Open a document, select **Save** in the sidebar, choose a format, then choose a filename and folder. This replaces the separate Export button.
+**NEXT AI keeps your draft when you resize the window.** In Word, Sheet and Show, you can start typing a prompt, maximize the window and pick up where you left off. The panel stays open and keeps your text and selection.
+
+Resizing the window does not submit a request or use your daily allowance. If you already selected **Run**, NEXT AI keeps waiting for the result. In Word, you can also maximize the window while comparing edits.
+
+### Saving files
+
+**All file formats in Word, Sheet and Show are under Save.** Open a document, select **Save** in the sidebar, choose a format, then choose a filename and folder. This replaces the separate Export button.
 
 | Editor | Which format to choose |
 | --- | --- |
