@@ -8,23 +8,23 @@
 
 ## Скачать
 
-**[NEXTOffice Lite 2.1.59](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.59)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
+**[NEXTOffice Lite 2.1.60](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.60)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
 | Система | Новая установка | Обновление и прежний профиль |
 | --- | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.59/NEXTOffice-Lite-2.1.59-Setup-x64.exe) | [Update для 2.1.50–2.1.58, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.59/NEXTOffice-Lite-2.1.59-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.59/NEXTWord-Lite-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.59/NEXTOffice-Lite-2.1.59-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.59/NEXTOffice-Lite-2.1.59-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.59/NEXTWord-Lite-2.1.59-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.59/next-office-lite_2.1.59_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.59/NEXTOffice-Lite-2.1.59-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.59/next-office-lite_2.1.59_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.59/next-word-lite_2.1.59_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.60/NEXTOffice-Lite-2.1.60-Setup-x64.exe) | [Update для 2.1.50–2.1.59, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.60/NEXTOffice-Lite-2.1.60-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.60/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.60/NEXTOffice-Lite-2.1.60-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.60/NEXTOffice-Lite-2.1.60-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.60/NEXTWord-Lite-2.1.60-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.60/next-office-lite_2.1.60_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.60/NEXTOffice-Lite-2.1.60-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.60/next-office-lite_2.1.60_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.60/next-word-lite_2.1.60_amd64.deb) |
 
 Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели Word или Sheet. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». Пакеты DEB для Linux поддерживают автоматические обновления. При ручной установке сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
 ## Что нового
 
-### NEXTOffice Lite 2.1.59
+### NEXTOffice Lite 2.1.60
 
-**Исправили печать многостраничных DOCX и PDF.** В окне принтера вместо документа мог появиться пустой лист. Теперь NEXTOffice ждёт, пока подготовятся все страницы, шрифты и изображения. Если открыть печать во время разметки, повторно нажимать кнопку не нужно.
+**Предпросмотр в Windows больше не пропадает при смене масштаба или размера бумаги.** Приложение сохраняет подготовленные страницы до закрытия окна печати. Если при подготовке документа не удалось получить содержимое, NEXTOffice повторяет попытку и при неудаче показывает сообщение об ошибке.
 
-- **Word и PDF.** В печатном виде Word использует уже подготовленные страницы документа. Для PDF уменьшили объём временных данных при подготовке изображений.
+- **Word.** Исправили списки DOCX. Номера и маркеры больше не перекрывают первые буквы, а после вложенного списка продолжается основная нумерация. В печатном виде убрали лишние пустые абзацы в конце документа.
 - **Sheet.** Выберите весь лист или диапазон, укажите ориентацию и проверьте результат в предпросмотре. В этом окне можно нажать **Ctrl+P**, чтобы перейти к системной печати.
 - **Show.** В открытой презентации нажмите **Ctrl+P** или **⌘P** на Mac. Каждый слайд займёт отдельную страницу.
 
@@ -335,11 +335,11 @@
 
 NEXTOffice Lite brings Word, Sheet and Show together on Windows, macOS and Linux. Work offline without an account. To collaborate, share a copy from the editor and open Team to discuss changes, host a meeting and [prepare minutes in NEXTWord](INSTALL.md#meeting-minutes-in-team).
 
-### [NEXTOffice Lite 2.1.59](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.59)
+### [NEXTOffice Lite 2.1.60](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.60)
 
-**Fixed blank print previews for multi-page DOCX and PDF files.** NEXTOffice waits for pages, fonts and images to load before opening the print dialog. If you start printing during pagination, you only need to press Print once.
+**Changing paper size or scale no longer clears the Windows print preview.** NEXTOffice keeps the prepared pages until the print dialog closes. If the initial layout produces no content, the app retries and reports an error if the page is still empty.
 
-- **Word and PDF.** In print view, Word reuses the pages you see on screen. PDF printing uses less temporary data when preparing page images.
+- **Word.** DOCX list numbers and bullets no longer overlap the first letter. Numbering resumes after a nested list. Print view also trims extra empty paragraphs at the end of the document.
 - **Sheet.** Preview the whole sheet or a selected range and check the orientation. Press **Ctrl+P** in the preview to open the system print dialog.
 - **Show.** Press **Ctrl+P** or **⌘P** on Mac in an open presentation to print one slide per page.
 
