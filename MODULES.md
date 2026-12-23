@@ -4,7 +4,9 @@
 
 [Word](#шаблоны-word) · [Sheet](#шаблоны-sheet) · [Медицинские презентации](#медицинские-презентации) · [124 макета Show](#124-макета-слайдов) · [Готовые презентации](#готовые-презентации)
 
-**Оформление шаблона в 2.1.62.** Откройте вкладку «Главная». Выделите текст в Word, диапазон в Sheet или текстовый блок в Show. Шрифт, размер, цвет и выравнивание расположены сразу после значка принтера.
+**Оформление шаблона в 2.1.63.** Откройте вкладку «Главная». Выделите текст в Word, диапазон в Sheet или текстовый блок в Show. Шрифт, размер, цвет и выравнивание расположены сразу после значка принтера.
+
+**Бланки DOCX.** Откройте файл и заполните таблицу прямо на странице. Если строка занимает несколько листов, номер следующей страницы появится на левом поле. Для проверки ширины альбомного бланка перед печатью нажмите «Страницы».
 
 **Печать из шаблона.** Нажмите значок принтера или воспользуйтесь сочетанием **Ctrl+P** (**⌘P** на Mac). В Word проверьте разбиение на страницы и нумерацию после вложенных списков. В Sheet выберите область печати. В Show каждый слайд печатается на отдельной странице. Синие элементы управления обозначают Word и PDF, зелёные — Sheet, оранжевые — Show. Чтобы рассмотреть детали, увеличьте масштаб предпросмотра. Размер отпечатка останется прежним.
 
@@ -30,7 +32,7 @@
 
 ## Шаблоны Sheet
 
-В NEXTSheet 2.1.62 доступны **24 шаблона** и пустая книга. На миниатюрах видны примеры данных. Поиск учитывает и названия столбцов. Например, запрос «выручка» найдёт «План продаж».
+В NEXTSheet 2.1.63 доступны **24 шаблона** и пустая книга. На миниатюрах видны примеры данных. Поиск учитывает и названия столбцов. Например, запрос «выручка» найдёт «План продаж».
 
 **Как проверить расчёт в шаблоне.** Выберите пустую ячейку и введите `=FORMULATEXT(C2)`, заменив C2 адресом ячейки с формулой. Рядом с результатом можно вывести саму формулу. В каталоге **Shift+F3** доступно 180 функций. [Примеры динамического списка цен и поиска по коду](INSTALL.md#как-проверить-таблицу-после-обновления)
 
@@ -91,7 +93,7 @@
 
 ## Готовые презентации
 
-Если нужен целый набор слайдов, начните с галереи тем. Для анимированной презентации можно настроить направление движения слайдов и объектов, в том числе сверху вниз. В длинных презентациях Show 2.1.62 подготавливает миниатюры по мере прокрутки. Номера слайдов доступны сразу. Каждый слайд можно изменить. Сохраните удачный вариант в «Мои модули», чтобы использовать его повторно.
+Если нужен целый набор слайдов, начните с галереи тем. Для анимированной презентации можно настроить направление движения слайдов и объектов, в том числе сверху вниз. В длинных презентациях Show 2.1.63 подготавливает миниатюры по мере прокрутки. Номера слайдов доступны сразу. Каждый слайд можно изменить. Сохраните удачный вариант в «Мои модули», чтобы использовать его повторно.
 
 Чтобы добавить голосовое пояснение к готовому слайду, откройте **«Вставка» → «Аудио и видео»** и нажмите **«Добавить»**. Если на слайде уже есть видео, выберите его в списке и уменьшите громкость, чтобы было слышно голос. Нажмите **«Применить»** и проверьте результат в режиме показа.
 
@@ -230,7 +232,9 @@
 
 ## English
 
-**Formatting a template in 2.1.62.** Open the Home tab. Select text in Word, cells in Sheet or a text box in Show. Font, size, color and alignment follow the printer icon.
+**DOCX forms.** Open the file and fill in the table directly on the page. If a row spans several pages, look for the next page number in the left margin. Select Pages to check the width of a landscape form before printing.
+
+**Formatting a template in 2.1.63.** Open the Home tab. Select text in Word, cells in Sheet or a text box in Show. Font, size, color and alignment follow the printer icon.
 
 **Printing from a template.** Click the printer icon or press **Ctrl+P** or **⌘P** on Mac. In Word, check page breaks and numbering after nested lists. In Sheet, select the print range. Show prints one slide per page. Print controls are blue for Word and PDF, green for Sheet and orange for Show. Zoom in to inspect details without changing the printed size.
 
@@ -250,7 +254,7 @@ After filling out a template, choose **Save**. Keep a DOCX in Word, an XLSX in S
 
 **List distinct prices.** With prices in A2 through A4, enter `=SORT(UNIQUE(A2:A4))` in an empty cell outside the table. Leave room for the results below. The list updates when prices change.
 
-In long decks, Show 2.1.62 prepares previews as you scroll. Slide numbers stay available throughout the deck. In animated presentations, you can choose the motion direction for slides and objects, including top to bottom.
+In long decks, Show 2.1.63 prepares previews as you scroll. Slide numbers stay available throughout the deck. In animated presentations, you can choose the motion direction for slides and objects, including top to bottom.
 
 To narrate a slide, choose **Insert → Audio and video → Add** and select an audio file. If the slide already contains a video, select it in the list and lower its volume so the narration is easy to hear. Choose **Apply** and check playback in the slide show.
 

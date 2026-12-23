@@ -8,19 +8,27 @@
 
 ## Скачать
 
-**[NEXTOffice Lite 2.1.62](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.62)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
+**[NEXTOffice Lite 2.1.63](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.63)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
 | Система | Новая установка | Обновление и прежний профиль |
 | --- | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.62/NEXTOffice-Lite-2.1.62-Setup-x64.exe) | [Update для 2.1.50–2.1.61, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.62/NEXTOffice-Lite-2.1.62-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.62/NEXTWord-Lite-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.62/NEXTOffice-Lite-2.1.62-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.62/NEXTOffice-Lite-2.1.62-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.62/NEXTWord-Lite-2.1.62-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.62/next-office-lite_2.1.62_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.62/NEXTOffice-Lite-2.1.62-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.62/next-office-lite_2.1.62_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.62/next-word-lite_2.1.62_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/NEXTOffice-Lite-2.1.63-Setup-x64.exe) | [Update для 2.1.50–2.1.62, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/NEXTOffice-Lite-2.1.63-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/NEXTOffice-Lite-2.1.63-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/NEXTOffice-Lite-2.1.63-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/NEXTWord-Lite-2.1.63-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/next-office-lite_2.1.63_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/NEXTOffice-Lite-2.1.63-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/next-office-lite_2.1.63_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/next-word-lite_2.1.63_amd64.deb) |
 
 Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели Word или Sheet. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». Пакеты DEB для Linux поддерживают автоматические обновления. При ручной установке сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
 ## Что нового
 
-### NEXTOffice Lite 2.1.62
+### NEXTOffice Lite 2.1.63
+
+**Документы Word сразу открываются для редактирования.** Дважды щёлкните DOCX в Проводнике. Даже если на экране открыт Team, приложение переключится в Word. При повторном открытии того же файла вы вернётесь к своей вкладке с текущими правками.
+
+- **Страницы.** Word учитывает размер листа, поля и альбомную ориентацию из DOCX. Исправили обработку отдельного разрыва страницы после таблицы. Для проверки разметки нажмите «Страницы» над документом.
+- **Длинные таблицы.** Если строка переходит на другой лист, номер следующей страницы виден на поле слева. Разделитель больше не закрывает текст. У списков внутри ячеек появился отступ от границы.
+- **Печать.** Нажмите **Ctrl+P** или **⌘P** на Mac. В окне печати NEXTWord, NEXTSheet и NEXTShow кнопки расположены одинаково. Название файла и цвет редактора помогают проверить, что вы отправляете на печать.
+
+### Общая панель инструментов
 
 **На вкладке «Главная» в Word, Sheet и Show основные команды теперь на одних и тех же местах.** Слева идут отмена, повтор, поиск и печать. Рядом можно выбрать шрифт, размер в пунктах, начертание, цвет и один из четырёх вариантов выравнивания.
 
@@ -346,7 +354,15 @@
 
 NEXTOffice Lite brings Word, Sheet and Show together on Windows, macOS and Linux. Work offline without an account. To collaborate, share a copy from the editor and open Team to discuss changes, host a meeting and [prepare minutes in NEXTWord](INSTALL.md#meeting-minutes-in-team).
 
-### [NEXTOffice Lite 2.1.62](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.62)
+### [NEXTOffice Lite 2.1.63](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.63)
+
+**Word documents open ready to edit.** Double-click a DOCX file in Windows File Explorer to switch to Word, even when Team is on screen. Opening the same file again returns you to the existing tab with your edits intact.
+
+- **Pages.** Word uses the paper size, margins and landscape orientation from the DOCX file. We fixed a case where a manual page break after a table was ignored. Select Pages above the document to check the layout.
+- **Long tables.** When a row continues on another page, the new page number appears in the left margin so the text stays visible. Bullets are inset from cell borders.
+- **Printing.** Press **Ctrl+P** or **⌘P** on Mac. NEXTWord, NEXTSheet and NEXTShow use the same button layout in the print window. Check the file name and the editor color before printing.
+
+### Shared toolbar
 
 **Word, Sheet and Show now share the same layout on the Home tab.** Undo, Redo, Find and Print come first. Next to them you can choose a font, size in points, emphasis, color and one of four alignment options.
 
