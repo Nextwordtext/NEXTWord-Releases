@@ -8,19 +8,31 @@
 
 ## Скачать
 
-**[NEXTOffice Lite 2.1.63](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.63)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
+**[NEXTOffice Lite 2.1.70](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.70)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
 | Система | Новая установка | Обновление и прежний профиль |
 | --- | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/NEXTOffice-Lite-2.1.63-Setup-x64.exe) | [Update для 2.1.50–2.1.62, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/NEXTOffice-Lite-2.1.63-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/NEXTWord-Lite-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/NEXTOffice-Lite-2.1.63-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/NEXTOffice-Lite-2.1.63-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/NEXTWord-Lite-2.1.63-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/next-office-lite_2.1.63_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/NEXTOffice-Lite-2.1.63-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/next-office-lite_2.1.63_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.63/next-word-lite_2.1.63_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/NEXTOffice-Lite-2.1.70-Setup-x64.exe) | [Update для 2.1.50–2.1.63, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/NEXTOffice-Lite-2.1.70-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/NEXTOffice-Lite-2.1.70-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/NEXTOffice-Lite-2.1.70-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/NEXTWord-Lite-2.1.70-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/next-office-lite_2.1.70_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/NEXTOffice-Lite-2.1.70-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/next-office-lite_2.1.70_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/next-word-lite_2.1.70_amd64.deb) |
 
 Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели Word или Sheet. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». Пакеты DEB для Linux поддерживают автоматические обновления. При ручной установке сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
 ## Что нового
 
-### NEXTOffice Lite 2.1.63
+### NEXTOffice Lite 2.1.70
+
+В **Word, Sheet и Show** откройте **NEXT AI → ⚙**. Здесь можно выбрать обработку на компьютере, назначить язык и стиль ответа. Запоминание между запусками включается отдельно. Нажмите **«Голос»**, чтобы надиктовать задание и проверить его перед запуском.
+
+- **Документы и PDF.** Выберите несколько источников, сравните условия двух договоров и перейдите по ссылке к конкретному фрагменту. Перенесите таблицу со страницы PDF в Sheet.
+- **Аналитика Sheet.** Сравните продажи за два периода, поменяйте параметры сценария или повторите сохранённые шаги на другой совместимой книге.
+- **Дизайнер Show.** Соберите презентацию по выбранным материалам, разделите перегруженные слайды и сохраните редактируемые объекты в PPTX.
+- **Next Drive и Team.** Найдите ответ по доступным документам организации. По материалам встречи подготовьте протокол, таблицу поручений и слайды. При создании общей копии XLSX скрытые значения не передаются получателям.
+- **Обновления.** В автоматическом режиме готовый пакет устанавливается при безопасном простое. При открытом окне приложение предупредит о перезапуске.
+
+[Настройка NEXT AI и обновлений](INSTALL.md#персональный-помощник-next-ai) · [Примеры повторяемых команд](MODULES.md#команды-next-ai) · [Описание выпуска](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.70)
+
+### Открытие документов Word
 
 **Документы Word сразу открываются для редактирования.** Дважды щёлкните DOCX в Проводнике. Даже если на экране открыт Team, приложение переключится в Word. При повторном открытии того же файла вы вернётесь к своей вкладке с текущими правками.
 
@@ -80,7 +92,7 @@
 
 **Исправили ошибку со шрифтом.** Если документ начинался с заголовка, после нажатия «Принять» обычные абзацы могли стать крупными и жирными. Теперь заголовки сохраняют свой стиль, а основной текст остаётся обычного размера. Цветные пометки видны только при сравнении и в файл не попадают.
 
-Для Word, Sheet и Show доступно суммарно до 20 запросов NEXT AI в сутки на аккаунт. Остаток виден в панели и обновляется в 00:00 UTC. Если сервер отклонит неполный или некорректный ответ, дневной остаток сохранится. У протоколов встреч отдельный лимит. Доступ зависит и от общего бюджета сервера. Локальное редактирование доступно без аккаунта и интернета.
+Для Word, Sheet и Show доступно суммарно до 20 облачных запросов NEXT AI в сутки на аккаунт. Остаток виден в панели и обновляется в 00:00 UTC. Если сервер отклонит неполный или некорректный ответ, дневной остаток сохранится. У протоколов встреч отдельный лимит. Доступ зависит и от общего бюджета сервера. Локальное редактирование доступно без аккаунта и интернета.
 
 ### NEXT AI в открытом документе
 
@@ -94,7 +106,7 @@
 
 Проверьте результат и выберите **«Принять»**, **«Уточнить»** или **«Отклонить»**. Принятую правку можно отменить. В меню **«⋯»** можно создать отдельный файл, например, превратить текст Word в план презентации.
 
-**Какие данные отправляются.** После запуска команды сервис Team передаёт задание и выбранные данные в DeepSeek. Без выделения в Word это весь доступный текст документа, в Show — текст текущего слайда без заметок докладчика. В Sheet передаются адреса и содержимое выделенных ячеек, включая формулы. Уберите личные и конфиденциальные сведения перед отправкой. Проверяйте факты и расчёты.
+**Какие данные отправляются.** В облачном режиме Team передаёт задание и выбранные данные в DeepSeek. Встроенные операции выполняются на компьютере. Конфиденциальный режим запрещает сетевые запросы помощника. Синхронизация Drive настраивается отдельно. Без выделения в Word это весь доступный текст документа, в Show — текст текущего слайда без заметок докладчика. В Sheet передаются адреса и содержимое выделенных ячеек, включая формулы. Уберите личные и конфиденциальные сведения перед отправкой. Проверяйте факты и расчёты.
 
 ### Протокол встречи в NEXTWord
 
@@ -354,7 +366,15 @@
 
 NEXTOffice Lite brings Word, Sheet and Show together on Windows, macOS and Linux. Work offline without an account. To collaborate, share a copy from the editor and open Team to discuss changes, host a meeting and [prepare minutes in NEXTWord](INSTALL.md#meeting-minutes-in-team).
 
-### [NEXTOffice Lite 2.1.63](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.63)
+### [NEXTOffice Lite 2.1.70](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.70)
+
+Open **NEXT AI → ⚙** in Word, Sheet or Show to choose how to process a task. Saving preferences between sessions is optional. You can dictate a command and check the transcription before running it.
+
+Compare documents and trace citations, extract PDF tables, run scenarios in Sheet and design editable slides in Show. Search authorized Next Drive folders and turn meeting materials into minutes, an assignment tracker and slides. Shared XLSX copies omit hidden values. Automatic updates can now install during safe idle periods.
+
+[Assistant settings and updates](INSTALL.md#personal-assistant) · [Reusable commands](MODULES.md#next-ai-commands)
+
+### Opening Word documents
 
 **Word documents open ready to edit.** Double-click a DOCX file in Windows File Explorer to switch to Word, even when Team is on screen. Opening the same file again returns you to the existing tab with your edits intact.
 
@@ -428,7 +448,7 @@ Open a file, sign in to **Next Drive** and select **NEXT AI** on the ribbon. Typ
 
 Choose **Accept**, **Revise** or **Discard**. You can undo an accepted edit. Use **⋯** to create a separate file, such as a slide outline from a Word document.
 
-**What gets sent.** When you run an instruction, Team sends the task and selected content to DeepSeek. Without a selection, Word uses the full available document text and Show uses the current slide text without speaker notes. Sheet sends the selected addresses and cell contents, including formulas. Remove sensitive data before submitting. Check facts and calculations.
+**What gets sent.** For cloud tasks, Team sends the instruction and selected content to DeepSeek. Built-in actions run on your device. Confidential mode blocks assistant network requests. Drive sync is independent. Without a selection, Word uses the full available document text and Show uses the current slide text without speaker notes. Sheet sends the selected addresses and cell contents, including formulas. Remove sensitive data before submitting. Check facts and calculations.
 
 ### Meeting minutes in NEXTWord
 
