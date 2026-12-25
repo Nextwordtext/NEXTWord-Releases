@@ -8,21 +8,23 @@
 
 ## Скачать
 
-**[NEXTOffice Lite 2.1.70](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.70)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
+**[NEXTOffice Lite 2.1.71](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.71)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
 | Система | Новая установка | Обновление и прежний профиль |
 | --- | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/NEXTOffice-Lite-2.1.70-Setup-x64.exe) | [Update для 2.1.50–2.1.63, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/NEXTOffice-Lite-2.1.70-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/NEXTWord-Lite-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/NEXTOffice-Lite-2.1.70-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/NEXTOffice-Lite-2.1.70-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/NEXTWord-Lite-2.1.70-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/next-office-lite_2.1.70_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/NEXTOffice-Lite-2.1.70-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/next-office-lite_2.1.70_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.70/next-word-lite_2.1.70_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTOffice-Lite-2.1.71-Setup-x64.exe) | [Update для 2.1.50–2.1.63, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTOffice-Lite-2.1.71-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTOffice-Lite-2.1.71-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTOffice-Lite-2.1.71-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTWord-Lite-2.1.71-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/next-office-lite_2.1.71_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTOffice-Lite-2.1.71-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/next-office-lite_2.1.71_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/next-word-lite_2.1.71_amd64.deb) |
 
 Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели Word или Sheet. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». Пакеты DEB для Linux поддерживают автоматические обновления. При ручной установке сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
 ## Что нового
 
-### NEXTOffice Lite 2.1.70
+### NEXTOffice Lite 2.1.71
 
-В **Word, Sheet и Show** откройте **NEXT AI → ⚙**. Здесь можно выбрать обработку на компьютере, назначить язык и стиль ответа. Запоминание между запусками включается отдельно. Нажмите **«Голос»**, чтобы надиктовать задание и проверить его перед запуском.
+В **Word, Sheet и Show** помощник NEXT AI открывается одной строкой. Выделите нужную часть файла и задайте вопрос или опишите правку. Вопрос даёт совет, команда показывает изменения в редакторе, а для большой переработки помощник сначала предложит план. Уточните результат, сравните его с оригиналом и нажмите **«Принять»**.
+
+Под **«＋»** доступны команды и история, источники, голосовой ввод, аналитика Sheet и дизайнер Show. Под строкой указаны область запроса и режим обработки. Нажмите на режим, чтобы изменить настройки.
 
 - **Документы и PDF.** Выберите несколько источников, сравните условия двух договоров и перейдите по ссылке к конкретному фрагменту. Перенесите таблицу со страницы PDF в Sheet.
 - **Аналитика Sheet.** Сравните продажи за два периода, поменяйте параметры сценария или повторите сохранённые шаги на другой совместимой книге.
@@ -30,7 +32,7 @@
 - **Next Drive и Team.** Найдите ответ по доступным документам организации. По материалам встречи подготовьте протокол, таблицу поручений и слайды. При создании общей копии XLSX скрытые значения не передаются получателям.
 - **Обновления.** В автоматическом режиме готовый пакет устанавливается при безопасном простое. При открытом окне приложение предупредит о перезапуске.
 
-[Настройка NEXT AI и обновлений](INSTALL.md#персональный-помощник-next-ai) · [Примеры повторяемых команд](MODULES.md#команды-next-ai) · [Описание выпуска](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.70)
+[Настройка NEXT AI и обновлений](INSTALL.md#персональный-помощник-next-ai) · [Примеры повторяемых команд](MODULES.md#команды-next-ai) · [Описание выпуска](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.71)
 
 ### Открытие документов Word
 
@@ -63,7 +65,7 @@
 
 **NEXT AI сохраняет черновик при изменении размера окна.** В Word, Sheet и Show можно начать писать команду, развернуть окно и продолжить с того же места. Панель остаётся открытой, а текст и выделение в поле ввода сохраняются.
 
-Изменение размера окна не отправляет команду и не расходует дневной лимит. Если вы уже нажали **«Выполнить»**, помощник продолжит ждать ответ. В Word можно развернуть окно и во время сравнения правок.
+Изменение размера окна не отправляет команду и не расходует дневной лимит. Если вы уже нажали стрелку отправки, помощник продолжит ждать ответ. В Word можно развернуть окно и во время сравнения правок.
 
 ### Сохранение файлов
 
@@ -81,7 +83,7 @@
 
 ### Сравнение правок NEXT AI в Word
 
-Откройте текст в Word и выберите **NEXT AI → Оформить → Выполнить**. Перед принятием правки вы увидите две страницы рядом. Слева останется оригинал, справа появится предложение NEXT AI. Редактор выравнивает соответствующие абзацы, когда находит в них общий текст.
+В Word откройте **NEXT AI → ＋ → Оформить** и нажмите **Enter**. Предпросмотр появится на странице. Нажмите **«Сравнить»**, чтобы увидеть оригинал слева и предложение справа.
 
 | Пометка | Что она означает |
 | --- | --- |
@@ -96,7 +98,7 @@
 
 ### NEXT AI в открытом документе
 
-Откройте файл, войдите в **Next Drive** и нажмите **NEXT AI** на верхней панели. Введите свою команду или выберите пример и нажмите **«Выполнить»**. Предложенные изменения появятся прямо в документе.
+Нажмите **NEXT AI** в открытом файле. Напишите команду или выберите пример под **«＋»**. Нажмите стрелку отправки и проверьте результат в редакторе. Для облачных команд войдите в Next Drive.
 
 | Редактор | Что выделить | Пример команды |
 | --- | --- | --- |
@@ -366,9 +368,11 @@
 
 NEXTOffice Lite brings Word, Sheet and Show together on Windows, macOS and Linux. Work offline without an account. To collaborate, share a copy from the editor and open Team to discuss changes, host a meeting and [prepare minutes in NEXTWord](INSTALL.md#meeting-minutes-in-team).
 
-### [NEXTOffice Lite 2.1.70](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.70)
+### [NEXTOffice Lite 2.1.71](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.71)
 
-Open **NEXT AI → ⚙** in Word, Sheet or Show to choose how to process a task. Saving preferences between sessions is optional. You can dictate a command and check the transcription before running it.
+In **Word, Sheet and Show**, open NEXT AI and type a question or describe an edit. Questions get advice. Edits appear in the editor for review. Larger revisions can start with a short plan. Refine the suggestion, compare it with the original and select **Accept** to commit.
+
+Use **＋** for commands and history, sources, dictation, Sheet analytics and Show designer. Check the scope and processing mode below the prompt. Select the mode to change settings.
 
 Compare documents and trace citations, extract PDF tables, run scenarios in Sheet and design editable slides in Show. Search authorized Next Drive folders and turn meeting materials into minutes, an assignment tracker and slides. Shared XLSX copies omit hidden values. Automatic updates can now install during safe idle periods.
 
@@ -405,7 +409,7 @@ In narrow windows, some labels collapse to icons and tools move to a second row.
 
 **NEXT AI keeps your draft when you resize the window.** In Word, Sheet and Show, you can start typing a prompt, maximize the window and pick up where you left off. The panel stays open and keeps your text and selection.
 
-Resizing the window does not submit a request or use your daily allowance. If you already selected **Run**, NEXT AI keeps waiting for the result. In Word, you can also maximize the window while comparing edits.
+Resizing the window does not submit a request or use your daily allowance. If you already selected the send arrow, NEXT AI keeps waiting for the result. In Word, you can also maximize the window while comparing edits.
 
 ### Saving files
 
@@ -423,7 +427,7 @@ On Windows, we fixed a problem that could hide the file dialog behind the editor
 
 ### Compare NEXT AI edits side by side in Word
 
-Open a document and choose **NEXT AI → Format → Run**. Before you accept, Word shows the original on the left and the suggested version on the right. Word aligns corresponding paragraphs when it finds matching text.
+Select **NEXT AI → ＋ → Format** in Word and press **Enter**. Review the suggestion on the page. Select **Compare** to see the original on the left and proposed text on the right.
 
 | Mark | Meaning |
 | --- | --- |
@@ -438,7 +442,7 @@ Word, Sheet and Show share up to 20 NEXT AI requests per account per day. The pa
 
 ### NEXT AI in the open document
 
-Open a file, sign in to **Next Drive** and select **NEXT AI** on the ribbon. Type an instruction or choose an example, then select **Run**. Review the changes directly in your document.
+Open **NEXT AI** in an editor, type a command or choose an example under **＋**. Select the send arrow and review the result. Sign in to Next Drive for cloud tasks.
 
 | Editor | Selection | Example instruction |
 | --- | --- | --- |
