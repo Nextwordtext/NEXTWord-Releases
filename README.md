@@ -8,23 +8,25 @@
 
 ## Скачать
 
-**[NEXTOffice Lite 2.1.73](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.73)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
+**[NEXTOffice Lite 2.1.74](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.74)** · [Что нового](#что-нового) · [Все выпуски](https://github.com/Nextwordtext/NEXTWord-Releases/releases)
 
 | Система | Новая установка | Обновление и прежний профиль |
 | --- | --- | --- |
-| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.73/NEXTOffice-Lite-2.1.73-Setup-x64.exe) | [Update для 2.1.50–2.1.72, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.73/NEXTOffice-Lite-2.1.73-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.73/NEXTWord-Lite-Update-x64.exe) |
-| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.73/NEXTOffice-Lite-2.1.73-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.73/NEXTOffice-Lite-2.1.73-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.73/NEXTWord-Lite-2.1.73-macOS-Migration.zip) |
-| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.73/next-office-lite_2.1.73_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.73/NEXTOffice-Lite-2.1.73-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.73/next-office-lite_2.1.73_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.73/next-word-lite_2.1.73_amd64.deb) |
+| Windows 10 и 11 · x64 | [Установщик EXE](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.74/NEXTOffice-Lite-2.1.74-Setup-x64.exe) | [Update для 2.1.50–2.1.73, 2.0.2–2.1.41 и тестовых 2.1.42–2.1.46](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.74/NEXTOffice-Lite-2.1.74-Update-x64.exe) · [С NEXTWord 1.4.9–1.4.14](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.74/NEXTWord-Lite-Update-x64.exe) |
+| macOS 13+ · Intel и Apple Silicon | [Универсальный ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.74/NEXTOffice-Lite-2.1.74-macOS-Universal.zip) | [NEXTOffice Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.74/NEXTOffice-Lite-2.1.74-macOS-Universal.zip) · [NEXTWord Lite.app](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.74/NEXTWord-Lite-2.1.74-macOS-Migration.zip) |
+| Linux Mint 22 · x64 | [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.74/next-office-lite_2.1.74_amd64.deb) · [Переносная версия](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.74/NEXTOffice-Lite-2.1.74-Linux-Mint-x64.tar.gz) | [Профиль NEXTOffice](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.74/next-office-lite_2.1.74_amd64.deb) · [Профиль NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.74/next-word-lite_2.1.74_amd64.deb) |
 
 Если приложение уже установлено, сохраните работу и откройте **«Обновления»** на левой панели Word или Sheet. При ручной установке на Mac выберите архив с тем же именем приложения, которое видите в «Программах». Пакеты DEB для Linux поддерживают автоматические обновления. При ручной установке сохраните прежнее имя пакета. [Как выбрать пакет и сохранить библиотеку](INSTALL.md)
 
 ## Что нового
 
-### NEXTOffice Lite 2.1.73
+### NEXTOffice Lite 2.1.74
 
-**NEXT Team сохраняет положение окна.** При нажатии **«Новая встреча»** окно больше не сдвигается вправо и вниз. Если оно было развёрнуто, этот режим сохраняется.
+**Установка с открытыми вкладками.** Исправили сбой, из-за которого после нажатия «Установить и перезапустить» окно мигало, а обновление не начиналось. Теперь NEXTOffice сохраняет новые пустые вкладки Word и Sheet в локальной библиотеке и проверяет их перед перезапуском.
 
-**Обновления.** В окне видны установленная версия, ход загрузки и результат проверки пакета. Пока файл скачивается, можно нажать **«Скрыть окно»** и продолжить работу. Перед автоматическим перезапуском появится обратный отсчёт с кнопками **«Обновить сейчас»** и **«Позже»**. [Как выбрать режим установки](INSTALL.md#обновление-из-приложения).
+**Если перезапуск отложен**, в окне появится подсказка. Например, завершите звонок в Team или закройте окно печати и повторите попытку. Пока идёт проверка, кнопка остаётся на экране и не запускает повторную установку.
+
+[Как обновиться, если кнопка не срабатывает в 2.1.72 или 2.1.73](INSTALL.md#обновление-из-приложения)
 
 **Управление встречей.** Если до входа нажать **«−»**, над документом появится панель **«Вернуться к встрече»**. Имя, название и длительность сохранятся. Крестик закроет настройку и вернёт к документу. При активном звонке минус оставит разговор в компактном окне, а крестик попросит подтвердить выход. Кнопки работают и при сбое подключения.
 
@@ -40,7 +42,7 @@
 - **Next Drive и Team.** Найдите ответ по доступным документам организации. По материалам встречи подготовьте протокол, таблицу поручений и слайды. При создании общей копии XLSX скрытые значения не передаются получателям.
 - **Обновления.** В автоматическом режиме готовый пакет устанавливается при безопасном простое. При открытом окне приложение предупредит о перезапуске.
 
-[Настройка NEXT AI и обновлений](INSTALL.md#персональный-помощник-next-ai) · [Примеры повторяемых команд](MODULES.md#команды-next-ai) · [Описание выпуска](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.73)
+[Настройка NEXT AI и обновлений](INSTALL.md#персональный-помощник-next-ai) · [Примеры повторяемых команд](MODULES.md#команды-next-ai) · [Описание выпуска](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.74)
 
 ### Открытие документов Word
 
@@ -376,11 +378,11 @@
 
 NEXTOffice Lite brings Word, Sheet and Show together on Windows, macOS and Linux. Work offline without an account. To collaborate, share a copy from the editor and open Team to discuss changes, host a meeting and [prepare minutes in NEXTWord](INSTALL.md#meeting-minutes-in-team).
 
-### [NEXTOffice Lite 2.1.73](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.73)
+### [NEXTOffice Lite 2.1.74](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.74)
 
-**NEXT Team** keeps your window in place when you select **New meeting**. A maximized window stays maximized.
+**Restart fix.** A new blank Word document or Sheet workbook could prevent a downloaded update from starting. NEXTOffice now saves these tabs locally and checks that they can be restored before restarting.
 
-**Updates** now shows the installed version, download progress and package verification status. Hide the window to continue working. Open **Settings** to change when updates are installed. When the restart countdown appears, select **Update now** to install immediately or **Later** to postpone for six hours. Resuming work cancels the countdown.
+**Updates** keeps the install button visible during checks and explains what to do if a call, print job or another task delays the restart. If an older version is stuck, save your work, close blank tabs and retry. To update manually, exit the app completely and [choose the package for your system](INSTALL.md#english).
 
 **Team window controls keep your document open.** Minimize setup to return to the editor without losing the meeting title, duration or your name. During a call, minimize to keep talking in a floating window. Closing asks for confirmation. The controls remain available while connecting.
 
