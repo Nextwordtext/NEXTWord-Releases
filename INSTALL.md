@@ -2,7 +2,7 @@
 
 # Установка и обновления NEXTOffice Lite
 
-Инструкция для [версии 2.1.71](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.71). Word, Sheet и Show устанавливаются вместе. Для локальной работы регистрация не нужна. [Вход в Team и общие папки](#совместная-работа) · [Организации](#организации-в-next-drive) · [Подключение папок](#синхронизация-папок-организации)
+Инструкция для [версии 2.1.72](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.72). Word, Sheet и Show устанавливаются вместе. Для локальной работы регистрация не нужна. [Вход в Team и общие папки](#совместная-работа) · [Организации](#организации-в-next-drive) · [Подключение папок](#синхронизация-папок-организации)
 
 ### Как открыть документ Word
 
@@ -51,7 +51,7 @@
 
 **Проверка лимита.** Откройте панель NEXT AI в любом редакторе. Word, Sheet и Show делят 20 запросов в сутки на аккаунт. Счётчик обновляется в 00:00 UTC. Если ответ оборвался, попробуйте выделить фрагмент поменьше.
 
-**Первый запуск NEXT AI в 2.1.71.** Выделите предложение, нажмите **NEXT AI** и проверьте область под строкой. Напишите «Как упростить текст?» для совета или «Упрости текст» для предпросмотра правки. Отправьте запрос клавишей **Enter**. Для переноса строки используйте **Shift+Enter**. Нажмите **«Сравнить»**, чтобы свериться с оригиналом, затем **«Принять»** или **«Отменить»**. В режиме DeepSeek запрос и выбранные данные отправляются через Team. Для облачного запроса нужно войти в Next Drive.
+**Первый запуск NEXT AI в 2.1.72.** Выделите предложение, нажмите **NEXT AI** и проверьте область под строкой. Напишите «Как упростить текст?» для совета или «Упрости текст» для предпросмотра правки. Отправьте запрос клавишей **Enter**. Для переноса строки используйте **Shift+Enter**. Нажмите **«Сравнить»**, чтобы свериться с оригиналом, затем **«Принять»** или **«Отменить»**. В режиме DeepSeek запрос и выбранные данные отправляются через Team. Для облачного запроса нужно войти в Next Drive.
 
 **Проверка черновика.** Введите команду в NEXT AI и оставьте её в поле ввода. Разверните окно, а затем верните прежний размер. Панель и набранный текст должны остаться на месте. При переходе к другому документу черновик в него не переносится.
 
@@ -59,7 +59,7 @@
 
 Готовый [протокол встречи](#протокол-встречи-в-team) открывается в новой вкладке NEXTWord. Перед звонком можно [настроить напоминания](#напоминания-о-встречах) и [выбрать размытие фона](#размытие-фона).
 
-Для обновления с 2.1.50–2.1.63 откройте **«Обновления» → «Проверить обновления»** в Word или Sheet. Пакет **Update** для Windows подходит для NEXTOffice Lite 2.1.50–2.1.63, версий 2.0.2–2.1.41 и тестовых сборок 2.1.42–2.1.46.
+Для обновления с 2.1.50–2.1.71 откройте **«Обновления» → «Проверить обновления»** в Word или Sheet. Пакет **Update** для Windows подходит для NEXTOffice Lite 2.1.50–2.1.71, версий 2.0.2–2.1.41 и тестовых сборок 2.1.42–2.1.46.
 
 Интерфейс сборок для macOS и Linux проверяли в Edge на Windows. Приложение на самих macOS и Linux в этих тестах не запускали.
 
@@ -187,9 +187,9 @@
 
 | Что установлено | Какой файл открыть |
 | --- | --- |
-| Первая установка | [NEXTOffice Lite 2.1.71 · Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTOffice-Lite-2.1.71-Setup-x64.exe) |
-| NEXTOffice Lite 2.1.50–2.1.63, 2.0.2–2.1.41 и тестовые сборки 2.1.42–2.1.46 | [Обновление до 2.1.71 · Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTOffice-Lite-2.1.71-Update-x64.exe) |
-| NEXTWord Lite 1.4.9–1.4.14 | [Переход с NEXTWord Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTWord-Lite-Update-x64.exe) |
+| Первая установка | [NEXTOffice Lite 2.1.72 · Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.72/NEXTOffice-Lite-2.1.72-Setup-x64.exe) |
+| NEXTOffice Lite 2.1.50–2.1.71, 2.0.2–2.1.41 и тестовые сборки 2.1.42–2.1.46 | [Обновление до 2.1.72 · Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.72/NEXTOffice-Lite-2.1.72-Update-x64.exe) |
+| NEXTWord Lite 1.4.9–1.4.14 | [Переход с NEXTWord Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.72/NEXTWord-Lite-Update-x64.exe) |
 
 Для работы требуется Microsoft Edge WebView2 Runtime. Если пакет Update просит выбрать папку, укажите каталог с прежним приложением и WebView2Loader.dll. При первой установке используйте Setup. В установщике можно выбрать ассоциации файлов. По умолчанию отмечены все 35 поддерживаемых форматов. Выбор можно изменить.
 
@@ -199,20 +199,20 @@
 
 | Приложение в «Программах» | Что скачать |
 | --- | --- |
-| Первая установка или `NEXTOffice Lite.app` | [Универсальный ZIP NEXTOffice Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTOffice-Lite-2.1.71-macOS-Universal.zip) |
-| `NEXTWord Lite.app`, в том числе после перехода с 1.4.11 | [ZIP с прежним профилем NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTWord-Lite-2.1.71-macOS-Migration.zip) |
+| Первая установка или `NEXTOffice Lite.app` | [Универсальный ZIP NEXTOffice Lite](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.72/NEXTOffice-Lite-2.1.72-macOS-Universal.zip) |
+| `NEXTWord Lite.app`, в том числе после перехода с 1.4.11 | [ZIP с прежним профилем NEXTWord](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.72/NEXTWord-Lite-2.1.72-macOS-Migration.zip) |
 
 1. Выйдите из редактора через **⌘Q**. Закрытие окна может оставить процесс запущенным.
 2. Распакуйте ZIP. Перетащите приложение в «Программы» через Finder. При обновлении замените приложение с тем же именем.
 3. Запустите его из «Программ» и проверьте версию. При запуске с образа диска или из временной папки macOS установщик может не суметь заменить приложение.
 
-**Если на 2.0.7–2.0.9 кнопка установки не реагирует**, выполните ручную замену через Finder по инструкции выше. Если у вас NEXTWord Lite 1.4.9–1.4.14, для его старого механизма обновления также доступен [архив TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTWord-Lite-macOS.app.tar.gz). Профили NEXTWord и NEXTOffice хранятся отдельно.
+**Если на 2.0.7–2.0.9 кнопка установки не реагирует**, выполните ручную замену через Finder по инструкции выше. Если у вас NEXTWord Lite 1.4.9–1.4.14, для его старого механизма обновления также доступен [архив TAR.GZ](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.72/NEXTWord-Lite-macOS.app.tar.gz). Профили NEXTWord и NEXTOffice хранятся отдельно.
 
 ## Linux Mint 22 x64
 
-- **Первая установка или профиль NEXTOffice.** Установите [next-office-lite 2.1.71](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/next-office-lite_2.1.71_amd64.deb) через менеджер пакетов. При переходе с 2.0.6 один раз установите DEB вручную. Запускайте приложение из меню «Офис».
-- **Прежний профиль NEXTWord.** Используйте [next-word-lite 2.1.71](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/next-word-lite_2.1.71_amd64.deb), чтобы сохранить расположение локальной библиотеки.
-- **Переносная версия.** Распакуйте [архив Linux x64](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTOffice-Lite-2.1.71-Linux-Mint-x64.tar.gz) в отдельную папку и запустите `./next-office-lite`.
+- **Первая установка или профиль NEXTOffice.** Установите [next-office-lite 2.1.72](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.72/next-office-lite_2.1.72_amd64.deb) через менеджер пакетов. При переходе с 2.0.6 один раз установите DEB вручную. Запускайте приложение из меню «Офис».
+- **Прежний профиль NEXTWord.** Используйте [next-word-lite 2.1.72](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.72/next-word-lite_2.1.72_amd64.deb), чтобы сохранить расположение локальной библиотеки.
+- **Переносная версия.** Распакуйте [архив Linux x64](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.72/NEXTOffice-Lite-2.1.72-Linux-Mint-x64.tar.gz) в отдельную папку и запустите `./next-office-lite`.
 
 **Обновления Linux.** В сборках DEB приложение может само загрузить и проверить новый пакет. Для автоматической загрузки включите её в настройках обновлений. Установите проверенный пакет кнопкой «Установить и перезапустить» или при следующем запуске. Новая версия сохраняется в профиле пользователя, поэтому номер версии в системном менеджере пакетов может отличаться. Проверьте его в окне «Обновления» самого NEXTOffice.
 
@@ -284,6 +284,10 @@
 - **Отключение.** Удаление файла на компьютере не удаляет его с сервера. Команда «Вернуть отсутствующие файлы на ПК» позволяет скачать его заново. Чтобы остановить обмен, откройте исходную папку подключения и нажмите «Отключить дерево». После отключения или отзыва доступа ранее загруженные файлы остаются на компьютере.
 
 ## Чаты и встречи Team
+
+**Как вернуться к документу.** При настройке встречи нажмите **«−»**, чтобы сохранить название, имя и длительность в панели **«Вернуться к встрече»**. Камера и микрофон выключатся, незавершённое подключение остановится. Нажмите на панель, чтобы продолжить настройку. **«×»** закроет её и вернёт к документу. **«Отмена»** или **Esc** вернут в Team. В полноэкранном режиме сначала нажмите Esc, чтобы выйти из него.
+
+Во время звонка минус открывает плавающее окно, связь сохраняется. При нажатии на крестик выберите **«Остаться»** или **«Выйти из встречи»**.
 
 1. [Войдите в аккаунт](#совместная-работа) через Word или Sheet. Откройте **Team** в ряду редакторов. В Windows работает **Alt+4**.
 2. В **Чаты → Личные** выберите коллегу с общим документом или папкой. Для обсуждения со всеми участниками документа выберите его в **Чаты → Файлы**.
@@ -464,13 +468,13 @@ Select **Remember these settings on this device** and **Apply** to keep your cho
 Confirm the upgrade from an older release once. Starting with 2.1.71, automatic mode can install a verified update after five safe idle minutes in the tray. An open window shows a countdown after 15 idle minutes. New activity cancels the countdown. Active calls, sync and unfinished tasks can defer installation. You can choose on-close or manual installation instead.
 
 
-**[Download NEXTOffice Lite 2.1.71](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.71)** · [Latest release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Template gallery](MODULES.md#english)
+**[Download NEXTOffice Lite 2.1.72](https://github.com/Nextwordtext/NEXTWord-Releases/releases/tag/v2.1.72)** · [Latest release](https://github.com/Nextwordtext/NEXTWord-Releases/releases/latest) · [Template gallery](MODULES.md#english)
 
 Save open files and save important drafts to disk before updating. In the Word or Sheet sidebar, open **Updates** and check for updates. Let the download and verification finish, then install and restart. For a manual upgrade, quit the app first and keep the same profile.
 
-- **Windows 10 and 11 x64.** Use [Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTOffice-Lite-2.1.71-Setup-x64.exe) for a new installation, [Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTOffice-Lite-2.1.71-Update-x64.exe) for NEXTOffice 2.1.50–2.1.63, versions 2.0.2–2.1.41 and test builds 2.1.42–2.1.46 or [the NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTWord-Lite-Update-x64.exe) for NEXTWord 1.4.9–1.4.14. WebView2 Runtime is required.
-- **macOS 13+ on Intel and Apple Silicon.** Press ⌘Q. Match the app name in Applications with the [NEXTOffice ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTOffice-Lite-2.1.71-macOS-Universal.zip) or [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTWord-Lite-2.1.71-macOS-Migration.zip). Extract the archive, replace the app in Applications and open it there. Use this manual procedure if the install button in 2.0.7–2.0.9 does not respond.
-- **Linux Mint 22 x64.** Choose the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/next-office-lite_2.1.71_amd64.deb) or [NEXTWord DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/next-word-lite_2.1.71_amd64.deb) for your existing profile. Install the NEXTOffice DEB manually once when upgrading from NEXTOffice 2.0.6. For a portable copy, extract the [Linux x64 archive](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.71/NEXTOffice-Lite-2.1.71-Linux-Mint-x64.tar.gz) to its own folder and run `./next-office-lite`.
+- **Windows 10 and 11 x64.** Use [Setup](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.72/NEXTOffice-Lite-2.1.72-Setup-x64.exe) for a new installation, [Update](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.72/NEXTOffice-Lite-2.1.72-Update-x64.exe) for NEXTOffice 2.1.50–2.1.71, versions 2.0.2–2.1.41 and test builds 2.1.42–2.1.46 or [the NEXTWord migration package](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.72/NEXTWord-Lite-Update-x64.exe) for NEXTWord 1.4.9–1.4.14. WebView2 Runtime is required.
+- **macOS 13+ on Intel and Apple Silicon.** Press ⌘Q. Match the app name in Applications with the [NEXTOffice ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.72/NEXTOffice-Lite-2.1.72-macOS-Universal.zip) or [NEXTWord ZIP](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.72/NEXTWord-Lite-2.1.72-macOS-Migration.zip). Extract the archive, replace the app in Applications and open it there. Use this manual procedure if the install button in 2.0.7–2.0.9 does not respond.
+- **Linux Mint 22 x64.** Choose the [NEXTOffice DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.72/next-office-lite_2.1.72_amd64.deb) or [NEXTWord DEB](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.72/next-word-lite_2.1.72_amd64.deb) for your existing profile. Install the NEXTOffice DEB manually once when upgrading from NEXTOffice 2.0.6. For a portable copy, extract the [Linux x64 archive](https://github.com/Nextwordtext/NEXTWord-Releases/releases/download/v2.1.72/NEXTOffice-Lite-2.1.72-Linux-Mint-x64.tar.gz) to its own folder and run `./next-office-lite`.
 
 The Linux DEB builds support automatic downloads. A verified update can be applied on restart and is stored in your user profile. Check the active version in **Updates**. For a portable copy, extract the new archive into its own folder.
 
@@ -523,7 +527,7 @@ Sheet saves an image of the table to PDF. Keep an XLSX copy for editing and calc
 
 **Check your allowance.** Open the NEXT AI panel in any editor. Word, Sheet and Show share 20 requests per account per day. The allowance resets at 00:00 UTC. If a response is cut short, try a shorter selection.
 
-**Try NEXT AI in 2.1.71.** Select a sample sentence and open **NEXT AI**. Verify the scope below the prompt. Ask “How could I simplify this?” for advice or type “Simplify this” for a preview. Press **Enter** to send or **Shift+Enter** for a new line. Use **Compare** to check the original, then **Accept** or **Cancel**. Sign in to Next Drive for cloud requests. DeepSeek mode sends the task and scoped data via Team.
+**Try NEXT AI in 2.1.72.** Select a sample sentence and open **NEXT AI**. Verify the scope below the prompt. Ask “How could I simplify this?” for advice or type “Simplify this” for a preview. Press **Enter** to send or **Shift+Enter** for a new line. Use **Compare** to check the original, then **Accept** or **Cancel**. Sign in to Next Drive for cloud requests. DeepSeek mode sends the task and scoped data via Team.
 
 **Check your draft.** Type a prompt in NEXT AI without submitting it. Maximize the window, then restore it. The panel should stay open with your text intact. Switching documents does not carry the prompt into another file.
 
@@ -534,6 +538,8 @@ If you see no proposal, check your connection and daily allowance. In Word, sele
 We tested the macOS and Linux interfaces in Edge on Windows. These tests did not include running the app on macOS or Linux.
 
 ### Team chats and meetings
+
+Before joining a meeting, **−** keeps your entries in a small panel over the document. This turns off the camera and microphone and cancels any pending connection. Click the panel to resume setup. **×** returns to the document. **Cancel** or **Esc** returns to Team. In full screen, press Esc once to exit full screen first. During a call, minimize to keep talking or click **×** and confirm to leave.
 
 Sign in to Next Drive in Word or Sheet. Open **Team** beside the editors or press **Alt+4** on Windows. Select a colleague who shares a document or folder with you to start a direct chat. Select a shared document to talk to its participants. Start a meeting now or schedule one on the calendar. Use the floating call window to keep working.
 
